@@ -394,10 +394,9 @@ const Recommendations = () => {
                         <div>
                             <label className="block mb-1 text-[9px] uppercase text-slate-400 font-black">Season</label>
                             <select value={season} onChange={(e) => setSeason(e.target.value)} className="w-full px-2.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-bold focus:outline-none focus:border-blue-500">
-                                <option value="Spring">🌸 Spring</option>
-                                <option value="Summer">☀️ Summer</option>
-                                <option value="Autumn">🍁 Autumn</option>
                                 <option value="Winter">❄️ Winter</option>
+                                <option value="Summer">☀️ Summer</option>
+                                <option value="Monsoon">🌧️ Monsoon</option>
                             </select>
                         </div>
 

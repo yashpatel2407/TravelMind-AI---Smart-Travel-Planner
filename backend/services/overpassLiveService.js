@@ -18,26 +18,29 @@ const calculateDistanceKm = (lat1, lon1, lat2, lon2) => {
 };
 
 const OVERPASS_ENDPOINTS = [
-    "https://overpass-api.de/api/interpreter",
+    "https://overpass.osm.ch/api/interpreter",
     "https://overpass.kumi.systems/api/interpreter",
+    "https://overpass-api.de/api/interpreter",
     "https://z.overpass-api.de/api/interpreter"
 ];
 
 const executeOverpassQueryWithRadius = async (lat, lng, radiusMeters) => {
     const query = `
-    [out:json][timeout:20];
+    [out:json][timeout:15];
     (
-      node(around:${radiusMeters},${lat},${lng})["tourism"~"hotel|hostel|resort|guest_house|attraction|museum|viewpoint|artwork"];
-      way(around:${radiusMeters},${lat},${lng})["tourism"~"hotel|resort|attraction|museum"];
-      node(around:${radiusMeters},${lat},${lng})["amenity"~"restaurant|cafe|hospital|bus_station|marketplace|fuel|atm|bank|place_of_worship"];
-      way(around:${radiusMeters},${lat},${lng})["amenity"~"restaurant|cafe|hospital|marketplace"];
-      node(around:${radiusMeters},${lat},${lng})["shop"~"mall|supermarket|clothes|bazaar|handicraft"];
-      node(around:${radiusMeters},${lat},${lng})["natural"~"beach|peak|water|bay"];
-      node(around:${radiusMeters},${lat},${lng})["railway"="station"];
-      node(around:${radiusMeters},${lat},${lng})["aeroway"="aerodrome"];
-      way(around:${radiusMeters},${lat},${lng})["aeroway"="aerodrome"];
+      nwr(around:${radiusMeters},${lat},${lng})[tourism];
+      nwr(around:${radiusMeters},${lat},${lng})[historic];
+      nwr(around:${radiusMeters},${lat},${lng})[amenity=restaurant];
+      nwr(around:${radiusMeters},${lat},${lng})[amenity=cafe];
+      nwr(around:${radiusMeters},${lat},${lng})[amenity=place_of_worship];
+      nwr(around:${radiusMeters},${lat},${lng})[leisure=park];
+      nwr(around:${radiusMeters},${lat},${lng})[leisure=garden];
+      nwr(around:${radiusMeters},${lat},${lng})[natural=beach];
+      nwr(around:${radiusMeters},${lat},${lng})[natural=peak];
+      nwr(around:${radiusMeters},${lat},${lng})[building=palace];
+      nwr(around:${radiusMeters},${lat},${lng})[building=temple];
     );
-    out center 120;
+    out center 400;
     `;
 
     for (const endpoint of OVERPASS_ENDPOINTS) {
@@ -51,7 +54,7 @@ const executeOverpassQueryWithRadius = async (lat, lng, radiusMeters) => {
                         "Accept": "application/json, text/plain, */*",
                         "User-Agent": "TravelMindAI/1.0 (https://travelmind.ai; travelmindai2407@gmail.com)"
                     },
-                    timeout: 4500
+                    timeout: 4000
                 }
             );
             if (res.data && res.data.elements && Array.isArray(res.data.elements)) {
@@ -66,7 +69,7 @@ const executeOverpassQueryWithRadius = async (lat, lng, radiusMeters) => {
 };
 
 /**
- * Fetch LIVE nearby places with dynamic radius and fallback database enrichment.
+ * Fetch LIVE nearby places with dynamic radius expansion and fallback database enrichment.
  * Every item includes: name, address, rating, openingHours, mapsLink, photo, latitude, longitude, category, entryFee.
  */
 export const fetchLiveOverpassPlaces = async (lat, lng, destinationName = "Goa") => {
@@ -76,10 +79,12 @@ export const fetchLiveOverpassPlaces = async (lat, lng, destinationName = "Goa")
         return overpassCacheMap.get(cacheKey);
     }
 
-    let elements = await executeOverpassQueryWithRadius(lat, lng, 15000); // 15km
-    if (elements.length === 0) {
-        // Fast single retry at 35km if 15km returns zero
-        elements = await executeOverpassQueryWithRadius(lat, lng, 35000);
+    // Dynamic radius expansion: 2km -> 5km -> 10km -> 20km -> 45km -> 80km until sufficient elements are fetched
+    let elements = [];
+    const radiiToTry = [2000, 5000, 10000, 20000, 45000, 80000];
+    for (const r of radiiToTry) {
+        elements = await executeOverpassQueryWithRadius(lat, lng, r);
+        if (elements.length >= 35) break;
     }
 
     const seenNames = new Set();
@@ -108,8 +113,15 @@ export const fetchLiveOverpassPlaces = async (lat, lng, destinationName = "Goa")
         const address = el.tags?.["addr:street"] || el.tags?.["addr:suburb"] || el.tags?.["addr:city"] || destinationName;
         const mapsLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(name + ' ' + destinationName)}`;
         const osmLink = `https://www.openstreetmap.org/?mlat=${nodeLat}&mlon=${nodeLng}#map=16/${nodeLat}/${nodeLng}`;
+        const placeId = el.id ? `osm_node_${el.id}` : `place_${name.toLowerCase().replace(/[^a-z0-9]/g, '')}`;
+
+        let entryFee = el.tags?.charge || el.tags?.fee || "Free";
+        if (entryFee === "yes") entryFee = "₹100";
+        if (entryFee === "no") entryFee = "Free";
 
         const item = {
+            id: placeId,
+            place_id: placeId,
             name: name.trim(),
             address,
             distance: `${dist} km`,
@@ -124,7 +136,7 @@ export const fetchLiveOverpassPlaces = async (lat, lng, destinationName = "Goa")
             openingHours: el.tags?.opening_hours || "09:00 AM - 08:00 PM",
             estimatedDuration: "2 Hours",
             rating: 4.6,
-            entryFee: "Free"
+            entryFee
         };
 
         const tourism = el.tags?.tourism || "";
@@ -132,20 +144,23 @@ export const fetchLiveOverpassPlaces = async (lat, lng, destinationName = "Goa")
         const rway = el.tags?.railway || "";
         const aero = el.tags?.aeroway || "";
         const natural = el.tags?.natural || "";
+        const historic = el.tags?.historic || "";
 
         if (["hotel", "hostel", "resort", "guest_house"].includes(tourism)) {
             hotels.push({ ...item, type: "Hotel / Resort", price: "₹3,800/night", category: "Hotel Stay", photo: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=600&q=80" });
-        } else if (amenity === "restaurant") {
+        } else if (amenity === "restaurant" || amenity === "fast_food" || amenity === "food_court" || amenity === "pub" || amenity === "bar") {
             restaurants.push({ ...item, cuisine: el.tags?.cuisine || "Local Cuisine", category: "Top Restaurant", cost: "₹800 for two", photo: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" });
         } else if (amenity === "cafe") {
             cafes.push({ ...item, cuisine: "Coffee & Bakery", category: "Cafe & Bistro", cost: "₹450 for two", photo: "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80" });
         } else if (tourism === "museum") {
             museums.push({ ...item, category: "Museum & Cultural Heritage", entryFee: "₹100", photo: "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=600&q=80" });
-        } else if (["attraction", "viewpoint", "artwork", "theme_park", "zoo"].includes(tourism) || natural || amenity === "place_of_worship" || el.tags?.shop || el.tags?.leisure) {
+            attractions.push({ ...item, category: "Museum & Cultural Heritage", entryFee: "₹100", photo: "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=600&q=80" });
+        } else if (["attraction", "viewpoint", "artwork", "theme_park", "zoo", "picnic_site"].includes(tourism) || historic || natural || amenity === "place_of_worship" || el.tags?.shop || el.tags?.leisure) {
             let cat = "Tourist Attraction";
             if (natural === "beach") cat = "Beach";
             else if (natural === "peak") cat = "Mountain Peak";
             else if (natural === "water") cat = "Lake / River";
+            else if (historic) cat = "Historic Landmark";
             else if (amenity === "place_of_worship") cat = "Spiritual Monument / Temple";
             else if (el.tags?.shop) cat = "Local Shopping & Bazaar";
             else if (el.tags?.leisure) cat = "Park & Recreation";
@@ -169,7 +184,7 @@ export const fetchLiveOverpassPlaces = async (lat, lng, destinationName = "Goa")
     const fallbackDb = getEnrichedRealPlaces(destinationName);
 
     if (fallbackDb) {
-        if (hotels.length < 3 && fallbackDb.hotels) {
+        if (hotels.length < 5 && fallbackDb.hotels) {
             fallbackDb.hotels.forEach(h => {
                 if (!seenNames.has(h.name.toLowerCase())) {
                     seenNames.add(h.name.toLowerCase());
@@ -187,7 +202,7 @@ export const fetchLiveOverpassPlaces = async (lat, lng, destinationName = "Goa")
             });
         }
 
-        if (restaurants.length < 3 && fallbackDb.restaurants) {
+        if (restaurants.length < 15 && fallbackDb.restaurants) {
             fallbackDb.restaurants.forEach(r => {
                 if (!seenNames.has(r.name.toLowerCase())) {
                     seenNames.add(r.name.toLowerCase());
@@ -205,7 +220,7 @@ export const fetchLiveOverpassPlaces = async (lat, lng, destinationName = "Goa")
             });
         }
 
-        if (cafes.length < 2 && fallbackDb.cafes) {
+        if (cafes.length < 10 && fallbackDb.cafes) {
             fallbackDb.cafes.forEach(c => {
                 if (!seenNames.has(c.name.toLowerCase())) {
                     seenNames.add(c.name.toLowerCase());
@@ -223,7 +238,7 @@ export const fetchLiveOverpassPlaces = async (lat, lng, destinationName = "Goa")
             });
         }
 
-        if (attractions.length < 4 && fallbackDb.attractions) {
+        if (attractions.length < 20 && fallbackDb.attractions) {
             fallbackDb.attractions.forEach(a => {
                 if (!seenNames.has(a.name.toLowerCase())) {
                     seenNames.add(a.name.toLowerCase());
@@ -269,11 +284,11 @@ export const fetchLiveOverpassPlaces = async (lat, lng, destinationName = "Goa")
         coords: [lat, lng],
         lat,
         lng,
-        hotels: hotels.slice(0, 12),
-        restaurants: restaurants.slice(0, 12),
-        cafes: cafes.slice(0, 8),
-        attractions: attractions.slice(0, 15),
-        museums: museums.slice(0, 6),
+        hotels: hotels.slice(0, 20),
+        restaurants: restaurants.slice(0, 35),
+        cafes: cafes.slice(0, 25),
+        attractions: attractions.slice(0, 50),
+        museums: museums.slice(0, 15),
         hospitals: hospitals.slice(0, 6),
         fuel: fuel.slice(0, 6),
         parking: parking.slice(0, 6),

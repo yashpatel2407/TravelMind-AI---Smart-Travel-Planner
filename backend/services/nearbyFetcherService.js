@@ -239,21 +239,10 @@ export const fetchRealNearbyAmenities = async (destinationName, currentLocation 
         currentLocation,
         coords: [lat, lng],
         summary,
-        nearbyHotels: [
-            { name: `Central Heritage Hotel (${destinationName})`, rating: 4.6, cost: "₹3,200/night", hours: "24 Hours", address: destinationName, distance: "1.5 km", coords: [lat + 0.003, lng - 0.002], image: getUniqueItemImage(`${destinationName} Hotel`, "hotel", destinationName) },
-            { name: `Grand Promenade Residency (${destinationName})`, rating: 4.4, cost: "₹2,100/night", hours: "24 Hours", address: destinationName, distance: "2.8 km", coords: [lat - 0.004, lng + 0.005], image: getUniqueItemImage(`${destinationName} Inn`, "hotel", destinationName) }
-        ],
-        nearbyRestaurants: [
-            { name: `Local Specialty Dining (${destinationName})`, rating: 4.7, cost: "₹700 for two", cuisine: "Local Specialties", hours: "11:00 AM - 11:00 PM", address: destinationName, distance: "0.9 km", coords: [lat - 0.002, lng + 0.003], image: getUniqueItemImage(`${destinationName} Diner`, "restaurant", destinationName) },
-            { name: `Central Courtyard Bistro (${destinationName})`, rating: 4.5, cost: "₹900 for two", cuisine: "Multi-Cuisine", hours: "11:00 AM - 10:30 PM", address: destinationName, distance: "1.8 km", coords: [lat + 0.005, lng - 0.004], image: getUniqueItemImage(`${destinationName} Kitchen`, "restaurant", destinationName) }
-        ],
-        nearbyCafes: [
-            { name: `Artisan Coffee House (${destinationName})`, rating: 4.5, cost: "₹400 for two", hours: "8:00 AM - 10:00 PM", address: destinationName, distance: "1.1 km", coords: [lat + 0.002, lng + 0.002], image: getUniqueItemImage(`${destinationName} Cafe`, "cafe", destinationName) }
-        ],
-        nearbyTouristPlaces: [
-            { name: `${destinationName} Old Town Heritage Center`, rating: 4.8, cost: "Free", hours: "24 Hours", address: destinationName, distance: "1.0 km", coords: [lat + 0.001, lng - 0.001], image: getUniqueItemImage(`${destinationName} Square`, "attraction", destinationName) },
-            { name: `${destinationName} Panoramic Sunset Overlook`, rating: 4.9, cost: "Free", hours: "6:00 AM - 7:00 PM", address: destinationName, distance: "3.2 km", coords: [lat - 0.006, lng + 0.007], image: getUniqueItemImage(`${destinationName} Viewpoint`, "attraction", destinationName) }
-        ],
+        nearbyHotels: [],
+        nearbyRestaurants: [],
+        nearbyCafes: [],
+        nearbyTouristPlaces: [],
         nearbyHospitals: [
             { name: `${destinationName} Civil Hospital`, rating: 4.4, cost: "24/7 Emergency", hours: "24 Hours", address: destinationName, distance: "2.5 km", coords: [lat + 0.008, lng - 0.006], image: getUniqueItemImage("Hospital", "hospital", destinationName) }
         ],

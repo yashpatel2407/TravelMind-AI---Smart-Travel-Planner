@@ -1,10 +1,12 @@
 import React, { useState, useEffect } from "react";
+import { useLocation } from "react-router-dom";
 import axiosInstance from "../utils/axiosConfig";
 import tripService from "../services/tripService";
 
 const ExpenseTracker = () => {
+    const location = useLocation();
     const [trips, setTrips] = useState([]);
-    const [selectedTripId, setSelectedTripId] = useState("");
+    const [selectedTripId, setSelectedTripId] = useState(location.state?.tripId || "");
     const [expenses, setExpenses] = useState([]);
     const [loading, setLoading] = useState(true);
 
@@ -62,8 +64,9 @@ const ExpenseTracker = () => {
                 const tripsList = res.data.trips;
                 setTrips(tripsList);
                 if (tripsList.length > 0 && !selectedTripId) {
-                    setSelectedTripId(tripsList[0]._id);
-                    setFormTripId(tripsList[0]._id);
+                    const targetId = location.state?.tripId || tripsList[0]._id;
+                    setSelectedTripId(targetId);
+                    setFormTripId(targetId);
                 }
             }
         } catch (err) {
@@ -100,9 +103,13 @@ const ExpenseTracker = () => {
 
     // Calculate Summary Metrics
     const selectedTrip = trips.find(t => t._id === selectedTripId) || trips[0];
+    const isTripCompleted = selectedTrip?.status === "Completed";
     const totalBudget = trips.reduce((acc, t) => acc + (t.budget || 0), 0);
     const totalSpent = expenses.reduce((acc, e) => acc + (e.amount || 0), 0);
-    const remainingBudget = Math.max(0, (selectedTrip?.budget || 0) - totalSpent);
+    const completedBudget = trips.filter(t => t.status === "Completed").reduce((acc, t) => acc + (t.budget || 0), 0);
+    const remainingBudget = selectedTripId
+        ? Math.max(0, (selectedTrip?.budget || 0) - totalSpent)
+        : Math.max(0, totalBudget - completedBudget - totalSpent);
 
     const todayStr = new Date().toISOString().split("T")[0];
     const todaySpend = expenses
@@ -305,12 +312,24 @@ const ExpenseTracker = () => {
 
                         <button
                             onClick={handleOpenAddModal}
-                            className="px-4.5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs rounded-2xl shadow-md shadow-blue-500/20 flex items-center gap-2 transition-all"
+                            disabled={isTripCompleted}
+                            className={`px-4.5 py-2.5 font-extrabold text-xs rounded-2xl shadow-md flex items-center gap-2 transition-all ${
+                                isTripCompleted
+                                    ? "bg-slate-200 text-slate-400 cursor-not-allowed shadow-none"
+                                    : "bg-blue-600 hover:bg-blue-700 text-white shadow-blue-500/20"
+                            }`}
                         >
-                            <span>+ Add Expense</span>
+                            <span>{isTripCompleted ? "🔒 Read-Only" : "+ Add Expense"}</span>
                         </button>
                     </div>
                 </div>
+
+                {/* Read-Only Notice Banner */}
+                {isTripCompleted && (
+                    <div className="bg-amber-50 border border-amber-200 text-amber-800 text-xs font-extrabold px-6 py-3 rounded-2xl flex items-center justify-between shadow-xs">
+                        <span>🔒 Read-Only: This trip ({selectedTrip?.destinationName}) is marked as completed. Expense records cannot be added or modified.</span>
+                    </div>
+                )}
 
                 {/* Notifications */}
                 {errorMsg && (
@@ -603,18 +622,24 @@ const ExpenseTracker = () => {
                                                 ₹{(exp.amount || 0).toLocaleString('en-IN')}
                                             </td>
                                             <td className="py-3.5 text-right space-x-2">
-                                                <button
-                                                    onClick={() => handleOpenEditModal(exp)}
-                                                    className="text-blue-600 hover:text-blue-800 text-xs font-bold"
-                                                >
-                                                    Edit
-                                                </button>
-                                                <button
-                                                    onClick={() => handleDeleteExpense(exp._id)}
-                                                    className="text-rose-500 hover:text-rose-700 text-xs font-bold"
-                                                >
-                                                    Delete
-                                                </button>
+                                                {(isTripCompleted || exp.tripId?.status === "Completed") ? (
+                                                    <span className="text-[10px] text-slate-400 font-bold italic">Read-Only</span>
+                                                ) : (
+                                                    <>
+                                                        <button
+                                                            onClick={() => handleOpenEditModal(exp)}
+                                                            className="text-blue-600 hover:text-blue-800 text-xs font-bold"
+                                                        >
+                                                            Edit
+                                                        </button>
+                                                        <button
+                                                            onClick={() => handleDeleteExpense(exp._id)}
+                                                            className="text-rose-500 hover:text-rose-700 text-xs font-bold"
+                                                        >
+                                                            Delete
+                                                        </button>
+                                                    </>
+                                                )}
                                             </td>
                                         </tr>
                                     ))

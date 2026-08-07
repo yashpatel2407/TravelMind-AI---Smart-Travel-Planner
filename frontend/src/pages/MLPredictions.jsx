@@ -17,7 +17,7 @@ const MLPredictions = () => {
     const [errorMessage, setErrorMessage] = useState("");
 
     const travelTypesList = ["Solo", "💕 Couple / Honeymoon", "Family", "Friends", "Business", "Adventure", "Luxury"];
-    const seasonsList = ["Winter", "Spring", "Summer", "Autumn"];
+    const seasonsList = ["Winter", "Summer", "Monsoon"];
 
     const handleTravelTypeChange = (newType) => {
         setTravelType(newType);

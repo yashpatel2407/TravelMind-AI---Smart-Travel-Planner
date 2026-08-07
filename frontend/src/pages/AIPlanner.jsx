@@ -555,32 +555,6 @@ const AIPlanner = () => {
                         planData: planData
                     }
                 ]);
-
-                // Auto-persist trip to MongoDB database for permanent safety
-                try {
-                    const cleanDetails = { ...planData };
-                    delete cleanDetails.rawPrompt;
-                    delete cleanDetails.rawAiResponse;
-                    delete cleanDetails.rawGoogleResponse;
-
-                    axiosInstance.post("/trips", {
-                        destinationName: planData.destination,
-                        sourceLocation: srcLoc,
-                        startDate: depDate,
-                        endDate: retDate,
-                        numberOfDays: numDays,
-                        budget: planData.totalEstimatedBudget || 15000,
-                        travelType: tInterest || "Sightseeing",
-                        travelersCount: travelersCount,
-                        travelerCategory: tCategory,
-                        checklist: defaultChecklist,
-                        imageUrl: planData.imageUrl || "/images/destinations/fallback-destination.jpg",
-                        itinerary: planData.dailyPlan || [],
-                        itineraryDetails: cleanDetails
-                    }).then(() => fetchSavedTrips()).catch(e => console.warn("[Auto-Save Trip] Notice:", e.message));
-                } catch (saveErr) {
-                    console.warn("[Auto-Save Trip] Trigger Notice:", saveErr.message);
-                }
             } else {
                 setErrorMsg(res.data?.message || "Could not compile itinerary. Please try another destination.");
             }

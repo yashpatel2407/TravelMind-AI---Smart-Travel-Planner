@@ -122,10 +122,7 @@ export const getDestinationMaster = async (cityName) => {
                 visitDuration: "2 hours",
                 mapsLink: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name + ' ' + cityName.trim())}`
             }))
-            : [
-                { name: `${cityName.trim()} Historic Old Town`, category: "Heritage", description: `Historic city center of ${cityName.trim()}.`, entryFee: "Free", openingHours: "24 Hours", rating: 4.8, visitDuration: "2.5 hours", mapsLink: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(cityName.trim() + ' Old Town')}` },
-                { name: `${cityName.trim()} Central Promenade`, category: "Scenic Spot", description: `Famous scenic walking promenade in ${cityName.trim()}.`, entryFee: "Free", openingHours: "24 Hours", rating: 4.7, visitDuration: "2 hours", mapsLink: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(cityName.trim() + ' Promenade')}` }
-            ],
+            : [],
         hotels: (nearby.nearbyHotels && nearby.nearbyHotels.length > 0)
             ? nearby.nearbyHotels.map(h => ({
                 name: h.name,
@@ -134,16 +131,16 @@ export const getDestinationMaster = async (cityName) => {
                 type: "Standard / Deluxe",
                 location: h.address || cityName.trim()
             }))
-            : [{ name: `${cityName.trim()} Central Hotel`, rating: 4.5, price: "₹3,500/night", type: "Deluxe", location: cityName.trim() }],
+            : [],
         restaurants: (nearby.nearbyRestaurants && nearby.nearbyRestaurants.length > 0)
             ? nearby.nearbyRestaurants.map(r => ({
                 name: r.name,
-                cuisine: r.cuisine || "Local & Multi-Cuisine",
-                rating: r.rating || 4.5,
-                price: r.cost || "₹800 for two",
-                specialty: "Regional specialties"
+                rating: r.rating || 4.6,
+                cuisine: r.cuisine || "Local Food",
+                priceRange: r.cost || "₹800 for two",
+                famousFor: "Authentic Flavors"
             }))
-            : [{ name: `${cityName.trim()} Flavors Bistro`, cuisine: "Local Dishes", rating: 4.6, price: "₹700 for two", specialty: "Regional Thali" }]
+            : []
     };
 };
 

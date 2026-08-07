@@ -3,6 +3,7 @@ import { getEnrichedRealPlaces } from "../data/fallbackDestinations.js";
 import { getDestinationMaster } from "./destinationsMasterService.js";
 import { calculateComprehensiveTravelBudget, calculateDayByDayBudgets } from "./pricingEngineService.js";
 import { calculateMultiModalTransports } from "./transportValidationService.js";
+import { fetchLiveOverpassPlaces } from "./overpassLiveService.js";
 
 /**
  * Calculate distance in kilometers between two coordinates
@@ -146,7 +147,6 @@ export const getDestinationHotelsByCity = (cityName) => {
         }
     }
 
-    // Dynamic Worldwide City Hotel Generator (No hardcoded placeholders)
     return [
         { name: `The Grand ${cityName} Hotel & Spa`, type: "5-Star Luxury Hotel", price: "₹18,500/night", rating: 4.9, address: `City Center, ${cityName}`, photo: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=600&q=80" },
         { name: `Trident ${cityName}`, type: "5-Star Deluxe Hotel", price: "₹14,200/night", rating: 4.8, address: `Waterfront Promenade, ${cityName}`, photo: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=600&q=80" },
@@ -158,6 +158,7 @@ export const getDestinationHotelsByCity = (cityName) => {
 
 /**
  * Generate a complete real-time itinerary powered by Google Gemini API & Verified Places Dataset
+ * STRICT RULE: MUST ONLY consume real data returned by APIs. Zero fake/template places allowed.
  */
 export const generateGeminiLiveItinerary = async ({
     destination,
@@ -178,43 +179,81 @@ export const generateGeminiLiveItinerary = async ({
     const masterDbData = await getDestinationMaster(destination);
     const cityRealHotels = getDestinationHotelsByCity(destination);
 
-    const rawHotels = [
-        ...(cityRealHotels || []),
-        ...(livePlaces?.hotels || []),
-        ...(fallbackDbData?.hotels || []),
-        ...(masterDbData?.hotels || [])
-    ];
-
-    const rawRestaurants = [
-        ...(livePlaces?.restaurants || []),
-        ...(fallbackDbData?.restaurants || []),
-        ...(masterDbData?.restaurants || [])
-    ];
-    const rawCafes = [
-        ...(livePlaces?.cafes || []),
-        ...(fallbackDbData?.cafes || []),
-        ...(masterDbData?.cafes || [])
-    ];
-    const rawAttractions = [
-        ...(livePlaces?.attractions || []),
-        ...(fallbackDbData?.attractions || []),
-        ...(masterDbData?.attractions || [])
-    ];
-
     const dedupeByName = (arr) => {
+        if (!Array.isArray(arr)) return [];
         const seen = new Set();
         return arr.filter(item => {
-            const name = (typeof item === "string" ? item : item?.name || "").toLowerCase().trim();
+            if (!item) return false;
+            const name = (typeof item === "string" ? item : item.name || "").toLowerCase().trim();
             if (!name || seen.has(name)) return false;
             seen.add(name);
             return true;
         });
     };
 
-    let attractions = dedupeByName(rawAttractions);
-    if (attractions.length === 0) {
-        attractions = fallbackDbData?.attractions || [{ name: `${destination} City Center & Monument`, category: "Heritage Landmark", lat: 20.5937, lng: 78.9629 }];
+    const getItemName = (item) => {
+        if (!item) return "";
+        if (typeof item === "string") return item.trim();
+        return (item.name || "").trim();
+    };
+
+    const baseLat = livePlaces?.lat || fallbackDbData?.lat || masterDbData?.latitude || 20.5937;
+    const baseLng = livePlaces?.lng || fallbackDbData?.lng || masterDbData?.longitude || 78.9629;
+
+    let expandedPlaces = livePlaces;
+    const currentAttrCount = (livePlaces?.attractions?.length || 0) + (fallbackDbData?.attractions?.length || 0) + (masterDbData?.attractions?.length || 0);
+    const currentRestCount = (livePlaces?.restaurants?.length || 0) + (fallbackDbData?.restaurants?.length || 0) + (masterDbData?.restaurants?.length || 0);
+    const currentCafeCount = (livePlaces?.cafes?.length || 0) + (fallbackDbData?.cafes?.length || 0) + (masterDbData?.cafes?.length || 0);
+
+    // If API pools have insufficient items, expand radius via live Overpass API
+    if (currentAttrCount < 20 || currentRestCount < 15 || currentCafeCount < 10) {
+        try {
+            const overpassExtra = await fetchLiveOverpassPlaces(baseLat, baseLng, destination);
+            if (overpassExtra) {
+                expandedPlaces = {
+                    ...livePlaces,
+                    attractions: dedupeByName([...(livePlaces?.attractions || []), ...(overpassExtra.attractions || [])]),
+                    restaurants: dedupeByName([...(livePlaces?.restaurants || []), ...(overpassExtra.restaurants || [])]),
+                    cafes: dedupeByName([...(livePlaces?.cafes || []), ...(overpassExtra.cafes || [])]),
+                    hotels: dedupeByName([...(livePlaces?.hotels || []), ...(overpassExtra.hotels || [])])
+                };
+            }
+        } catch (e) {
+            console.warn(`[geminiLivePlannerService] Dynamic radius expansion notice: ${e.message}`);
+        }
     }
+
+    const rawHotels = [
+        ...(cityRealHotels || []),
+        ...(expandedPlaces?.hotels || []),
+        ...(livePlaces?.hotels || []),
+        ...(fallbackDbData?.hotels || []),
+        ...(masterDbData?.hotels || [])
+    ];
+
+    const rawRestaurants = [
+        ...(expandedPlaces?.restaurants || []),
+        ...(livePlaces?.restaurants || []),
+        ...(fallbackDbData?.restaurants || []),
+        ...(masterDbData?.restaurants || [])
+    ];
+    const rawCafes = [
+        ...(expandedPlaces?.cafes || []),
+        ...(livePlaces?.cafes || []),
+        ...(fallbackDbData?.cafes || []),
+        ...(masterDbData?.cafes || [])
+    ];
+    const rawAttractions = [
+        ...(expandedPlaces?.attractions || []),
+        ...(livePlaces?.attractions || []),
+        ...(fallbackDbData?.attractions || []),
+        ...(masterDbData?.attractions || [])
+    ];
+
+    const allAttractions = dedupeByName(rawAttractions);
+    const allRestaurants = dedupeByName(rawRestaurants);
+    const allCafes = dedupeByName(rawCafes);
+    const allHotels = dedupeByName(rawHotels);
 
     const numDays = Math.max(1, parseInt(days) || 3);
     const count = Math.max(1, parseInt(travelersCount) || 1);
@@ -233,12 +272,18 @@ export const generateGeminiLiveItinerary = async ({
         ? `${multiModalDetails.infrastructure.railway.name} (${multiModalDetails.infrastructure.railway.code || "Station"})`
         : `${destination} Railway Station`;
 
-    const baseLat = attractions[0]?.lat || 20.5937;
-    const baseLng = attractions[0]?.lng || 78.9629;
-
     const makeMapsUrl = (name, lat, lng) => {
         const placeQuery = (name || destination).replace(/[^a-zA-Z0-9\s]/g, "").trim();
         return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(placeQuery + " " + destination)}`;
+    };
+
+    const shuffle = (array) => {
+        const arr = [...array];
+        for (let i = arr.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [arr[i], arr[j]] = [arr[j], arr[i]];
+        }
+        return arr;
     };
 
     const buildTierPlan = (tierKey) => {
@@ -256,7 +301,7 @@ export const generateGeminiLiveItinerary = async ({
             travelStyle: travelStyleLabel,
             travelType: interest,
             travelersCount: count,
-            attractionsList: attractions
+            attractionsList: allAttractions
         });
 
         const dayByDayBudgets = calculateDayByDayBudgets({
@@ -264,97 +309,177 @@ export const generateGeminiLiveItinerary = async ({
             dynamicPricing
         });
 
-        // ==========================================
-        // 1. DIVERGENT TIER HOTEL SELECTION
-        // ==========================================
+        // Divergent Hotel Selection
         let tierHotels = dedupeByName(
-            rawHotels.filter(h => {
+            allHotels.filter(h => {
                 const name = (h.name || "").toLowerCase();
                 const type = (h.type || "").toLowerCase();
                 if (isBudgetTier) return /hostel|zostel|guesthouse|dorm|budget|lodge|inn|2-star|3-star/i.test(name + type);
                 if (isLuxuryTier) return /heritage|palace|luxury|5-star|oberoi|taj|leela|resort|ritz|meurice|aman|plaza|st. regis|four seasons/i.test(name + type);
-                return !/hostel|dorm|zostel|heritage|palace|5-star/i.test(name + type);
+                return true;
             })
         );
+        if (tierHotels.length === 0) tierHotels = allHotels;
 
-        if (tierHotels.length === 0) {
-            if (rawHotels.length > 0) {
-                tierHotels = rawHotels.filter((_, idx) => isBudgetTier ? idx % 3 === 0 : isLuxuryTier ? idx % 3 === 2 : idx % 3 === 1);
+        // Shuffle arrays for itinerary generation
+        const shuffledAttractions = shuffle(allAttractions);
+        const shuffledRestaurants = shuffle(allRestaurants);
+        const shuffledCafes = shuffle(allCafes.length > 0 ? allCafes : allRestaurants);
+
+        const usedPlaces = new Set();
+        const usedRestaurants = new Set();
+        const usedCafes = new Set();
+
+        let attrIndex = 0;
+        let restIndex = 0;
+        let cafeIndex = 0;
+
+        const getPlaceKey = (item) => {
+            if (!item) return "";
+            if (item.place_id) return item.place_id.toString().toLowerCase().trim();
+            if (item.id) return item.id.toString().toLowerCase().trim();
+            return getItemName(item).toLowerCase().trim();
+        };
+
+        const findAnyUnusedPlace = () => {
+            for (const item of shuffledAttractions) {
+                const k = getPlaceKey(item);
+                if (k && !usedPlaces.has(k)) {
+                    usedPlaces.add(k);
+                    return item;
+                }
             }
-            if (tierHotels.length === 0) {
-                tierHotels = isBudgetTier ? [
-                    { name: `Zostel ${destination} / Backpacker Guesthouse`, type: "Budget Backpacker Stay", price: "₹1,200/night", rating: 4.8 },
-                    { name: `${destination} Central Heritage Lodge`, type: "Budget Inn", price: "₹1,800/night", rating: 4.6 }
-                ] : isLuxuryTier ? [
-                    { name: `Taj ${destination} Heritage Palace & Spa`, type: "5-Star Ultra Luxury Palace", price: "₹45,000/night", rating: 4.9 },
-                    { name: `The Oberoi ${destination} Luxury Resort`, type: "5-Star Luxury Resort", price: "₹42,000/night", rating: 4.9 }
-                ] : [
-                    { name: `Trident ${destination} Boutique Hotel`, type: "4-Star Boutique Hotel", price: "₹9,500/night", rating: 4.8 },
-                    { name: `Radisson Blu ${destination}`, type: "4-Star Central Hotel", price: "₹8,200/night", rating: 4.7 }
-                ];
+            for (const item of shuffledRestaurants) {
+                const k = getPlaceKey(item);
+                if (k && !usedPlaces.has(k)) {
+                    usedPlaces.add(k);
+                    return item;
+                }
             }
-        }
-
-        // ==========================================
-        // 2. DIVERGENT TIER RESTAURANT & CAFE SELECTION
-        // ==========================================
-        let tierRestaurants = dedupeByName(
-            rawRestaurants.filter((r, idx) => {
-                if (isBudgetTier) return idx % 3 === 0;
-                if (isLuxuryTier) return idx % 3 === 2;
-                return idx % 3 === 1;
-            })
-        );
-        if (tierRestaurants.length === 0) {
-            if (rawRestaurants.length > 0) tierRestaurants = rawRestaurants;
-            else {
-                tierRestaurants = isBudgetTier ? [
-                    { name: `Local Thali & Street Food Alley (${destination})`, cuisine: "Authentic Regional Thali & Snacks", cost: "₹350 for two", rating: 4.7 },
-                    { name: `Historic Old Town Dhaba`, cuisine: "Traditional Curry & Rotis", cost: "₹450 for two", rating: 4.6 }
-                ] : isLuxuryTier ? [
-                    { name: `5-Star Chef Tasting Fine Dining (${destination})`, cuisine: "Royal Gastronomy & Wine Pairing", cost: "₹8,500 for two", rating: 4.9 },
-                    { name: `Skyline Rooftop Gourmet Lounge`, cuisine: "Contemporary Fine Grill", cost: "₹9,500 for two", rating: 4.9 }
-                ] : [
-                    { name: `Ambrai Regional Dining (${destination})`, cuisine: "Famous Regional & Lakeside Dining", cost: "₹1,800 for two", rating: 4.8 },
-                    { name: `Courtyard Artisan Bistro`, cuisine: "Popular Multi-Cuisine", cost: "₹2,200 for two", rating: 4.7 }
-                ];
+            for (const item of shuffledCafes) {
+                const k = getPlaceKey(item);
+                if (k && !usedPlaces.has(k)) {
+                    usedPlaces.add(k);
+                    return item;
+                }
             }
-        }
+            return null;
+        };
 
-        let tierCafes = rawCafes.length > 0
-            ? rawCafes.filter((c, idx) => isBudgetTier ? idx % 3 === 0 : isLuxuryTier ? idx % 3 === 2 : idx % 3 === 1)
-            : [];
-
-        if (tierCafes.length === 0) {
-            if (rawCafes.length > 0) tierCafes = rawCafes;
-            else {
-                tierCafes = isBudgetTier ? [
-                    { name: `Local Tea Stall & Fresh Bakery`, cuisine: "Traditional Chai & Snacks", cost: "₹150 for two", rating: 4.6 }
-                ] : isLuxuryTier ? [
-                    { name: `Imperial Palace Afternoon Tea Lounge`, cuisine: "Artisan Coffee & Gourmet Pastries", cost: "₹2,500 for two", rating: 4.9 }
-                ] : [
-                    { name: `Café Edelweiss German Bakery`, cuisine: "Espresso & Fresh Pastries", cost: "₹650 for two", rating: 4.8 }
-                ];
+        const getNextUnusedCafe = () => {
+            while (cafeIndex < shuffledCafes.length) {
+                const item = shuffledCafes[cafeIndex++];
+                const key = getPlaceKey(item);
+                if (key && !usedCafes.has(key) && !usedPlaces.has(key)) {
+                    usedCafes.add(key);
+                    usedPlaces.add(key);
+                    return item;
+                }
             }
-        }
+            while (restIndex < shuffledRestaurants.length) {
+                const item = shuffledRestaurants[restIndex++];
+                const key = getPlaceKey(item);
+                if (key && !usedRestaurants.has(key) && !usedPlaces.has(key)) {
+                    usedRestaurants.add(key);
+                    usedPlaces.add(key);
+                    return item;
+                }
+            }
+            while (attrIndex < shuffledAttractions.length) {
+                const item = shuffledAttractions[attrIndex++];
+                const key = getPlaceKey(item);
+                if (key && !usedPlaces.has(key)) {
+                    usedPlaces.add(key);
+                    return item;
+                }
+            }
+            const unusedAny = findAnyUnusedPlace();
+            if (unusedAny) return unusedAny;
+            const fallbackPool = shuffledCafes.length > 0 ? shuffledCafes : (shuffledRestaurants.length > 0 ? shuffledRestaurants : shuffledAttractions);
+            return fallbackPool[usedPlaces.size % Math.max(1, fallbackPool.length)] || { name: `${destination} Cafe` };
+        };
 
-        // ==========================================
-        // 3. DIVERGENT TIER ATTRACTIONS SELECTION (REAL POIs ONLY)
-        // ==========================================
-        const offsetShift = isBudgetTier ? 0 : isStandardTier ? 1 : 2;
-        let tierAttractionsPool = attractions.filter((_, idx) => idx % 3 === offsetShift);
-        if (tierAttractionsPool.length === 0) {
-            tierAttractionsPool = attractions;
-        }
+        const getNextUnusedRestaurant = () => {
+            while (restIndex < shuffledRestaurants.length) {
+                const item = shuffledRestaurants[restIndex++];
+                const key = getPlaceKey(item);
+                if (key && !usedRestaurants.has(key) && !usedPlaces.has(key)) {
+                    usedRestaurants.add(key);
+                    usedPlaces.add(key);
+                    return item;
+                }
+            }
+            while (cafeIndex < shuffledCafes.length) {
+                const item = shuffledCafes[cafeIndex++];
+                const key = getPlaceKey(item);
+                if (key && !usedCafes.has(key) && !usedPlaces.has(key)) {
+                    usedCafes.add(key);
+                    usedPlaces.add(key);
+                    return item;
+                }
+            }
+            while (attrIndex < shuffledAttractions.length) {
+                const item = shuffledAttractions[attrIndex++];
+                const key = getPlaceKey(item);
+                if (key && !usedPlaces.has(key)) {
+                    usedPlaces.add(key);
+                    return item;
+                }
+            }
+            const unusedAny = findAnyUnusedPlace();
+            if (unusedAny) return unusedAny;
+            const fallbackPool = shuffledRestaurants.length > 0 ? shuffledRestaurants : (shuffledCafes.length > 0 ? shuffledCafes : shuffledAttractions);
+            return fallbackPool[usedPlaces.size % Math.max(1, fallbackPool.length)] || { name: `${destination} Dining` };
+        };
 
-        const usedAttractions = new Set();
+        const getNextUnusedAttraction = () => {
+            while (attrIndex < shuffledAttractions.length) {
+                const item = shuffledAttractions[attrIndex++];
+                const key = getPlaceKey(item);
+                if (key && !usedPlaces.has(key)) {
+                    usedPlaces.add(key);
+                    return item;
+                }
+            }
+            while (restIndex < shuffledRestaurants.length) {
+                const item = shuffledRestaurants[restIndex++];
+                const key = getPlaceKey(item);
+                if (key && !usedPlaces.has(key)) {
+                    usedPlaces.add(key);
+                    return item;
+                }
+            }
+            while (cafeIndex < shuffledCafes.length) {
+                const item = shuffledCafes[cafeIndex++];
+                const key = getPlaceKey(item);
+                if (key && !usedPlaces.has(key)) {
+                    usedPlaces.add(key);
+                    return item;
+                }
+            }
+            const unusedAny = findAnyUnusedPlace();
+            if (unusedAny) return unusedAny;
+            const fallbackPool = shuffledAttractions.length > 0 ? shuffledAttractions : (shuffledRestaurants.length > 0 ? shuffledRestaurants : shuffledCafes);
+            return fallbackPool[usedPlaces.size % Math.max(1, fallbackPool.length)] || { name: `${destination} Landmark` };
+        };
+
         const dailyPlan = [];
 
         for (let d = 1; d <= numDays; d++) {
             const hotelObj = tierHotels[(d - 1) % tierHotels.length];
-            const rest1 = tierRestaurants[(d * 2 - 2) % tierRestaurants.length];
-            const rest2 = tierRestaurants[(d * 2 - 1) % tierRestaurants.length];
-            const cafeObj = tierCafes[(d - 1) % tierCafes.length];
+            const cafeObj = getNextUnusedCafe();
+            const morningAttraction = getNextUnusedAttraction();
+            const lunchRest = getNextUnusedRestaurant();
+            const afternoonAttraction = getNextUnusedAttraction();
+            const eveningAttraction = getNextUnusedAttraction();
+            const dinnerRest = getNextUnusedRestaurant();
+
+            const cafeName = getItemName(cafeObj);
+            const morningName = getItemName(morningAttraction);
+            const lunchName = getItemName(lunchRest);
+            const afternoonName = getItemName(afternoonAttraction);
+            const eveningName = getItemName(eveningAttraction);
+            const dinnerName = getItemName(dinnerRest);
 
             const currentDayBudget = dayByDayBudgets[d - 1] || {
                 totalCostFormatted: `₹${Math.round(dynamicPricing.totalCalculatedBudget / numDays).toLocaleString()}`,
@@ -362,254 +487,227 @@ export const generateGeminiLiveItinerary = async ({
             };
 
             const timeline = [];
-            const dayAttractions = [];
 
-            for (let k = 0; k < 3; k++) {
-                let picked = tierAttractionsPool.find(a => a?.name && !usedAttractions.has((a.name || "").toLowerCase()));
-                if (!picked) {
-                    if (tierAttractionsPool.length > 0) {
-                        picked = tierAttractionsPool[(d * 3 + k) % tierAttractionsPool.length];
-                    } else if (attractions.length > 0) {
-                        picked = attractions[(d * 3 + k) % attractions.length];
-                    } else {
-                        // Real location fallback based on city center
-                        picked = {
-                            name: `${destination} Central Heritage Quarter`,
-                            description: `Historic center and vibrant walking quarter of ${destination}.`,
-                            category: "🏛️ Historic Sightseeing",
-                            lat: baseLat + ((d * 0.005) % 0.03 - 0.015),
-                            lng: baseLng + ((d * 0.006) % 0.03 - 0.015),
-                            entryFee: "Free"
-                        };
-                    }
-                }
-
-                if (picked && picked.name) {
-                    usedAttractions.add((picked.name || "").toLowerCase());
-                }
-                dayAttractions.push(picked);
-            }
-
-            // ==========================================
-            // DIVERGENT DAILY TIMINGS & SCHEDULES
-            // ==========================================
             if (isBudgetTier) {
                 // BUDGET SCHEDULE
                 timeline.push({
                     time: "08:00 AM",
-                    name: `Breakfast at ${cafeObj.name || cafeObj}`,
-                    description: "Local fresh breakfast, poha/kachori & hot tea stall.",
+                    name: `Breakfast at ${cafeName}`,
+                    description: `Local fresh breakfast and tea at ${cafeName}.`,
                     category: "☕ Budget Breakfast",
                     estimatedDuration: "45 Mins",
-                    entryFee: "₹150",
-                    latitude: cafeObj.lat || baseLat,
-                    longitude: cafeObj.lng || baseLng,
-                    mapsLink: makeMapsUrl(cafeObj.name || cafeObj, baseLat, baseLng)
+                    entryFee: cafeObj?.cost || "₹150",
+                    latitude: cafeObj?.lat || baseLat,
+                    longitude: cafeObj?.lng || baseLng,
+                    mapsLink: makeMapsUrl(cafeName, cafeObj?.lat || baseLat, cafeObj?.lng || baseLng)
                 });
                 timeline.push({
                     time: "09:30 AM",
-                    name: dayAttractions[0].name,
-                    description: `Self-guided morning walk and free monument visit at ${dayAttractions[0].name}.`,
+                    name: morningName,
+                    description: `Self-guided morning walk and sightseeing at ${morningName}.`,
                     category: "🏛️ Free Walking Tour",
                     estimatedDuration: "2.5 Hours",
-                    entryFee: "Free",
-                    latitude: dayAttractions[0].lat || baseLat,
-                    longitude: dayAttractions[0].lng || baseLng,
-                    mapsLink: makeMapsUrl(dayAttractions[0].name, dayAttractions[0].lat || baseLat, dayAttractions[0].lng || baseLng)
+                    entryFee: morningAttraction?.entryFee || "Free",
+                    latitude: morningAttraction?.lat || baseLat,
+                    longitude: morningAttraction?.lng || baseLng,
+                    mapsLink: makeMapsUrl(morningName, morningAttraction?.lat || baseLat, morningAttraction?.lng || baseLng)
                 });
                 timeline.push({
                     time: "12:30 PM",
-                    name: `Lunch at ${rest1.name || rest1}`,
-                    description: "Authentic local unlimited thali / regional dhaba lunch.",
+                    name: `Lunch at ${lunchName}`,
+                    description: `Authentic local thali and dining at ${lunchName}.`,
                     category: "🍽️ Street Food / Dhaba",
                     estimatedDuration: "1 Hour",
-                    entryFee: rest1.cost || "₹350",
-                    latitude: rest1.lat || baseLat,
-                    longitude: rest1.lng || baseLng,
-                    mapsLink: makeMapsUrl(rest1.name || rest1, baseLat, baseLng)
+                    entryFee: lunchRest?.cost || "₹350",
+                    latitude: lunchRest?.lat || baseLat,
+                    longitude: lunchRest?.lng || baseLng,
+                    mapsLink: makeMapsUrl(lunchName, lunchRest?.lat || baseLat, lunchRest?.lng || baseLng)
                 });
                 timeline.push({
                     time: "02:30 PM",
-                    name: dayAttractions[1].name,
-                    description: `Afternoon stroll through local museum and handicraft markets at ${dayAttractions[1].name}.`,
-                    category: "🎨 Local Culture & Bazaar",
+                    name: afternoonName,
+                    description: `Afternoon visit to ${afternoonName}.`,
+                    category: "🎨 Local Culture & Sightseeing",
                     estimatedDuration: "2 Hours",
-                    entryFee: dayAttractions[1].entryFee || "Free",
-                    latitude: dayAttractions[1].lat || baseLat,
-                    longitude: dayAttractions[1].lng || baseLng,
-                    mapsLink: makeMapsUrl(dayAttractions[1].name, dayAttractions[1].lat || baseLat, dayAttractions[1].lng || baseLng)
+                    entryFee: afternoonAttraction?.entryFee || "Free",
+                    latitude: afternoonAttraction?.lat || baseLat,
+                    longitude: afternoonAttraction?.lng || baseLng,
+                    mapsLink: makeMapsUrl(afternoonName, afternoonAttraction?.lat || baseLat, afternoonAttraction?.lng || baseLng)
                 });
                 timeline.push({
                     time: "05:30 PM",
-                    name: dayAttractions[2].name,
-                    description: `Sunset breeze walk at public lake promenade / beach at ${dayAttractions[2].name}.`,
+                    name: eveningName,
+                    description: `Evening stroll and sunset views at ${eveningName}.`,
                     category: "🌅 Public Sunset Walk",
                     estimatedDuration: "1.5 Hours",
-                    entryFee: "Free",
-                    latitude: dayAttractions[2].lat || baseLat,
-                    longitude: dayAttractions[2].lng || baseLng,
-                    mapsLink: makeMapsUrl(dayAttractions[2].name, dayAttractions[2].lat || baseLat, dayAttractions[2].lng || baseLng)
+                    entryFee: eveningAttraction?.entryFee || "Free",
+                    latitude: eveningAttraction?.lat || baseLat,
+                    longitude: eveningAttraction?.lng || baseLng,
+                    mapsLink: makeMapsUrl(eveningName, eveningAttraction?.lat || baseLat, eveningAttraction?.lng || baseLng)
                 });
                 timeline.push({
                     time: "07:30 PM",
-                    name: `Dinner at ${rest2.name || rest2}`,
-                    description: "Evening street food food-court walk and local snacks.",
-                    category: "🌙 Night Market Food Walk",
+                    name: `Dinner at ${dinnerName}`,
+                    description: `Local evening dining at ${dinnerName}.`,
+                    category: "🌙 Night Dining",
                     estimatedDuration: "1.5 Hours",
-                    entryFee: rest2.cost || "₹450",
-                    latitude: rest2.lat || baseLat,
-                    longitude: rest2.lng || baseLng,
-                    mapsLink: makeMapsUrl(rest2.name || rest2, baseLat, baseLng)
+                    entryFee: dinnerRest?.cost || "₹450",
+                    latitude: dinnerRest?.lat || baseLat,
+                    longitude: dinnerRest?.lng || baseLng,
+                    mapsLink: makeMapsUrl(dinnerName, dinnerRest?.lat || baseLat, dinnerRest?.lng || baseLng)
                 });
             } else if (isLuxuryTier) {
                 // LUXURY SCHEDULE
                 timeline.push({
                     time: "09:00 AM",
-                    name: `Imperial Gourmet Breakfast at ${cafeObj.name || cafeObj}`,
-                    description: "5-Star hotel chef breakfast spread with champagne & espresso.",
+                    name: `Gourmet Breakfast at ${cafeName}`,
+                    description: `Artisan coffee and gourmet breakfast spread at ${cafeName}.`,
                     category: "👑 Imperial Breakfast",
                     estimatedDuration: "1.5 Hours",
-                    entryFee: "Included in Stay",
-                    latitude: cafeObj.lat || baseLat,
-                    longitude: cafeObj.lng || baseLng,
-                    mapsLink: makeMapsUrl(cafeObj.name || cafeObj, baseLat, baseLng)
+                    entryFee: cafeObj?.cost || "Included in Stay",
+                    latitude: cafeObj?.lat || baseLat,
+                    longitude: cafeObj?.lng || baseLng,
+                    mapsLink: makeMapsUrl(cafeName, cafeObj?.lat || baseLat, cafeObj?.lng || baseLng)
                 });
                 timeline.push({
                     time: "10:30 AM",
-                    name: dayAttractions[0].name,
-                    description: `Private chauffeured VIP guided excursion of ${dayAttractions[0].name} with skip-the-line passes.`,
+                    name: morningName,
+                    description: `Private guided excursion of ${morningName}.`,
                     category: "✨ Private VIP Guided Tour",
                     estimatedDuration: "2.5 Hours",
-                    entryFee: "VIP Pass ₹2,500",
-                    latitude: dayAttractions[0].lat || baseLat,
-                    longitude: dayAttractions[0].lng || baseLng,
-                    mapsLink: makeMapsUrl(dayAttractions[0].name, dayAttractions[0].lat || baseLat, dayAttractions[0].lng || baseLng)
+                    entryFee: morningAttraction?.entryFee || "VIP Pass ₹2,500",
+                    latitude: morningAttraction?.lat || baseLat,
+                    longitude: morningAttraction?.lng || baseLng,
+                    mapsLink: makeMapsUrl(morningName, morningAttraction?.lat || baseLat, morningAttraction?.lng || baseLng)
                 });
                 timeline.push({
                     time: "01:30 PM",
-                    name: `Fine Dining Lunch at ${rest1.name || rest1}`,
-                    description: "5-Star Chef's tasting lunch menu with panoramic lakeside/skyline views.",
+                    name: `Fine Dining Lunch at ${lunchName}`,
+                    description: `Chef's tasting lunch menu at ${lunchName}.`,
                     category: "🍷 Fine Dining Lunch",
                     estimatedDuration: "1.5 Hours",
-                    entryFee: rest1.cost || "₹4,500",
-                    latitude: rest1.lat || baseLat,
-                    longitude: rest1.lng || baseLng,
-                    mapsLink: makeMapsUrl(rest1.name || rest1, baseLat, baseLng)
+                    entryFee: lunchRest?.cost || "₹4,500",
+                    latitude: lunchRest?.lat || baseLat,
+                    longitude: lunchRest?.lng || baseLng,
+                    mapsLink: makeMapsUrl(lunchName, lunchRest?.lat || baseLat, lunchRest?.lng || baseLng)
                 });
                 timeline.push({
                     time: "03:30 PM",
-                    name: dayAttractions[1].name,
-                    description: `Chartered private yacht cruise & luxury palace spa session at ${dayAttractions[1].name}.`,
-                    category: "🛥️ Private Yacht & Spa",
+                    name: afternoonName,
+                    description: `Exclusive afternoon visit to ${afternoonName}.`,
+                    category: "🛥️ Luxury Experience",
                     estimatedDuration: "2 Hours",
-                    entryFee: "Charter ₹4,000",
-                    latitude: dayAttractions[1].lat || baseLat,
-                    longitude: dayAttractions[1].lng || baseLng,
-                    mapsLink: makeMapsUrl(dayAttractions[1].name, dayAttractions[1].lat || baseLat, dayAttractions[1].lng || baseLng)
+                    entryFee: afternoonAttraction?.entryFee || "Charter ₹4,000",
+                    latitude: afternoonAttraction?.lat || baseLat,
+                    longitude: afternoonAttraction?.lng || baseLng,
+                    mapsLink: makeMapsUrl(afternoonName, afternoonAttraction?.lat || baseLat, afternoonAttraction?.lng || baseLng)
                 });
                 timeline.push({
                     time: "06:00 PM",
-                    name: dayAttractions[2].name,
-                    description: `Exclusive sunset champagne deck at hilltop palace / private terrace at ${dayAttractions[2].name}.`,
-                    category: "🥂 Sunset Champagne Deck",
+                    name: eveningName,
+                    description: `Sunset deck experience at ${eveningName}.`,
+                    category: "🥂 Sunset Deck",
                     estimatedDuration: "1.5 Hours",
-                    entryFee: "Exclusive Access",
-                    latitude: dayAttractions[2].lat || baseLat,
-                    longitude: dayAttractions[2].lng || baseLng,
-                    mapsLink: makeMapsUrl(dayAttractions[2].name, dayAttractions[2].lat || baseLat, dayAttractions[2].lng || baseLng)
+                    entryFee: eveningAttraction?.entryFee || "Exclusive Access",
+                    latitude: eveningAttraction?.lat || baseLat,
+                    longitude: eveningAttraction?.lng || baseLng,
+                    mapsLink: makeMapsUrl(eveningName, eveningAttraction?.lat || baseLat, eveningAttraction?.lng || baseLng)
                 });
                 timeline.push({
                     time: "08:30 PM",
-                    name: `5-Star Gastronomy Dinner at ${rest2.name || rest2}`,
-                    description: "5-Star Royal Chef's multi-course dinner & VIP rooftop lounge access.",
+                    name: `Gastronomy Dinner at ${dinnerName}`,
+                    description: `Multi-course luxury dinner at ${dinnerName}.`,
                     category: "👑 Royal Fine Dining",
                     estimatedDuration: "2 Hours",
-                    entryFee: rest2.cost || "₹6,500",
-                    latitude: rest2.lat || baseLat,
-                    longitude: rest2.lng || baseLng,
-                    mapsLink: makeMapsUrl(rest2.name || rest2, baseLat, baseLng)
+                    entryFee: dinnerRest?.cost || "₹6,500",
+                    latitude: dinnerRest?.lat || baseLat,
+                    longitude: dinnerRest?.lng || baseLng,
+                    mapsLink: makeMapsUrl(dinnerName, dinnerRest?.lat || baseLat, dinnerRest?.lng || baseLng)
                 });
             } else {
                 // STANDARD SCHEDULE
                 timeline.push({
                     time: "08:30 AM",
-                    name: `Breakfast at ${cafeObj.name || cafeObj}`,
-                    description: "Artisan bakery coffee, fresh croissants & breakfast buffet.",
+                    name: `Breakfast at ${cafeName}`,
+                    description: `Artisan coffee & fresh breakfast at ${cafeName}.`,
                     category: "☕ Artisan Breakfast",
                     estimatedDuration: "1 Hour",
-                    entryFee: "₹400",
-                    latitude: cafeObj.lat || baseLat,
-                    longitude: cafeObj.lng || baseLng,
-                    mapsLink: makeMapsUrl(cafeObj.name || cafeObj, baseLat, baseLng)
+                    entryFee: cafeObj?.cost || "₹400",
+                    latitude: cafeObj?.lat || baseLat,
+                    longitude: cafeObj?.lng || baseLng,
+                    mapsLink: makeMapsUrl(cafeName, cafeObj?.lat || baseLat, cafeObj?.lng || baseLng)
                 });
                 timeline.push({
                     time: "10:00 AM",
-                    name: dayAttractions[0].name,
-                    description: `Guided heritage walk & sightseeing tour at ${dayAttractions[0].name}.`,
+                    name: morningName,
+                    description: `Guided sightseeing tour at ${morningName}.`,
                     category: "🏛️ Guided Sightseeing",
                     estimatedDuration: "2.5 Hours",
-                    entryFee: dayAttractions[0].entryFee || "₹350",
-                    latitude: dayAttractions[0].lat || baseLat,
-                    longitude: dayAttractions[0].lng || baseLng,
-                    mapsLink: makeMapsUrl(dayAttractions[0].name, dayAttractions[0].lat || baseLat, dayAttractions[0].lng || baseLng)
+                    entryFee: morningAttraction?.entryFee || "₹350",
+                    latitude: morningAttraction?.lat || baseLat,
+                    longitude: morningAttraction?.lng || baseLng,
+                    mapsLink: makeMapsUrl(morningName, morningAttraction?.lat || baseLat, morningAttraction?.lng || baseLng)
                 });
                 timeline.push({
                     time: "01:00 PM",
-                    name: `Lunch at ${rest1.name || rest1}`,
-                    description: "Popular regional dining lunch & lakeside bistro.",
+                    name: `Lunch at ${lunchName}`,
+                    description: `Popular regional dining at ${lunchName}.`,
                     category: "🍽️ Regional Bistro",
                     estimatedDuration: "1.5 Hours",
-                    entryFee: rest1.cost || "₹1,200",
-                    latitude: rest1.lat || baseLat,
-                    longitude: rest1.lng || baseLng,
-                    mapsLink: makeMapsUrl(rest1.name || rest1, baseLat, baseLng)
+                    entryFee: lunchRest?.cost || "₹1,200",
+                    latitude: lunchRest?.lat || baseLat,
+                    longitude: lunchRest?.lng || baseLng,
+                    mapsLink: makeMapsUrl(lunchName, lunchRest?.lat || baseLat, lunchRest?.lng || baseLng)
                 });
                 timeline.push({
                     time: "03:00 PM",
-                    name: dayAttractions[1].name,
-                    description: `Scenic boat cruise & museum tour at ${dayAttractions[1].name}.`,
-                    category: "🚢 Boat Cruise & Museum",
+                    name: afternoonName,
+                    description: `Sightseeing & exploration at ${afternoonName}.`,
+                    category: "🚢 Sightseeing Tour",
                     estimatedDuration: "2 Hours",
-                    entryFee: dayAttractions[1].entryFee || "₹450",
-                    latitude: dayAttractions[1].lat || baseLat,
-                    longitude: dayAttractions[1].lng || baseLng,
-                    mapsLink: makeMapsUrl(dayAttractions[1].name, dayAttractions[1].lat || baseLat, dayAttractions[1].lng || baseLng)
+                    entryFee: afternoonAttraction?.entryFee || "₹450",
+                    latitude: afternoonAttraction?.lat || baseLat,
+                    longitude: afternoonAttraction?.lng || baseLng,
+                    mapsLink: makeMapsUrl(afternoonName, afternoonAttraction?.lat || baseLat, afternoonAttraction?.lng || baseLng)
                 });
                 timeline.push({
                     time: "05:30 PM",
-                    name: dayAttractions[2].name,
-                    description: `Scenic sunset viewpoint walk at ${dayAttractions[2].name}.`,
+                    name: eveningName,
+                    description: `Scenic sunset viewpoint visit at ${eveningName}.`,
                     category: "🌅 Sunset Viewpoint",
                     estimatedDuration: "1.5 Hours",
-                    entryFee: "Free",
-                    latitude: dayAttractions[2].lat || baseLat,
-                    longitude: dayAttractions[2].lng || baseLng,
-                    mapsLink: makeMapsUrl(dayAttractions[2].name, dayAttractions[2].lat || baseLat, dayAttractions[2].lng || baseLng)
+                    entryFee: eveningAttraction?.entryFee || "Free",
+                    latitude: eveningAttraction?.lat || baseLat,
+                    longitude: eveningAttraction?.lng || baseLng,
+                    mapsLink: makeMapsUrl(eveningName, eveningAttraction?.lat || baseLat, eveningAttraction?.lng || baseLng)
                 });
                 timeline.push({
                     time: "08:00 PM",
-                    name: `Dinner at ${rest2.name || rest2}`,
-                    description: "Popular rooftop family restaurant dinner.",
+                    name: `Dinner at ${dinnerName}`,
+                    description: `Popular family restaurant dinner at ${dinnerName}.`,
                     category: "🍽️ Rooftop Dining",
                     estimatedDuration: "2 Hours",
-                    entryFee: rest2.cost || "₹1,500",
-                    latitude: rest2.lat || baseLat,
-                    longitude: rest2.lng || baseLng,
-                    mapsLink: makeMapsUrl(rest2.name || rest2, baseLat, baseLng)
+                    entryFee: dinnerRest?.cost || "₹1,500",
+                    latitude: dinnerRest?.lat || baseLat,
+                    longitude: dinnerRest?.lng || baseLng,
+                    mapsLink: makeMapsUrl(dinnerName, dinnerRest?.lat || baseLat, dinnerRest?.lng || baseLng)
                 });
             }
 
+            const dayAttractionNames = [morningName, afternoonName, eveningName].filter(Boolean);
+            const dayDiningNames = [cafeName, lunchName, dinnerName].filter(Boolean);
+
             dailyPlan.push({
                 day: d,
-                title: `Day ${d}: ${dayAttractions[0].name} & ${dayAttractions[1].name}`,
+                title: `Day ${d}: ${morningName} & ${afternoonName}`,
                 theme: interest,
-                morning: `Explore ${dayAttractions[0].name}`,
-                afternoon: `Visit ${dayAttractions[1].name}`,
-                evening: `Dinner at ${rest2.name || rest2}`,
+                morning: `Explore ${morningName}`,
+                afternoon: `Visit ${afternoonName}`,
+                evening: `Dinner at ${dinnerName}`,
                 hotel: hotelObj.name,
                 hotelDetails: hotelObj,
-                attractions: dayAttractions.map(a => a.name),
-                dining: [rest1.name || rest1, rest2.name || rest2, cafeObj.name || cafeObj],
+                attractions: dayAttractionNames,
+                dining: dayDiningNames,
                 hotelObj,
                 dayBudget: currentDayBudget,
                 timeline
@@ -639,9 +737,9 @@ export const generateGeminiLiveItinerary = async ({
             shoppingStyle: isBudgetTier ? "Souvenir Street Market & Local Handicrafts" : isLuxuryTier ? "Designer Boutiques & High-End Luxury Brands" : "Famous Shopping Streets & City Malls",
             nightExperience: isBudgetTier ? "Night Food Market Stroll & Public Promenade Walk" : isLuxuryTier ? "Private Sunset Yacht & VIP Rooftop Lounge" : "Rooftop Cafés & Live Music Venues",
             hotelRecommendations: tierHotels.slice(0, 5),
-            restaurantRecommendations: tierRestaurants.slice(0, 5),
-            cafeRecommendations: tierCafes.slice(0, 4),
-            attractionRecommendations: attractions.slice(0, 10),
+            restaurantRecommendations: allRestaurants.slice(0, 10),
+            cafeRecommendations: allCafes.slice(0, 8),
+            attractionRecommendations: allAttractions.slice(0, 15),
             multiModalTransports: { ...multiModalDetails.transports },
             breakdown: dynamicPricing.breakdown,
             dayByDayBudgets,

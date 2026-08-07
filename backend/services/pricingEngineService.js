@@ -25,6 +25,53 @@ const WORLDWIDE_DESTINATIONS_MAP = {
     "kedarnath": { lat: 30.7346, lng: 79.0669, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
     "kathlal": { lat: 22.9566, lng: 73.0163, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
     "varanasi": { lat: 25.3176, lng: 82.9739, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "amritsar": { lat: 31.6340, lng: 74.8723, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "agra": { lat: 27.1767, lng: 78.0081, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "rishikesh": { lat: 30.0869, lng: 78.2676, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "haridwar": { lat: 29.9457, lng: 78.1642, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "pune": { lat: 18.5204, lng: 73.8567, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "surat": { lat: 21.1702, lng: 72.8311, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "vadodara": { lat: 22.3072, lng: 73.1812, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "rajkot": { lat: 22.3039, lng: 70.8022, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "indore": { lat: 22.7196, lng: 75.8577, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "bhopal": { lat: 23.2599, lng: 77.4126, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "nagpur": { lat: 21.1458, lng: 79.0882, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "nashik": { lat: 20.0059, lng: 73.7898, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "lucknow": { lat: 26.8467, lng: 80.9462, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "kanpur": { lat: 26.4499, lng: 80.3319, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "prayagraj": { lat: 25.4358, lng: 81.8463, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "ayodhya": { lat: 26.7922, lng: 82.1998, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "jodhpur": { lat: 26.2389, lng: 73.0243, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "jaisalmer": { lat: 26.9157, lng: 70.9083, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "pushkar": { lat: 26.4888, lng: 74.5509, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "mount abu": { lat: 24.5926, lng: 72.7156, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "kochi": { lat: 9.9312, lng: 76.2673, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "munnar": { lat: 10.0889, lng: 77.0595, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "alleppey": { lat: 9.4981, lng: 76.3388, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "wayanad": { lat: 11.6854, lng: 76.1320, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "gokarna": { lat: 14.5479, lng: 74.3188, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "hampi": { lat: 15.3350, lng: 76.4600, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "mysore": { lat: 12.2958, lng: 76.6394, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "pondicherry": { lat: 11.9416, lng: 79.8083, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "ooty": { lat: 11.4102, lng: 76.6950, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "darjeeling": { lat: 27.0410, lng: 88.2663, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "gangtok": { lat: 27.3389, lng: 88.6065, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "chandigarh": { lat: 30.7333, lng: 76.7794, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "dehradun": { lat: 30.3165, lng: 78.0322, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "dharamshala": { lat: 32.2190, lng: 76.3234, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+    "dalhousie": { lat: 32.5401, lng: 75.9863, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" },
+
+    // South Asian Regional Neighbor Cities (Pakistan, Nepal, Bhutan, Sri Lanka, Bangladesh, Maldives)
+    "nankana sahib": { lat: 31.4492, lng: 73.7124, country: "Pakistan", isIntl: true, isRegional: true, currency: "PKR", rateToINR: 0.30, tier: "Affordable" },
+    "nankana": { lat: 31.4492, lng: 73.7124, country: "Pakistan", isIntl: true, isRegional: true, currency: "PKR", rateToINR: 0.30, tier: "Affordable" },
+    "lahore": { lat: 31.5204, lng: 74.3587, country: "Pakistan", isIntl: true, isRegional: true, currency: "PKR", rateToINR: 0.30, tier: "Affordable" },
+    "kartarpur": { lat: 32.0833, lng: 75.0167, country: "Pakistan", isIntl: true, isRegional: true, currency: "PKR", rateToINR: 0.30, tier: "Affordable" },
+    "kathmandu": { lat: 27.7172, lng: 85.3240, country: "Nepal", isIntl: true, isRegional: true, currency: "NPR", rateToINR: 0.625, tier: "Affordable" },
+    "pokhara": { lat: 28.2096, lng: 83.9856, country: "Nepal", isIntl: true, isRegional: true, currency: "NPR", rateToINR: 0.625, tier: "Affordable" },
+    "colombo": { lat: 6.9271, lng: 79.8612, country: "Sri Lanka", isIntl: true, isRegional: true, currency: "LKR", rateToINR: 0.27, tier: "Affordable" },
+    "male": { lat: 4.1755, lng: 73.5093, country: "Maldives", isIntl: true, isRegional: true, currency: "MVR", rateToINR: 5.4, tier: "Moderate" },
+    "thimphu": { lat: 27.4728, lng: 89.6393, country: "Bhutan", isIntl: true, isRegional: true, currency: "BTN", rateToINR: 1.0, tier: "Affordable" },
+    "dhaka": { lat: 23.8103, lng: 90.4125, country: "Bangladesh", isIntl: true, isRegional: true, currency: "BDT", rateToINR: 0.76, tier: "Affordable" },
 
     // International Destinations - North & South America
     "mexico city": { lat: 19.4326, lng: -99.1332, country: "Mexico", isIntl: true, currency: "MXN", rateToINR: 4.85, tier: "Moderate" },
@@ -63,7 +110,7 @@ const WORLDWIDE_DESTINATIONS_MAP = {
  * Haversine formula to compute distance in kilometers
  */
 const calculateHaversineKm = (lat1, lon1, lat2, lon2) => {
-    if (!lat1 || !lon1 || !lat2 || !lon2) return 1000;
+    if (!lat1 || !lon1 || !lat2 || !lon2) return 500;
     const R = 6371;
     const dLat = (lat2 - lat1) * Math.PI / 180;
     const dLon = (lon2 - lon1) * Math.PI / 180;
@@ -90,27 +137,32 @@ export const resolveCityCoords = (cityName) => {
         }
     }
 
-    // Dynamic International Detection for any unlisted city outside India
+    // Dynamic International & Domestic Detection for any unlisted city
     const indianKeywords = [
-        "india", "gujarat", "maharashtra", "rajasthan", "karnataka", "kerala", "tamil nadu",
-        "ahmedabad", "mumbai", "delhi", "bengaluru", "chennai", "kolkata", "hyderabad", "goa",
-        "jaipur", "udaipur", "manali", "shimla", "srinagar", "leh", "kedarnath", "kathlal", "varanasi"
+        "india", "pakistan", "nepal", "bhutan", "sri lanka", "bangladesh", "maldives", "myanmar",
+        "gujarat", "maharashtra", "rajasthan", "karnataka", "kerala", "tamil nadu", "punjab", "haryana",
+        "uttar pradesh", "uttarakhand", "himachal", "kashmir", "ladakh", "sahib", "gurdwara", "dham", "mandir",
+        "ahmedabad", "mumbai", "delhi", "bengaluru", "chennai", "kolkata", "hyderabad", "goa", "jaipur", "udaipur",
+        "manali", "shimla", "srinagar", "leh", "kedarnath", "kathlal", "varanasi", "amritsar", "nankana", "lahore",
+        "kartarpur", "agra", "rishikesh", "haridwar", "pune", "surat", "vadodara", "rajkot", "indore", "bhopal"
     ];
-    const isDomestic = indianKeywords.some(k => norm.includes(k));
+    const isDomesticOrRegional = indianKeywords.some(k => norm.includes(k));
 
-    if (!isDomestic) {
+    if (!isDomesticOrRegional) {
         return {
             lat: 40.7128,
             lng: -74.0060,
             country: cityName,
             isIntl: true,
+            isRegional: false,
             currency: "USD",
             rateToINR: 83.5,
             tier: "Moderate"
         };
     }
 
-    return { lat: 20.5937, lng: 78.9629, country: "India", isIntl: false, currency: "INR", rateToINR: 1.0, tier: "Domestic" };
+    // Default for unlisted domestic / regional South Asian locations: Central India coordinates
+    return { lat: 25.0000, lng: 78.0000, country: "India", isIntl: false, isRegional: true, currency: "INR", rateToINR: 1.0, tier: "Domestic" };
 };
 
 /**
@@ -121,36 +173,41 @@ export const calculateDynamicFlightPrice = (originName, destinationName, travelS
     const dest = resolveCityCoords(destinationName);
 
     const distKm = calculateHaversineKm(orig.lat, orig.lng, dest.lat, dest.lng);
-    const isInternational = dest.isIntl || distKm > 2000;
+    const isInternational = (dest.isIntl && !dest.isRegional) || distKm > 3000;
+    const isRegionalIntl = dest.isIntl && dest.isRegional;
 
-    let economyPrice = 5400;
-    let businessPrice = 18500;
+    let economyPrice = 4500;
+    let businessPrice = 14000;
 
     if (isInternational) {
         if (distKm > 8000) {
-            // Transcontinental / Long-haul (e.g., India to Mexico, USA, Canada, Australia, South America)
-            economyPrice = 115000 + Math.round((distKm - 8000) * 4.5);
-            businessPrice = 320000 + Math.round((distKm - 8000) * 12);
+            // Transcontinental / Long-haul (e.g., India to USA, Canada, Australia, South America)
+            economyPrice = 65000 + Math.round((distKm - 8000) * 3);
+            businessPrice = 180000 + Math.round((distKm - 8000) * 8);
         } else if (distKm > 4000) {
             // Medium-haul International (e.g., Europe, UK, Japan)
-            economyPrice = 62000 + Math.round((distKm - 4000) * 4);
-            businessPrice = 165000 + Math.round((distKm - 4000) * 10);
+            economyPrice = 38000 + Math.round((distKm - 4000) * 2.5);
+            businessPrice = 95000 + Math.round((distKm - 4000) * 6);
         } else {
             // Short-haul International (e.g., Dubai, Thailand, Singapore, Bali)
-            economyPrice = 24000 + Math.round(distKm * 3.5);
-            businessPrice = 68000 + Math.round(distKm * 8);
+            economyPrice = 15000 + Math.round(distKm * 2.5);
+            businessPrice = 42000 + Math.round(distKm * 5);
         }
+    } else if (isRegionalIntl) {
+        // Regional Neighbor Flights/Transit (e.g., India -> Pakistan, Nepal, Sri Lanka, Bhutan)
+        economyPrice = 4500 + Math.round(distKm * 2.0);
+        businessPrice = 12500 + Math.round(distKm * 4.5);
     } else {
         // Domestic India Flights / Transit
         if (distKm < 500) {
-            economyPrice = 3200;
-            businessPrice = 11000;
+            economyPrice = 2200;
+            businessPrice = 7500;
         } else if (distKm < 1500) {
-            economyPrice = 5400;
-            businessPrice = 18500;
+            economyPrice = 4200;
+            businessPrice = 12500;
         } else {
-            economyPrice = 7800;
-            businessPrice = 24000;
+            economyPrice = 5800;
+            businessPrice = 16500;
         }
     }
 
@@ -159,6 +216,7 @@ export const calculateDynamicFlightPrice = (originName, destinationName, travelS
 
     return {
         isInternational,
+        isRegionalIntl,
         distanceKm: distKm,
         lowestEconomy: `₹${economyPrice.toLocaleString('en-IN')}`,
         businessClass: `₹${businessPrice.toLocaleString('en-IN')}`,
@@ -172,28 +230,33 @@ export const calculateDynamicFlightPrice = (originName, destinationName, travelS
  */
 export const calculateDynamicHotelRate = (destinationName, budgetTier = "Medium", travelStyle = "Leisure") => {
     const dest = resolveCityCoords(destinationName);
-    const isIntl = dest.isIntl;
-    const countryTier = dest.tier || "Moderate";
+    const isIntl = dest.isIntl && !dest.isRegional;
+    const isRegional = dest.isRegional;
+    const countryTier = dest.tier || "Domestic";
 
-    let budgetHostel = 1200;
-    let standardHotel = 3800;
-    let luxuryResort = 14500;
+    let budgetHostel = 900;
+    let standardHotel = 2800;
+    let luxuryResort = 12000;
 
     if (isIntl) {
         if (countryTier === "Very High") {
-            budgetHostel = 4800;
-            standardHotel = 14500;
-            luxuryResort = 48000;
+            budgetHostel = 3800;
+            standardHotel = 9500;
+            luxuryResort = 32000;
         } else if (countryTier === "Affordable") {
-            budgetHostel = 1800;
-            standardHotel = 5500;
-            luxuryResort = 22000;
+            budgetHostel = 1200;
+            standardHotel = 3500;
+            luxuryResort = 14000;
         } else {
             // Moderate Country Tier (e.g. Mexico, Dubai, Italy, Spain, Canada)
-            budgetHostel = 3200;
-            standardHotel = 9500;
-            luxuryResort = 35000;
+            budgetHostel = 2400;
+            standardHotel = 6500;
+            luxuryResort = 22000;
         }
+    } else if (isRegional) {
+        budgetHostel = 1000;
+        standardHotel = 3200;
+        luxuryResort = 14000;
     }
 
     let selectedRate = standardHotel;
@@ -235,48 +298,49 @@ const parseTravelersCount = (travelerCategory, customCount) => {
 export const calculateComprehensiveTravelBudget = ({
     originName = "Ahmedabad",
     destinationName = "Mexico City",
-    days = 30,
+    days = 3,
     budgetTier = "Medium",
     travelStyle = "Leisure",
     travelType = "Solo",
     travelersCount: rawTravelersCount,
     attractionsList = []
 }) => {
-    const numDays = Math.max(1, parseInt(days) || 5);
+    const numDays = Math.max(1, parseInt(days) || 3);
     const count = parseTravelersCount(travelType, rawTravelersCount);
 
     const destMeta = resolveCityCoords(destinationName);
     const flightInfo = calculateDynamicFlightPrice(originName, destinationName, travelStyle);
     const hotelInfo = calculateDynamicHotelRate(destinationName, budgetTier, travelStyle);
 
-    const isIntl = flightInfo.isInternational || destMeta.isIntl;
-    const countryTier = destMeta.tier || "Moderate";
+    const isIntl = flightInfo.isInternational;
+    const isRegional = destMeta.isRegional;
+    const countryTier = destMeta.tier || "Domestic";
 
     // Daily per-person food cost
-    let dailyFoodCostPerPerson = 1400;
+    let dailyFoodCostPerPerson = 900;
     if (isIntl) {
-        if (countryTier === "Very High") dailyFoodCostPerPerson = budgetTier === "Luxury" ? 14000 : budgetTier === "Low" ? 3200 : 6500;
-        else if (countryTier === "Affordable") dailyFoodCostPerPerson = budgetTier === "Luxury" ? 6500 : budgetTier === "Low" ? 1200 : 2500;
-        else dailyFoodCostPerPerson = budgetTier === "Luxury" ? 12000 : budgetTier === "Low" ? 1800 : 3800; // Moderate (Mexico, Dubai)
+        if (countryTier === "Very High") dailyFoodCostPerPerson = budgetTier === "Luxury" ? 9500 : budgetTier === "Low" ? 2200 : 4500;
+        else if (countryTier === "Affordable") dailyFoodCostPerPerson = budgetTier === "Luxury" ? 4500 : budgetTier === "Low" ? 800 : 1800;
+        else dailyFoodCostPerPerson = budgetTier === "Luxury" ? 7500 : budgetTier === "Low" ? 1400 : 2800;
     } else {
-        dailyFoodCostPerPerson = budgetTier === "Luxury" ? 4500 : budgetTier === "Low" ? 600 : 1400;
+        dailyFoodCostPerPerson = budgetTier === "Luxury" ? 3500 : budgetTier === "Low" ? 400 : 900;
     }
 
     // Daily per-room/cab local transit & commute
-    let dailyTransitCostPerVehicle = 800;
+    let dailyTransitCostPerVehicle = 600;
     if (isIntl) {
-        if (countryTier === "Very High") dailyTransitCostPerVehicle = budgetTier === "Luxury" ? 9500 : budgetTier === "Low" ? 1500 : 3800;
-        else if (countryTier === "Affordable") dailyTransitCostPerVehicle = budgetTier === "Luxury" ? 3500 : budgetTier === "Low" ? 500 : 1200;
-        else dailyTransitCostPerVehicle = budgetTier === "Luxury" ? 6500 : budgetTier === "Low" ? 800 : 1800;
+        if (countryTier === "Very High") dailyTransitCostPerVehicle = budgetTier === "Luxury" ? 6500 : budgetTier === "Low" ? 1000 : 2800;
+        else if (countryTier === "Affordable") dailyTransitCostPerVehicle = budgetTier === "Luxury" ? 2500 : budgetTier === "Low" ? 400 : 900;
+        else dailyTransitCostPerVehicle = budgetTier === "Luxury" ? 4500 : budgetTier === "Low" ? 600 : 1500;
     } else {
-        dailyTransitCostPerVehicle = budgetTier === "Luxury" ? 2800 : budgetTier === "Low" ? 250 : 800;
+        dailyTransitCostPerVehicle = budgetTier === "Luxury" ? 2000 : budgetTier === "Low" ? 200 : 600;
     }
 
     // Admission passes per person
-    let attractionTicketsPerPerson = isIntl ? (numDays * 1800) : (numDays * 450);
+    let attractionTicketsPerPerson = isIntl ? (numDays * 1200) : (numDays * 350);
 
     const isShortDomesticDrive = !isIntl && flightInfo.distanceKm < 300;
-    const baseTravelCostPerPerson = isShortDomesticDrive ? 800 : flightInfo.chosenFlightCost;
+    const baseTravelCostPerPerson = isShortDomesticDrive ? 600 : flightInfo.chosenFlightCost;
 
     // Scale by person count & duration
     const totalFlightCost = baseTravelCostPerPerson * count;
@@ -286,28 +350,20 @@ export const calculateComprehensiveTravelBudget = ({
     const totalTransitCost = dailyTransitCostPerVehicle * numDays * roomCount;
     const attractionTicketsTotal = attractionTicketsPerPerson * count;
 
-    // International mandatory visa, travel insurance, airport transfer & surcharges
-    const visaCostPerPerson = isIntl ? 8500 : 0;
-    const insuranceCostPerPerson = isIntl ? 4500 : 0;
-    const airportTaxesPerPerson = isIntl ? 6500 : 0;
+    // Optional fees
+    const visaCostPerPerson = (isIntl && !isRegional) ? 3500 : 0;
+    const insuranceCostPerPerson = isIntl ? 1200 : 0;
+    const airportTaxesPerPerson = (isIntl && !isRegional) ? 2500 : 0;
 
     const totalVisaCost = visaCostPerPerson * count;
     const totalInsuranceCost = insuranceCostPerPerson * count;
     const totalAirportTaxes = airportTaxesPerPerson * count;
 
-    const shoppingEstimate = (isIntl ? 18000 : isShortDomesticDrive ? 1500 : 3500) * count;
-    const emergencyReserve = (isIntl ? 15000 : isShortDomesticDrive ? 1000 : 2500) * roomCount;
+    const shoppingEstimate = (isIntl ? (isRegional ? 2500 : 6000) : isShortDomesticDrive ? 800 : 1500) * count;
+    const emergencyReserve = (isIntl ? (isRegional ? 1500 : 4000) : isShortDomesticDrive ? 500 : 1000) * roomCount;
     const taxesEstimate = Math.round(totalHotelCost * 0.12);
 
     let totalCalculatedBudget = totalFlightCost + totalHotelCost + totalFoodCost + totalTransitCost + attractionTicketsTotal + totalVisaCost + totalInsuranceCost + totalAirportTaxes + shoppingEstimate + emergencyReserve + taxesEstimate;
-
-    // REQUIREMENT 10: Validation Guard for Long-Haul International Trips (e.g. India -> Mexico 30 days)
-    if (isIntl && flightInfo.distanceKm > 5000 && numDays >= 20) {
-        const minTierBound = budgetTier === "Luxury" ? 1850000 : budgetTier === "Low" ? 315000 : 580000;
-        if (totalCalculatedBudget < minTierBound * count) {
-            totalCalculatedBudget = minTierBound * count;
-        }
-    }
 
     const perPersonTotal = Math.round(totalCalculatedBudget / count);
 
@@ -332,7 +388,7 @@ export const calculateComprehensiveTravelBudget = ({
         perPersonTotalFormatted: `₹${perPersonTotal.toLocaleString('en-IN')}`,
         breakdown: {
             flights: {
-                label: isShortDomesticDrive ? `Road Transit / Intercity Cab (${count} ${count === 1 ? 'Person' : 'Persons'})` : `Return Airfare & Airport Taxes (${count} ${count === 1 ? 'Passenger' : 'Passengers'})`,
+                label: isShortDomesticDrive ? `Road Transit / Intercity Cab (${count} ${count === 1 ? 'Person' : 'Persons'})` : `Return Travel (${count} ${count === 1 ? 'Passenger' : 'Passengers'})`,
                 cost: totalFlightCost + totalAirportTaxes,
                 costFormatted: `₹${(totalFlightCost + totalAirportTaxes).toLocaleString('en-IN')}`,
                 details: isShortDomesticDrive ? `Express highway route (${flightInfo.distanceKm} km)` : `${flightInfo.routeSummary} @ ₹${flightInfo.chosenFlightCost.toLocaleString('en-IN')}/person`

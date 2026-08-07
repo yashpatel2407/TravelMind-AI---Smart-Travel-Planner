@@ -27,6 +27,25 @@ const MyTrips = () => {
         fetchMyTrips();
     }, []);
 
+
+
+    const handleCompleteTrip = async (id) => {
+        if (!window.confirm("Are you sure you want to mark this trip as completed?")) return;
+        try {
+            const res = await axiosInstance.put(`/trips/${id}`, { status: "Completed" });
+            if (res.data.success) {
+                setTrips(trips.map(t => t._id === id ? { ...t, status: "Completed" } : t));
+                if (selectedTrip && selectedTrip._id === id) {
+                    setSelectedTrip(prev => prev ? { ...prev, status: "Completed" } : null);
+                }
+            }
+        } catch (error) {
+            console.error("Complete trip failed:", error.message);
+        }
+    };
+
+
+
     const handleDelete = async (id) => {
         if (!window.confirm("Are you sure you want to delete this trip itinerary?")) return;
         try {
@@ -171,31 +190,56 @@ const MyTrips = () => {
                                             </div>
                                         </div>
 
-                                        {/* Action buttons */}
-                                        <div className="grid grid-cols-2 gap-2 pt-3 border-t border-slate-100 text-xs font-extrabold">
+
+                                      
+                                        <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 pt-3 border-t border-slate-100 text-xs font-extrabold">
+                                            {trip.status === "Completed" ? (
+                                                <button
+                                                    disabled
+                                                    className="py-2.5 bg-emerald-100 text-emerald-800 rounded-xl cursor-not-allowed text-center font-extrabold flex items-center justify-center gap-1"
+                                                >
+                                                    Completed
+                                                </button>
+                                            ) : (
+                                                <button
+                                                    onClick={() => {
+                                                        localStorage.removeItem("plannerSession");
+                                                        navigate("/planner", {
+                                                            state: {
+                                                                autoSubmit: true,
+                                                                destination: destName,
+                                                                sourceLocation: trip.sourceLocation || "Ahmedabad",
+                                                                days: trip.numberOfDays || 5,
+                                                                timestamp: Date.now()
+                                                            }
+                                                        });
+                                                    }}
+                                                    className="py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl shadow-xs transition-all text-center"
+                                                >
+                                                    Continue Trip ➔
+                                                </button>
+                                            )}
                                             <button
-                                                onClick={() => {
-                                                    localStorage.removeItem("plannerSession");
-                                                    navigate("/planner", {
-                                                        state: {
-                                                            autoSubmit: true,
-                                                            destination: destName,
-                                                            sourceLocation: trip.sourceLocation || "Ahmedabad",
-                                                            days: trip.numberOfDays || 5,
-                                                            timestamp: Date.now()
-                                                        }
-                                                    });
-                                                }}
-                                                className="py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl shadow-xs transition-all text-center"
-                                            >
-                                                Continue Trip ➔
-                                            </button>
-                                            <button
-                                                onClick={() => navigate("/expenses")}
+                                                onClick={() => navigate("/expenses", { state: { tripId: trip._id } })}
                                                 className="py-2.5 bg-emerald-50 hover:bg-emerald-100 text-emerald-700 rounded-xl transition-colors text-center"
                                             >
                                                 Expense Tracker
                                             </button>
+                                            {trip.status === "Completed" ? (
+                                                <button
+                                                    disabled
+                                                    className="py-2.5 bg-emerald-100 text-emerald-800 rounded-xl cursor-not-allowed text-center flex items-center justify-center gap-1 opacity-70"
+                                                >
+                                                     Complete Trip
+                                                </button>
+                                            ) : (
+                                                <button
+                                                    onClick={() => handleCompleteTrip(trip._id)}
+                                                    className="py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl transition-colors text-center shadow-xs flex items-center justify-center gap-1"
+                                                >
+                                                     Complete Trip
+                                                </button>
+                                            )}
                                             <button
                                                 onClick={() => printItineraryPdf(trip.itineraryDetails || trip, trip.sourceLocation, trip.startDate, trip.endDate)}
                                                 className="py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl transition-colors text-center"

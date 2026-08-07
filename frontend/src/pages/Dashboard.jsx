@@ -10,6 +10,7 @@ const Dashboard = () => {
         upcoming: 0, 
         completed: 0, 
         totalBudget: 0, 
+        completedBudget: 0,
         totalSpent: 0, 
         todaySpent: 0,
         upcomingTrip: null 
@@ -69,18 +70,24 @@ const Dashboard = () => {
 
                 if (tripsRes.success && tripsRes.data.trips) {
                     const tripsList = tripsRes.data.trips;
+                    let completedBudgetSum = 0;
                     tripsList.forEach(trip => {
                         totalBudgetAmount += trip.budget || 0;
                         if (trip.status === "Upcoming") {
                             upcomingCount++;
                             if (!firstUpcoming) firstUpcoming = trip;
                         }
-                        if (trip.status === "Completed") completedCount++;
+                        if (trip.status === "Completed") {
+                            completedCount++;
+                            completedBudgetSum += trip.budget || 0;
+                        }
                     });
 
                     if (firstUpcoming && firstUpcoming.destinationName) {
                         setWeatherCity(firstUpcoming.destinationName);
                     }
+
+                    var completedBudgetAmount = completedBudgetSum;
                 }
 
                 let totalExpensesAmount = 0;
@@ -113,6 +120,7 @@ const Dashboard = () => {
                     upcoming: upcomingCount,
                     completed: completedCount,
                     totalBudget: totalBudgetAmount,
+                    completedBudget: completedBudgetAmount || 0,
                     totalSpent: totalExpensesAmount,
                     todaySpent: todayExpensesAmount,
                     upcomingTrip: firstUpcoming
@@ -127,7 +135,7 @@ const Dashboard = () => {
         fetchDashboardStats();
     }, []);
 
-    const remainingBudget = Math.max(0, tripsData.totalBudget - tripsData.totalSpent);
+    const remainingBudget = Math.max(0, tripsData.totalBudget - tripsData.completedBudget - tripsData.totalSpent);
     const budgetProgressPct = Math.min(100, Math.round((tripsData.totalSpent / (tripsData.totalBudget || 1)) * 100));
     const currentW = weather?.current || weather || {};
 
@@ -193,17 +201,21 @@ const Dashboard = () => {
                         <p className="text-[10px] text-slate-400 font-semibold">Total Target Budget</p>
                     </div>
 
-                    {/* Budget Spent */}
+
+
+
                     <div className="bg-white border border-slate-200/80 p-5 rounded-3xl shadow-sm hover:shadow-md transition-shadow space-y-2">
                         <div className="flex justify-between items-center">
-                            <span className="text-[9px] font-black text-slate-400 uppercase tracking-wider">Budget Spent</span>
-                            <span className="p-2 rounded-xl bg-rose-50 text-rose-600 text-sm font-bold">📈</span>
+                            <span className="text-[9px] font-black text-slate-400 uppercase tracking-wider">Completed Trips Budget</span>
+                            <span className="p-2 rounded-xl bg-emerald-50 text-emerald-600 text-sm font-bold">✅</span>
                         </div>
-                        <p className="text-xl font-black text-rose-600 whitespace-nowrap overflow-visible">
-                            {loadingStats ? "..." : `₹${tripsData.totalSpent.toLocaleString('en-IN')}`}
-                        </p>
-                        <p className="text-[10px] text-slate-400 font-semibold">Logged Expenditures</p>
+                        <p className="text-xl font-black text-600 whitespace-nowrap overflow-visible">
+                            {loadingStats ? "..." : `₹${tripsData.completedBudget.toLocaleString('en-IN')}`}
+                        </p>    
                     </div>
+
+
+
 
                     {/* Remaining Budget */}
                     <div className="bg-white border border-slate-200/80 p-5 rounded-3xl shadow-sm hover:shadow-md transition-shadow space-y-2">
