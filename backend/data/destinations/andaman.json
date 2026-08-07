@@ -1,0 +1,94 @@
+{
+  "destinationName": "Andaman",
+  "state": "Andaman and Nicobar",
+  "country": "India",
+  "category": "beach",
+  "description": "Andaman Islands are famous for Radhanagar Beach, Havelock scuba diving, and Cellular Jail.",
+  "history": "Andaman has a storied history spanning centuries.",
+  "culture": "Andaman and Nicobar cultural traditions and local festivals.",
+  "famousFood": "Seafood Platter, Crab Curry, Coconut Drink",
+  "bestSeason": "October to March",
+  "estimatedBudget": 25000,
+  "rating": 4.8,
+  "image": "/images/destinations/andaman.jpg",
+  "imageUrl": "/images/destinations/andaman.jpg",
+  "latitude": 11.6234,
+  "longitude": 92.7265,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Best season to visit is October to March. Carry seasonal wear.",
+  "packingAdvice": "Sunscreen, sunglasses, comfortable footwear, power bank, camera.",
+  "airports": [
+    {
+      "name": "Andaman Airport",
+      "code": "AND",
+      "distance": "15 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Andaman Railway Station",
+      "code": "AND",
+      "distance": "4 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Andaman Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, rental scooters, app cabs, city buses.",
+  "gallery": [
+    "/images/destinations/andaman.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Radhanagar Beach (Havelock)",
+      "category": "Beach",
+      "description": "Asia's best beach with turquoise waters and white sand.",
+      "entryFee": "Free",
+      "openingHours": "24 Hours",
+      "rating": 4.9,
+      "visitDuration": "4 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Radhanagar%20Beach%20(Havelock)%20Andaman"
+    },
+    {
+      "name": "Cellular Jail National Memorial",
+      "category": "Freedom History",
+      "description": "Colonial prison museum famous for Light & Sound show.",
+      "entryFee": "₹30",
+      "openingHours": "9:00 AM - 5:00 PM",
+      "rating": 4.8,
+      "visitDuration": "2.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Cellular%20Jail%20National%20Memorial%20Andaman"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Taj Exotica Resort & Spa Havelock",
+      "rating": 4.9,
+      "price": "₹32,000/night",
+      "type": "Ultra Luxury Beachfront",
+      "location": "Radhanagar Beach"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Full Moon Cafe Havelock",
+      "cuisine": "Seafood & Italian",
+      "rating": 4.7,
+      "price": "₹1,400 for two",
+      "specialty": "Grilled Fish & Pasta"
+    }
+  ],
+  "shopping": [
+    "Andaman Central Bazaar",
+    "Andaman Handicrafts Emporium"
+  ],
+  "activities": [
+    "Andaman Guided Heritage Walk",
+    "Andaman Sunset Point Experience"
+  ]
+}

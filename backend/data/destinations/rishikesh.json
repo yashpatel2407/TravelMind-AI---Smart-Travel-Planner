@@ -1,0 +1,40 @@
+{
+  "destinationName": "Rishikesh",
+  "state": "Uttarakhand",
+  "country": "India",
+  "category": "adventure",
+  "description": "The Yoga Capital of the World, Rishikesh is set on the banks of the Ganga offering white-water rafting, bungee jumping, cliff camping, ashram retreats, and spiritual Ganga aarti.",
+  "history": "An ancient pilgrimage city mentioned in the Vedas, Rishikesh gained global fame after The Beatles visited Maharishi Mahesh Yogi's ashram in 1968.",
+  "culture": "Yoga, meditation, Ayurvedic wellness, spiritual retreats, vegetarian cuisine, and Ganga aarti ceremonies.",
+  "famousFood": "Chole Bhature, Aloo Puri, Banana Lassi, Chaat at Triveni Ghat, Rajma Chawal",
+  "bestSeason": "September to November, February to May",
+  "estimatedBudget": 9500,
+  "rating": 4.8,
+  "image": "/images/destinations/manali.jpg",
+  "imageUrl": "/images/destinations/manali.jpg",
+  "latitude": 30.0869,
+  "longitude": 78.2676,
+  "languages": "Hindi, English, Garhwali",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Avoid monsoon (July-August) for rafting. Best white-water season is September-June.",
+  "packingAdvice": "Quick-dry clothes, water shoes, sunscreen, light layers, yoga mat if needed.",
+  "airports": [{ "name": "Jolly Grant Airport (Dehradun)", "code": "DED", "distance": "35 km" }],
+  "railwayStations": [{ "name": "Rishikesh Railway Station", "code": "RKSH", "distance": "3 km" }, { "name": "Haridwar Junction", "code": "HW", "distance": "24 km" }],
+  "busStations": [{ "name": "Rishikesh ISBT Bus Stand", "type": "Interstate Terminal" }],
+  "localTransport": "Auto-rickshaws, shared jeeps, tempo, walking bridges (Laxman Jhula, Ram Jhula).",
+  "gallery": ["/images/destinations/manali.jpg", "/images/destinations/fallback-destination.jpg"],
+  "nearbyPlaces": [
+    { "name": "Haridwar", "distance": "24 km", "type": "Pilgrimage City & Har Ki Pauri" },
+    { "name": "Neelkanth Mahadev Temple", "distance": "32 km", "type": "Sacred Shiva Temple in Forest" },
+    { "name": "Devprayag", "distance": "72 km", "type": "Confluene of Alaknanda & Bhagirathi" },
+    { "name": "Mussoorie", "distance": "78 km", "type": "Hill Station & Queen of Hills" },
+    { "name": "Neer Garh Waterfall", "distance": "7 km", "type": "Scenic Waterfall Trek" }
+  ],
+  "attractions": [
+    { "name": "Ganga Aarti at Triveni Ghat", "category": "Spiritual Ceremony", "description": "Mesmerizing evening lamp ceremony on the Ganges banks with chanting and devotional fire rituals.", "entryFee": "Free", "openingHours": "Evening 06:00 PM - 07:30 PM", "rating": 4.9, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Triveni+Ghat+Rishikesh" },
+    { "name": "White Water Rafting (Shivpuri)", "category": "Adventure Sport", "description": "Thrilling Grade III-IV rapids on the Ganges through stunning gorges — India's best rafting stretch.", "entryFee": "₹800-₹1,500", "openingHours": "08:00 AM - 04:00 PM", "rating": 4.9, "visitDuration": "4 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=River+Rafting+Rishikesh" },
+    { "name": "Laxman Jhula Suspension Bridge", "category": "Iconic Landmark", "description": "Famous iron suspension bridge over Ganga with temple views and ashrams on both banks.", "entryFee": "Free", "openingHours": "24 Hours", "rating": 4.7, "visitDuration": "1 hour", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Laxman+Jhula+Rishikesh" },
+    { "name": "Bungee Jumping at Jumpin Heights", "category": "Extreme Adventure", "description": "India's highest fixed-platform bungee jump at 83 metres over a forest gorge.", "entryFee": "₹3,550", "openingHours": "09:00 AM - 05:00 PM", "rating": 4.8, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Jumpin+Heights+Rishikesh" },
+    { "name": "Beatles Ashram (Chaurasi Kutia)", "category": "Heritage & Photography", "description": "Abandoned ashram where The Beatles stayed in 1968, famous for stunning graffiti and meditation domes.", "entryFee": "₹150", "openingHours": "09:00 AM - 05:00 PM", "rating": 4.6, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Beatles+Ashram+Rishikesh" }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "destinationName": "Mahabaleshwar",
+  "state": "Maharashtra",
+  "country": "India",
+  "category": "hillstation",
+  "description": "Maharashtra's most popular hill station at 1372m, Mahabaleshwar is famed for its strawberry farms, multiple viewpoints over the Sahyadri ranges, Venna Lake boating, and origin of five rivers.",
+  "history": "Developed as a sanatorium by the British Bombay Presidency in 1828, Mahabaleshwar served as a summer capital.",
+  "culture": "Marathi hill culture, strawberry picking festivals, temple traditions, and colonial architecture.",
+  "famousFood": "Strawberry Cream & Milkshakes, Corn Bhel, Vada Pav, Chiki (peanut brittle), Mapro Strawberry Products",
+  "bestSeason": "October to June (Monsoon June-September is misty but roads can close)",
+  "estimatedBudget": 9500,
+  "rating": 4.5,
+  "image": "/images/destinations/munnar.jpg",
+  "imageUrl": "/images/destinations/munnar.jpg",
+  "latitude": 17.9307,
+  "longitude": 73.6477,
+  "languages": "Marathi, Hindi, English",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Monsoon has heavy rainfall (650cm/year). October-June is ideal. Winters are misty and cool.",
+  "packingAdvice": "Light woolens, raincoat for monsoon, comfortable walking shoes, rain boots.",
+  "airports": [{ "name": "Pune International Airport", "code": "PNQ", "distance": "120 km" }],
+  "railwayStations": [{ "name": "Wathar Railway Station", "code": "WRR", "distance": "60 km" }, { "name": "Satara Station", "code": "STR", "distance": "57 km" }],
+  "busStations": [{ "name": "Mahabaleshwar Bus Stand", "type": "Local MSRTC Terminal" }],
+  "localTransport": "Taxis, rented horses for viewpoints, walking, cycle rentals.",
+  "gallery": ["/images/destinations/munnar.jpg", "/images/destinations/fallback-destination.jpg"],
+  "nearbyPlaces": [
+    { "name": "Panchgani", "distance": "18 km", "type": "Table Land Plateau & Boarding Schools" },
+    { "name": "Pratapgad Fort", "distance": "24 km", "type": "Shivaji Maharaj's Victorious Mountain Fort" },
+    { "name": "Lingmala Waterfall", "distance": "6 km", "type": "600-foot Waterfall (Monsoon Peak)" },
+    { "name": "Tapola (Mini Kashmir)", "distance": "28 km", "type": "Koyna River Backwater Boating" },
+    { "name": "Lonavala", "distance": "107 km", "type": "Western Ghats Hill Station & Bhushi Dam" }
+  ],
+  "attractions": [
+    { "name": "Arthur's Seat Viewpoint", "category": "Panoramic Viewpoint", "description": "Mahabaleshwar's most dramatic viewpoint — 1340m cliff edge overlooking the Koyna valley and Arabian Sea horizon.", "entryFee": "Free", "openingHours": "08:00 AM - 06:00 PM", "rating": 4.8, "visitDuration": "1.5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Arthur+Seat+Mahabaleshwar" },
+    { "name": "Venna Lake Boating", "category": "Lake & Boating", "description": "Peaceful man-made lake with rowing boats, horse rides, and fresh strawberry stalls on the banks.", "entryFee": "₹60 per person (Boat)", "openingHours": "07:00 AM - 06:30 PM", "rating": 4.6, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Venna+Lake+Mahabaleshwar" },
+    { "name": "Strawberry Farms (Mapro Garden)", "category": "Farm Experience & Shopping", "description": "Pick-your-own strawberry farms and Mapro food park with fresh produce, jams, and strawberry ice cream.", "entryFee": "Free Entry, Farm activities ₹200", "openingHours": "09:00 AM - 07:30 PM", "rating": 4.7, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Mapro+Garden+Mahabaleshwar" },
+    { "name": "Pratapgad Fort", "category": "Historic Fort & Trek", "description": "Shivaji Maharaj's impregnable Sahyadri mountain fort where the famous Afzal Khan encounter took place.", "entryFee": "₹25", "openingHours": "09:00 AM - 05:30 PM", "rating": 4.7, "visitDuration": "3 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Pratapgad+Fort+Mahabaleshwar" },
+    { "name": "Wilson Point (Sunrise)", "category": "Sunrise Point", "description": "Highest point in Mahabaleshwar offering both sunrise and sunset views across valleys and distant ghats.", "entryFee": "₹30", "openingHours": "05:30 AM - 07:00 PM", "rating": 4.6, "visitDuration": "1.5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Wilson+Point+Mahabaleshwar" }
+  ]
+}

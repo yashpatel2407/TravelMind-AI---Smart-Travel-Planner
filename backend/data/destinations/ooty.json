@@ -1,0 +1,94 @@
+{
+  "destinationName": "Ooty",
+  "state": "Tamil Nadu",
+  "country": "India",
+  "category": "hillstation",
+  "description": "Ooty, the Queen of Nilgiris, is famous for botanical gardens, tea estates, and Ooty Lake.",
+  "history": "Ooty has a storied history spanning centuries.",
+  "culture": "Tamil Nadu cultural traditions and local festivals.",
+  "famousFood": "Ooty Homemade Chocolates, Varkey, South Indian Thali",
+  "bestSeason": "October to March",
+  "estimatedBudget": 13000,
+  "rating": 4.8,
+  "image": "/images/destinations/ooty.jpg",
+  "imageUrl": "/images/destinations/ooty.jpg",
+  "latitude": 11.4102,
+  "longitude": 76.695,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Best season to visit is October to March. Carry seasonal wear.",
+  "packingAdvice": "Sunscreen, sunglasses, comfortable footwear, power bank, camera.",
+  "airports": [
+    {
+      "name": "Ooty Airport",
+      "code": "OOT",
+      "distance": "15 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Ooty Railway Station",
+      "code": "OOT",
+      "distance": "4 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Ooty Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, rental scooters, app cabs, city buses.",
+  "gallery": [
+    "/images/destinations/ooty.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Government Botanical Garden",
+      "category": "Garden",
+      "description": "55-acre terraced garden with exotic flower beds.",
+      "entryFee": "₹40",
+      "openingHours": "7:00 AM - 6:30 PM",
+      "rating": 4.7,
+      "visitDuration": "2.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Government%20Botanical%20Garden%20Ooty"
+    },
+    {
+      "name": "Nilgiri Mountain Railway",
+      "category": "UNESCO Train",
+      "description": "Steam locomotive toy train passing through Nilgiri hills.",
+      "entryFee": "₹200",
+      "openingHours": "7:00 AM - 6:00 PM",
+      "rating": 4.9,
+      "visitDuration": "3 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Nilgiri%20Mountain%20Railway%20Ooty"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Savoy - IHCL SeleQtions",
+      "rating": 4.8,
+      "price": "₹14,000/night",
+      "type": "Heritage Luxury",
+      "location": "74 Police Line"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Place to Bee",
+      "cuisine": "Italian Organic",
+      "rating": 4.6,
+      "price": "₹800 for two",
+      "specialty": "Woodfired Pizza"
+    }
+  ],
+  "shopping": [
+    "Ooty Central Bazaar",
+    "Ooty Handicrafts Emporium"
+  ],
+  "activities": [
+    "Ooty Guided Heritage Walk",
+    "Ooty Sunset Point Experience"
+  ]
+}

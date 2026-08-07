@@ -1,0 +1,40 @@
+{
+  "destinationName": "Khajuraho",
+  "state": "Madhya Pradesh",
+  "country": "India",
+  "category": "historical",
+  "description": "A UNESCO World Heritage Site, Khajuraho's exquisite medieval temples are adorned with extraordinarily detailed sculptures depicting celestial beings, daily life, and sacred erotica — masterpieces of Chandela dynasty artistry.",
+  "history": "Built between 950-1050 CE by the Chandela Rajput kings, Khajuraho originally had 85 temples of which 25 survive.",
+  "culture": "Chandela heritage, classical dance performances (Khajuraho Dance Festival), temple architecture, tribal Gond and Baiga culture.",
+  "famousFood": "Dal Bafla, Bhutte Ka Kees, Poha, Biryani, Seekh Kebab, Shrikhand",
+  "bestSeason": "October to March",
+  "estimatedBudget": 11000,
+  "rating": 4.7,
+  "image": "/images/destinations/jaipur.jpg",
+  "imageUrl": "/images/destinations/jaipur.jpg",
+  "latitude": 24.8318,
+  "longitude": 79.9199,
+  "languages": "Hindi, Bundeli, English",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Summers are hot (45°C). Winters are ideal at 10-25°C. Carry sunscreen and hats.",
+  "packingAdvice": "Comfortable walking shoes, light cotton, sunscreen, camera with good zoom for intricate carvings.",
+  "airports": [{ "name": "Khajuraho Airport", "code": "HJR", "distance": "5 km" }],
+  "railwayStations": [{ "name": "Khajuraho Railway Station", "code": "KURJ", "distance": "6 km" }],
+  "busStations": [{ "name": "Khajuraho Bus Stand", "type": "Local & District Terminal" }],
+  "localTransport": "Taxis, auto-rickshaws, cycling, rented bikes for temple circuit.",
+  "gallery": ["/images/destinations/jaipur.jpg", "/images/destinations/fallback-destination.jpg"],
+  "nearbyPlaces": [
+    { "name": "Panna National Park", "distance": "45 km", "type": "Tiger Reserve & Ken River Safari" },
+    { "name": "Raneh Falls", "distance": "20 km", "type": "Natural Canyon & Crystal Falls" },
+    { "name": "Ajaigarh Fort", "distance": "80 km", "type": "Ruined Chandela Fort on Vindhya Hills" },
+    { "name": "Orchha", "distance": "172 km", "type": "Bundela Kingdom Temples & Cenotaphs" },
+    { "name": "Chitrakoot", "distance": "148 km", "type": "Ram Ghat & Kamadgiri Pilgrimage" }
+  ],
+  "attractions": [
+    { "name": "Western Temple Group (UNESCO)", "category": "UNESCO Heritage Temples", "description": "The most spectacular group — Kandariya Mahadeva, Lakshmana, Vishwanatha — with finest erotic sculptural friezes.", "entryFee": "₹40 (Indians), ₹600 (Foreigners)", "openingHours": "Sunrise to Sunset", "rating": 4.9, "visitDuration": "3 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Khajuraho+Western+Temples" },
+    { "name": "Sound & Light Show", "category": "Cultural Evening Show", "description": "Dramatic narrated light show illuminating Western temple group — Amitabh Bachchan's voice (Hindi version).", "entryFee": "₹250 (Hindi), ₹700 (English)", "openingHours": "07:30 PM (Winter), 08:00 PM (Summer)", "rating": 4.7, "visitDuration": "1.5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Khajuraho+Sound+Light+Show" },
+    { "name": "Eastern Temple Group", "category": "Jain & Hindu Temples", "description": "Smaller but exquisite Jain temples (Parsvanatha, Ghantai) featuring exceptional carvings of Jain Tirthankaras.", "entryFee": "Free", "openingHours": "Sunrise to Sunset", "rating": 4.6, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Khajuraho+Eastern+Temples" },
+    { "name": "Panna National Park Tiger Safari", "category": "Wildlife Safari", "description": "One of India's best tiger revival success stories — also home to gharials, vultures, and Ken River boat rides.", "entryFee": "₹1,000-₹2,000 per vehicle", "openingHours": "06:00 AM - 10:00 AM, 03:00 PM - 06:00 PM", "rating": 4.7, "visitDuration": "4 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Panna+National+Park+Khajuraho" },
+    { "name": "Archaeological Museum", "category": "Sculpture Museum", "description": "Rich collection of Chandela-period stone sculptures, idols, and architectural fragments rescued from ruins.", "entryFee": "₹15", "openingHours": "10:00 AM - 05:00 PM (Closed Friday)", "rating": 4.4, "visitDuration": "1.5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Archaeological+Museum+Khajuraho" }
+  ]
+}

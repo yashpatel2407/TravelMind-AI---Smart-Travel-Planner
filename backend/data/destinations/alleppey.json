@@ -1,0 +1,40 @@
+{
+  "destinationName": "Alleppey",
+  "state": "Kerala",
+  "country": "India",
+  "category": "nature",
+  "description": "Known as the Venice of the East, Alleppey (Alappuzha) enchants with its vast backwater network of canals, houseboat cruises through paddy fields, and Vembanad Lake sunsets.",
+  "history": "A thriving spice trading port since ancient times, developed by Dewan Raja Kesavadas in the 18th century.",
+  "culture": "Kerala houseboat culture, snake boat races (Nehru Trophy), Onam celebrations, and Keralan Ayurvedic traditions.",
+  "famousFood": "Karimeen Pollichathu (Pearl Spot Fish), Kerala Prawn Curry, Appam & Stew, Toddy with Fish Fry, Payasam",
+  "bestSeason": "October to February (Post-Monsoon backwater season)",
+  "estimatedBudget": 12000,
+  "rating": 4.7,
+  "image": "/images/destinations/munnar.jpg",
+  "imageUrl": "/images/destinations/munnar.jpg",
+  "latitude": 9.4981,
+  "longitude": 76.3388,
+  "languages": "Malayalam, English",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Monsoon (June-September) has heavy rains but creates lush green backwaters. Peak season: Dec-Jan.",
+  "packingAdvice": "Light cotton clothes, rain jacket for monsoon, sunscreen, camera for backwater photography.",
+  "airports": [{ "name": "Cochin International Airport", "code": "COK", "distance": "85 km" }],
+  "railwayStations": [{ "name": "Alleppey Railway Station (Alappuzha)", "code": "ALLP", "distance": "3 km" }],
+  "busStations": [{ "name": "Alleppey KSRTC Bus Stand", "type": "Interstate Terminal" }],
+  "localTransport": "Houseboat, country boat, auto-rickshaws, cycle rentals, water ferries.",
+  "gallery": ["/images/destinations/munnar.jpg", "/images/destinations/fallback-destination.jpg"],
+  "nearbyPlaces": [
+    { "name": "Kuttanad (Backwater Rice Fields)", "distance": "20 km", "type": "Below Sea-Level Rice Farming Fields" },
+    { "name": "Marari Beach", "distance": "14 km", "type": "Pristine Quiet Beach Village" },
+    { "name": "Kochi (Cochin)", "distance": "55 km", "type": "Historic Port City & Fort Kochi" },
+    { "name": "Kumarakom Bird Sanctuary", "distance": "16 km", "type": "Migratory Bird Habitat on Vembanad Lake" },
+    { "name": "Ambalapuzha Sree Krishna Temple", "distance": "14 km", "type": "Ancient Temple & Palpayasam Prasad" }
+  ],
+  "attractions": [
+    { "name": "Houseboat Cruise on Backwaters", "category": "Houseboat Experience", "description": "Overnight luxury houseboat (kettuvallam) cruise through canals, paddy fields, and coconut groves.", "entryFee": "₹6,000-₹15,000/night", "openingHours": "Check-in 12:00 PM", "rating": 4.9, "visitDuration": "Overnight", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Houseboat+Alleppey" },
+    { "name": "Vembanad Lake Sunset", "category": "Lake & Photography", "description": "India's longest lake with spectacular golden sunsets over still water surrounded by coconut palms.", "entryFee": "Free", "openingHours": "24 Hours", "rating": 4.8, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Vembanad+Lake+Alleppey" },
+    { "name": "Alleppey Beach", "category": "Beach & Pier", "description": "Long sandy beach with a historic 137-year-old pier, lighthouse, and gentle waves.", "entryFee": "Free", "openingHours": "24 Hours", "rating": 4.5, "visitDuration": "1.5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Alleppey+Beach" },
+    { "name": "Nehru Trophy Snake Boat Race", "category": "Cultural Event", "description": "Spectacular annual boat race on Punnamada Lake with 100+ oarsmen paddling traditional snake boats.", "entryFee": "₹300-₹500", "openingHours": "Second Saturday of August", "rating": 4.9, "visitDuration": "Full Day", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Nehru+Trophy+Boat+Race+Alleppey" },
+    { "name": "Krishnapuram Palace", "category": "Heritage Palace Museum", "description": "Kerala-style palace with murals, antiques, and sculpture gardens near Kayamkulam Lake.", "entryFee": "₹20", "openingHours": "09:00 AM - 05:00 PM (Closed Monday)", "rating": 4.4, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Krishnapuram+Palace+Alleppey" }
+  ]
+}

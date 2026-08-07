@@ -1,0 +1,104 @@
+{
+  "destinationName": "Leh Ladakh",
+  "state": "Ladakh",
+  "country": "India",
+  "category": "adventure",
+  "description": "Leh Ladakh is a high-altitude cold desert famous for Pangong Tso lake, Nubra Valley, and Buddhist monasteries.",
+  "history": "Leh Ladakh has a storied history spanning centuries.",
+  "culture": "Ladakh cultural traditions and local festivals.",
+  "famousFood": "Thukpa, Momos, Skyu, Butter Tea",
+  "bestSeason": "October to March",
+  "estimatedBudget": 22000,
+  "rating": 4.8,
+  "image": "/images/destinations/leh-ladakh.jpg",
+  "imageUrl": "/images/destinations/leh-ladakh.jpg",
+  "latitude": 34.1526,
+  "longitude": 77.5771,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Best season to visit is October to March. Carry seasonal wear.",
+  "packingAdvice": "Sunscreen, sunglasses, comfortable footwear, power bank, camera.",
+  "airports": [
+    {
+      "name": "Leh Ladakh Airport",
+      "code": "LEH",
+      "distance": "15 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Leh Ladakh Railway Station",
+      "code": "LEH",
+      "distance": "4 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Leh Ladakh Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, rental scooters, app cabs, city buses.",
+  "gallery": [
+    "/images/destinations/leh-ladakh.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Pangong Tso Lake",
+      "category": "High Altitude Lake",
+      "description": "Breathtaking turquoise lake changing shades at 14,000 ft.",
+      "entryFee": "Permit Needed",
+      "openingHours": "24 Hours",
+      "rating": 4.9,
+      "visitDuration": "6 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Pangong%20Tso%20Lake%20Leh%20Ladakh"
+    },
+    {
+      "name": "Nubra Valley & Hunder Sand Dunes",
+      "category": "Desert & Camels",
+      "description": "Double-humped Bactrian camel rides among snow peaks.",
+      "entryFee": "₹300",
+      "openingHours": "9:00 AM - 6:00 PM",
+      "rating": 4.9,
+      "visitDuration": "5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Nubra%20Valley%20%26%20Hunder%20Sand%20Dunes%20Leh%20Ladakh"
+    },
+    {
+      "name": "Thiksey Monastery",
+      "category": "Monastery",
+      "description": "12-storey hilltop monastery resembling Potala Palace.",
+      "entryFee": "₹30",
+      "openingHours": "7:00 AM - 7:00 PM",
+      "rating": 4.8,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Thiksey%20Monastery%20Leh%20Ladakh"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "The Grand Dragon Ladakh",
+      "rating": 4.9,
+      "price": "₹14,000/night",
+      "type": "Luxury Hotel",
+      "location": "Old Road Leh"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "The Tibetan Kitchen",
+      "cuisine": "Tibetan & Ladakhi",
+      "rating": 4.8,
+      "price": "₹900 for two",
+      "specialty": "Thukpa & Momos"
+    }
+  ],
+  "shopping": [
+    "Leh Ladakh Central Bazaar",
+    "Leh Ladakh Handicrafts Emporium"
+  ],
+  "activities": [
+    "Leh Ladakh Guided Heritage Walk",
+    "Leh Ladakh Sunset Point Experience"
+  ]
+}

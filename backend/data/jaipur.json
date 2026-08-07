@@ -1,0 +1,158 @@
+{
+  "destinationName": "Jaipur",
+  "state": "Rajasthan",
+  "country": "India",
+  "category": "historical",
+  "description": "Jaipur, the Pink City of India, is world-famous for its majestic hill forts, royal palaces, pink sandstone architecture, and vibrant bazaars.",
+  "history": "Founded in 1727 by Maharaja Jai Singh II, designed according to Vastu Shastra principles.",
+  "culture": "Rajput heritage, royal folk music, Kathputli puppet arts, block printing, and bandhani textiles.",
+  "famousFood": "Dal Baati Churma, Pyaaz Kachori, Ghevar, Laal Maas, Ker Sangri",
+  "bestSeason": "October to March",
+  "estimatedBudget": 16000,
+  "rating": 4.8,
+  "imageUrl": "/images/destinations/jaipur.jpg",
+  "image": "/images/destinations/jaipur.jpg",
+  "latitude": 26.9124,
+  "longitude": 75.7873,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101",
+  "weatherTips": "Check local seasonal weather recommendations before travel.",
+  "airports": [
+    {
+      "name": "Jaipur Regional Airport",
+      "code": "JAI",
+      "distance": "20 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Jaipur Railway Station",
+      "code": "JAI",
+      "distance": "5 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Jaipur Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, local cabs, city buses, rental bikes.",
+  "gallery": [
+    "/images/destinations/jaipur.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Amber Fort (Amer Fort)",
+      "category": "Fort",
+      "description": "16th-century hilltop fort overlooking Maota Lake with Sheesh Mahal mirror palace.",
+      "entryFee": "₹100",
+      "openingHours": "8:00 AM - 5:30 PM",
+      "rating": 4.9,
+      "visitDuration": "3.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Amber+Fort+Jaipur"
+    },
+    {
+      "name": "Hawa Mahal (Palace of Winds)",
+      "category": "Palace",
+      "description": "5-storey pink honeycomb facade with 953 lattice windows built for royal women.",
+      "entryFee": "₹50",
+      "openingHours": "9:00 AM - 5:00 PM",
+      "rating": 4.8,
+      "visitDuration": "1.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Hawa+Mahal+Jaipur"
+    },
+    {
+      "name": "City Palace Jaipur",
+      "category": "Royal Residence",
+      "description": "Royal palace complex housing Chandra Mahal, Mubarak Mahal, and royal armor museum.",
+      "entryFee": "₹300",
+      "openingHours": "9:30 AM - 5:00 PM",
+      "rating": 4.9,
+      "visitDuration": "3 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=City+Palace+Jaipur"
+    },
+    {
+      "name": "Jantar Mantar Jaipur",
+      "category": "UNESCO Observatory",
+      "description": "18th-century astronomical observatory featuring the world's largest stone sundial.",
+      "entryFee": "₹50",
+      "openingHours": "9:00 AM - 5:00 PM",
+      "rating": 4.7,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Jantar+Mantar+Jaipur"
+    },
+    {
+      "name": "Nahargarh Fort",
+      "category": "Hilltop Fort",
+      "description": "Perched on Aravalli hills offering panoramic sunset views over Jaipur cityscape.",
+      "entryFee": "₹50",
+      "openingHours": "10:00 AM - 5:30 PM",
+      "rating": 4.8,
+      "visitDuration": "2.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Nahargarh+Fort+Jaipur"
+    },
+    {
+      "name": "Albert Hall Museum",
+      "category": "Museum",
+      "description": "Indo-Saracenic architecture museum displaying ancient artifacts, carpets, and sculptures.",
+      "entryFee": "₹40",
+      "openingHours": "9:00 AM - 5:00 PM",
+      "rating": 4.7,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Albert+Hall+Museum+Jaipur"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Rambagh Palace (Taj)",
+      "rating": 4.9,
+      "price": "₹35,000/night",
+      "type": "5-Star Heritage Palace",
+      "location": "Bhawani Singh Road"
+    },
+    {
+      "name": "The Oberoi Rajvilas",
+      "rating": 4.9,
+      "price": "₹32,000/night",
+      "type": "Luxury Resort",
+      "location": "Goner Road"
+    },
+    {
+      "name": "Fairfield by Marriott Jaipur",
+      "rating": 4.5,
+      "price": "₹4,500/night",
+      "type": "Deluxe Hotel",
+      "location": "Bani Park"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "LMB (Laxmi Misthan Bhandar)",
+      "cuisine": "Authentic Rajasthani Sweets & Thali",
+      "rating": 4.8,
+      "price": "₹700 for two",
+      "specialty": "Pyaaz Kachori & Ghevar"
+    },
+    {
+      "name": "Handi Restaurant",
+      "cuisine": "North Indian & Mughlai",
+      "rating": 4.7,
+      "price": "₹1,200 for two",
+      "specialty": "Laal Maas & Handi Meat"
+    }
+  ],
+  "shopping": [
+    {
+      "hub": "Johari Bazaar",
+      "type": "Jewelry & Gems",
+      "specialty": "Kundhan & Meenakari Silver Jewelry"
+    },
+    {
+      "hub": "Bapu Bazaar",
+      "type": "Textiles & Mojaris",
+      "specialty": "Jaipuri Prints & Leather Mojaris"
+    }
+  ]
+}

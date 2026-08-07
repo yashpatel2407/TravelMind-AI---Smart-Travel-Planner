@@ -1,0 +1,94 @@
+{
+  "destinationName": "Kerala",
+  "state": "Kerala",
+  "country": "India",
+  "category": "nature",
+  "description": "Kerala, 'God's Own Country', is famous for Alleppey backwater houseboats, Kovalam beaches, and Ayurveda.",
+  "history": "Kerala has a storied history spanning centuries.",
+  "culture": "Kerala cultural traditions and local festivals.",
+  "famousFood": "Appam, Karimeen Pollichathu, Kerala Sadhya",
+  "bestSeason": "October to March",
+  "estimatedBudget": 18000,
+  "rating": 4.8,
+  "image": "/images/destinations/kerala.jpg",
+  "imageUrl": "/images/destinations/kerala.jpg",
+  "latitude": 9.9312,
+  "longitude": 76.2673,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Best season to visit is October to March. Carry seasonal wear.",
+  "packingAdvice": "Sunscreen, sunglasses, comfortable footwear, power bank, camera.",
+  "airports": [
+    {
+      "name": "Kerala Airport",
+      "code": "KER",
+      "distance": "15 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Kerala Railway Station",
+      "code": "KER",
+      "distance": "4 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Kerala Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, rental scooters, app cabs, city buses.",
+  "gallery": [
+    "/images/destinations/kerala.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Alleppey Backwaters Houseboat",
+      "category": "Backwaters",
+      "description": "Overnight luxury houseboat cruise along palm-fringed canals.",
+      "entryFee": "Included in booking",
+      "openingHours": "24 Hours",
+      "rating": 4.9,
+      "visitDuration": "6 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Alleppey%20Backwaters%20Houseboat%20Kerala"
+    },
+    {
+      "name": "Kovalam Lighthouse Beach",
+      "category": "Beach",
+      "description": "Crescent beach with iconic red-and-white lighthouse.",
+      "entryFee": "Free",
+      "openingHours": "24 Hours",
+      "rating": 4.8,
+      "visitDuration": "3 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Kovalam%20Lighthouse%20Beach%20Kerala"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Kumarakom Lake Resort",
+      "rating": 4.9,
+      "price": "₹22,000/night",
+      "type": "Luxury Backwater Resort",
+      "location": "Kumarakom"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Villa Maya Heritage Restaurant",
+      "cuisine": "Traditional Keralite Fine Dining",
+      "rating": 4.8,
+      "price": "₹2,200 for two",
+      "specialty": "Seafood Platter & Stew"
+    }
+  ],
+  "shopping": [
+    "Kerala Central Bazaar",
+    "Kerala Handicrafts Emporium"
+  ],
+  "activities": [
+    "Kerala Guided Heritage Walk",
+    "Kerala Sunset Point Experience"
+  ]
+}

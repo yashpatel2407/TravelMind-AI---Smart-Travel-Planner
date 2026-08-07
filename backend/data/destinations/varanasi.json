@@ -1,0 +1,40 @@
+{
+  "destinationName": "Varanasi",
+  "state": "Uttar Pradesh",
+  "country": "India",
+  "category": "culture",
+  "description": "The spiritual capital of India, Varanasi is one of the world's oldest living cities, famous for Ganga ghats, evening aarti, sacred temples, and the cycle of life and death on the riverbanks.",
+  "history": "One of the world's oldest continuously inhabited cities (over 3000 years), mentioned in the Rigveda and Mahabharata.",
+  "culture": "Hindu pilgrimage, Banarasi silk weaving, classical music (Banaras Gharana), sunrise boat rides, and philosophical traditions.",
+  "famousFood": "Banarasi Paan, Tamatar Chaat, Malaiyo, Lassi, Kachori Sabzi, Baati Chokha",
+  "bestSeason": "October to March",
+  "estimatedBudget": 10000,
+  "rating": 4.7,
+  "image": "/images/destinations/jaipur.jpg",
+  "imageUrl": "/images/destinations/jaipur.jpg",
+  "latitude": 25.3176,
+  "longitude": 82.9739,
+  "languages": "Hindi, Bhojpuri, English",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Winters (Oct-Feb) are ideal. Summers are hot (45°C). Carry sunscreen and light cotton.",
+  "packingAdvice": "Modest traditional clothing for temples, comfortable sandals for ghats, sunscreen, reusable water bottle.",
+  "airports": [{ "name": "Lal Bahadur Shastri International Airport", "code": "VNS", "distance": "25 km" }],
+  "railwayStations": [{ "name": "Varanasi Junction", "code": "BSB", "distance": "3 km" }, { "name": "Mughal Sarai Junction", "code": "MGS", "distance": "18 km" }],
+  "busStations": [{ "name": "Varanasi Bus Terminal (Cantt)", "type": "Interstate Terminal" }],
+  "localTransport": "Auto-rickshaws, e-rickshaws, cycle rickshaws, boats on the Ganga.",
+  "gallery": ["/images/destinations/jaipur.jpg", "/images/destinations/fallback-destination.jpg"],
+  "nearbyPlaces": [
+    { "name": "Sarnath", "distance": "13 km", "type": "Buddhist Pilgrimage & Dhamek Stupa" },
+    { "name": "Ramnagar Fort", "distance": "14 km", "type": "Maharaja's Palace Museum" },
+    { "name": "Chunar Fort", "distance": "40 km", "type": "Ancient Mughal Fort on Ganges" },
+    { "name": "Prayagraj (Sangam)", "distance": "120 km", "type": "Holy Confluence of Three Rivers" },
+    { "name": "Vindhyachal Temple", "distance": "65 km", "type": "Shakti Pilgrimage Site" }
+  ],
+  "attractions": [
+    { "name": "Dashashwamedh Ghat Aarti", "category": "Spiritual Ceremony", "description": "Grand evening Ganga aarti with fire lamps, chanting priests, and thousands of devotees.", "entryFee": "Free", "openingHours": "07:00 PM - 09:00 PM", "rating": 4.9, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Dashashwamedh+Ghat+Varanasi" },
+    { "name": "Sunrise Boat Ride on Ganges", "category": "Scenic Experience", "description": "Early morning wooden boat ride past 80+ ghats with misty sunrise views and ritual bathers.", "entryFee": "₹300-₹500 per boat", "openingHours": "05:00 AM - 07:30 AM", "rating": 4.9, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Boat+Ride+Varanasi+Ghats" },
+    { "name": "Kashi Vishwanath Temple", "category": "Sacred Hindu Temple", "description": "One of the 12 Jyotirlingas, dedicated to Lord Shiva — the most sacred temple in Varanasi.", "entryFee": "Free", "openingHours": "03:00 AM - 11:00 PM", "rating": 4.8, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Kashi+Vishwanath+Temple+Varanasi" },
+    { "name": "Manikarnika Ghat", "category": "Sacred & Cultural", "description": "The most sacred cremation ghat in Hinduism, burning 24 hours a day on the riverbank.", "entryFee": "Free", "openingHours": "24 Hours", "rating": 4.5, "visitDuration": "1 hour", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Manikarnika+Ghat+Varanasi" },
+    { "name": "Sarnath Buddhist Site", "category": "UNESCO & Buddhist Heritage", "description": "Where Buddha gave his first sermon after enlightenment — Dhamek Stupa and Ashoka Pillar.", "entryFee": "₹25", "openingHours": "09:00 AM - 05:30 PM", "rating": 4.7, "visitDuration": "3 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Sarnath+Varanasi" }
+  ]
+}

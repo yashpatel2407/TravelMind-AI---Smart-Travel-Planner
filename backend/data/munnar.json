@@ -1,0 +1,92 @@
+{
+  "destinationName": "Munnar",
+  "state": "Kerala",
+  "country": "India",
+  "category": "nature",
+  "description": "Munnar is a idyllic hill station in Western Ghats celebrated for endless tea gardens, misty valleys, endangered Nilgiri Tahr, and waterfalls.",
+  "history": "Former summer resort of the British Government in South India surrounded by tea plantations.",
+  "culture": "Tea cultivation heritage, Kathakali folk arts, Ayurvedic retreats, and serene mountain walks.",
+  "famousFood": "Kerala Sadya, Puttu and Kadala Curry, Appam with Stew, Banana Fritters, Fresh Tea",
+  "bestSeason": "October to March",
+  "estimatedBudget": 14000,
+  "rating": 4.8,
+  "imageUrl": "/images/destinations/munnar.jpg",
+  "image": "/images/destinations/munnar.jpg",
+  "latitude": 10.0889,
+  "longitude": 77.0595,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101",
+  "weatherTips": "Check local seasonal weather recommendations before travel.",
+  "airports": [
+    {
+      "name": "Munnar Regional Airport",
+      "code": "MUN",
+      "distance": "20 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Munnar Railway Station",
+      "code": "MUN",
+      "distance": "5 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Munnar Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, local cabs, city buses, rental bikes.",
+  "gallery": [
+    "/images/destinations/munnar.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Tea Gardens & Mattupetty Dam",
+      "category": "Tea Plantation & Boating",
+      "description": "Rolling green tea estates and scenic dam with speed boating facilities.",
+      "entryFee": "₹10",
+      "openingHours": "9:00 AM - 5:30 PM",
+      "rating": 4.8,
+      "visitDuration": "2.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Mattupetty+Dam+Munnar"
+    },
+    {
+      "name": "Eravikulam National Park (Rajamalai)",
+      "category": "National Park",
+      "description": "Home to the endangered Nilgiri Tahr mountain goat and blooming Neelakurinji flowers.",
+      "entryFee": "₹200",
+      "openingHours": "7:30 AM - 4:00 PM",
+      "rating": 4.9,
+      "visitDuration": "3 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Eravikulam+National+Park"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Chandys Windy Woods",
+      "rating": 4.8,
+      "price": "₹9,500/night",
+      "type": "Luxury Hilltop Resort",
+      "location": "Chithirapuram"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Saravana Bhavan Munnar",
+      "cuisine": "Authentic South Indian Thali",
+      "rating": 4.6,
+      "price": "₹400 for two",
+      "specialty": "Kerala Sadya & Dosa"
+    }
+  ],
+  "shopping": [
+    {
+      "hub": "Munnar Town Market",
+      "type": "Tea & Spices",
+      "specialty": "Fresh Spices, Green Tea & Homemade Chocolates"
+    }
+  ]
+}

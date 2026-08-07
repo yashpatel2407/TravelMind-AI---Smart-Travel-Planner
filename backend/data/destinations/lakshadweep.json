@@ -1,0 +1,94 @@
+{
+  "destinationName": "Lakshadweep",
+  "state": "Lakshadweep",
+  "country": "India",
+  "category": "beach",
+  "description": "Lakshadweep is a pristine coral island archipelago famous for Agatti, Bangaram, and glass-bottom lagoon tours.",
+  "history": "Lakshadweep has a storied history spanning centuries.",
+  "culture": "Lakshadweep cultural traditions and local festivals.",
+  "famousFood": "Seafood, Tuna Curry, Malabar Parota",
+  "bestSeason": "October to March",
+  "estimatedBudget": 28000,
+  "rating": 4.8,
+  "image": "/images/destinations/lakshadweep.jpg",
+  "imageUrl": "/images/destinations/lakshadweep.jpg",
+  "latitude": 10.5667,
+  "longitude": 72.6417,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Best season to visit is October to March. Carry seasonal wear.",
+  "packingAdvice": "Sunscreen, sunglasses, comfortable footwear, power bank, camera.",
+  "airports": [
+    {
+      "name": "Lakshadweep Airport",
+      "code": "LAK",
+      "distance": "15 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Lakshadweep Railway Station",
+      "code": "LAK",
+      "distance": "4 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Lakshadweep Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, rental scooters, app cabs, city buses.",
+  "gallery": [
+    "/images/destinations/lakshadweep.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Bangaram Island Lagoon",
+      "category": "Coral Island",
+      "description": "Uninhabited coral island with turquoise lagoons.",
+      "entryFee": "Permit Needed",
+      "openingHours": "24 Hours",
+      "rating": 4.9,
+      "visitDuration": "5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Bangaram%20Island%20Lagoon%20Lakshadweep"
+    },
+    {
+      "name": "Agatti Coral Reef Scuba",
+      "category": "Water Sports",
+      "description": "Scuba diving among vivid coral reefs and sea turtles.",
+      "entryFee": "₹3,000",
+      "openingHours": "8:00 AM - 5:00 PM",
+      "rating": 4.9,
+      "visitDuration": "3 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Agatti%20Coral%20Reef%20Scuba%20Lakshadweep"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Bangaram Island Resort",
+      "rating": 4.8,
+      "price": "₹18,000/night",
+      "type": "Eco Beach Resort",
+      "location": "Bangaram Island"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Agatti Island Beach Cafe",
+      "cuisine": "Fresh Catch Seafood",
+      "rating": 4.6,
+      "price": "₹1,000 for two",
+      "specialty": "Tuna Fry & Coconut Rice"
+    }
+  ],
+  "shopping": [
+    "Lakshadweep Central Bazaar",
+    "Lakshadweep Handicrafts Emporium"
+  ],
+  "activities": [
+    "Lakshadweep Guided Heritage Walk",
+    "Lakshadweep Sunset Point Experience"
+  ]
+}

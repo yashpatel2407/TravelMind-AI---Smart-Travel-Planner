@@ -1,0 +1,104 @@
+{
+  "destinationName": "Mount Abu",
+  "state": "Rajasthan",
+  "country": "India",
+  "category": "hillstation",
+  "description": "Mount Abu is Rajasthan's only hill station, famous for Dilwara Jain Temples and Nakki Lake.",
+  "history": "Mount Abu has a storied history spanning centuries.",
+  "culture": "Rajasthan cultural traditions and local festivals.",
+  "famousFood": "Dal Baati Churma, Rabdi, Malpua",
+  "bestSeason": "October to March",
+  "estimatedBudget": 12000,
+  "rating": 4.8,
+  "image": "/images/destinations/mount-abu.jpg",
+  "imageUrl": "/images/destinations/mount-abu.jpg",
+  "latitude": 24.5925,
+  "longitude": 72.7156,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Best season to visit is October to March. Carry seasonal wear.",
+  "packingAdvice": "Sunscreen, sunglasses, comfortable footwear, power bank, camera.",
+  "airports": [
+    {
+      "name": "Mount Abu Airport",
+      "code": "MOU",
+      "distance": "15 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Mount Abu Railway Station",
+      "code": "MOU",
+      "distance": "4 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Mount Abu Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, rental scooters, app cabs, city buses.",
+  "gallery": [
+    "/images/destinations/mount-abu.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Dilwara Temples",
+      "category": "Jain Architecture",
+      "description": "World-famous marble Jain temples built in 11th century.",
+      "entryFee": "Free",
+      "openingHours": "12:00 PM - 5:00 PM",
+      "rating": 4.9,
+      "visitDuration": "2.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Dilwara%20Temples%20Mount%20Abu"
+    },
+    {
+      "name": "Nakki Lake Boating",
+      "category": "Lake",
+      "description": "Sacred lake surrounded by hills and Toad Rock.",
+      "entryFee": "₹100",
+      "openingHours": "8:00 AM - 8:00 PM",
+      "rating": 4.6,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Nakki%20Lake%20Boating%20Mount%20Abu"
+    },
+    {
+      "name": "Guru Shikhar Peak",
+      "category": "Peak",
+      "description": "Highest peak in Rajasthan offering sweeping views.",
+      "entryFee": "Free",
+      "openingHours": "8:00 AM - 6:00 PM",
+      "rating": 4.7,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Guru%20Shikhar%20Peak%20Mount%20Abu"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Cama Rajputana Club Resort",
+      "rating": 4.6,
+      "price": "₹6,500/night",
+      "type": "Heritage Resort",
+      "location": "Adraj Road"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Arbuda Restaurant",
+      "cuisine": "Rajasthani & Punjabi",
+      "rating": 4.5,
+      "price": "₹600 for two",
+      "specialty": "Rajasthani Thali"
+    }
+  ],
+  "shopping": [
+    "Mount Abu Central Bazaar",
+    "Mount Abu Handicrafts Emporium"
+  ],
+  "activities": [
+    "Mount Abu Guided Heritage Walk",
+    "Mount Abu Sunset Point Experience"
+  ]
+}

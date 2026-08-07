@@ -1,0 +1,94 @@
+{
+  "destinationName": "Rann of Kutch",
+  "state": "Gujarat",
+  "country": "India",
+  "category": "culture",
+  "description": "Rann of Kutch is the world's largest salt desert, famous for Rann Utsav, full moon views, and handicraft villages.",
+  "history": "Rann of Kutch has a storied history spanning centuries.",
+  "culture": "Gujarat cultural traditions and local festivals.",
+  "famousFood": "Kutchi Dabeli, Bajra Roti, Khichdi, Ringan Bharta",
+  "bestSeason": "October to March",
+  "estimatedBudget": 16000,
+  "rating": 4.8,
+  "image": "/images/destinations/rann-of-kutch.jpg",
+  "imageUrl": "/images/destinations/rann-of-kutch.jpg",
+  "latitude": 23.8239,
+  "longitude": 69.8038,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Best season to visit is October to March. Carry seasonal wear.",
+  "packingAdvice": "Sunscreen, sunglasses, comfortable footwear, power bank, camera.",
+  "airports": [
+    {
+      "name": "Rann of Kutch Airport",
+      "code": "RAN",
+      "distance": "15 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Rann of Kutch Railway Station",
+      "code": "RAN",
+      "distance": "4 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Rann of Kutch Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, rental scooters, app cabs, city buses.",
+  "gallery": [
+    "/images/destinations/rann-of-kutch.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "White Rann Salt Desert",
+      "category": "Salt Desert",
+      "description": "Endless white salt desert glowing under full moon light.",
+      "entryFee": "₹100 (Permit)",
+      "openingHours": "6:00 AM - 8:00 PM",
+      "rating": 4.9,
+      "visitDuration": "4 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=White%20Rann%20Salt%20Desert%20Rann%20of%20Kutch"
+    },
+    {
+      "name": "Kalo Dungar (Black Hill)",
+      "category": "Viewpoint",
+      "description": "Highest point in Kutch offering panoramic views of the Rann.",
+      "entryFee": "Free",
+      "openingHours": "6:00 AM - 7:00 PM",
+      "rating": 4.7,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Kalo%20Dungar%20(Black%20Hill)%20Rann%20of%20Kutch"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Rann Utsav Tent City",
+      "rating": 4.8,
+      "price": "₹12,000/night",
+      "type": "Luxury Tent Resort",
+      "location": "Dhordo"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Kutchi Village Food Stalls",
+      "cuisine": "Authentic Kutchi",
+      "rating": 4.7,
+      "price": "₹400 for two",
+      "specialty": "Dabeli & Khichdi"
+    }
+  ],
+  "shopping": [
+    "Rann of Kutch Central Bazaar",
+    "Rann of Kutch Handicrafts Emporium"
+  ],
+  "activities": [
+    "Rann of Kutch Guided Heritage Walk",
+    "Rann of Kutch Sunset Point Experience"
+  ]
+}

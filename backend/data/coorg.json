@@ -1,0 +1,109 @@
+{
+  "destinationName": "Coorg",
+  "state": "Karnataka",
+  "country": "India",
+  "category": "nature",
+  "description": "Coorg (Kodagu), the 'Scotland of India', is famous for sprawling coffee plantations, cascading waterfalls, misty green hills, and Kodava culture.",
+  "history": "Ancient warrior land of the Kodava tribe with rich ancestral coffee estate traditions.",
+  "culture": "Kodava warrior heritage, Keilpoldu festival, spicy pork curries, and coffee estate stays.",
+  "famousFood": "Pandi Curry (Coorg Pork), Akki Oti, Kadambuttu, Bamboo Shoot Curry, Filter Coffee",
+  "bestSeason": "October to March",
+  "estimatedBudget": 15000,
+  "rating": 4.8,
+  "imageUrl": "/images/destinations/coorg.jpg",
+  "image": "/images/destinations/coorg.jpg",
+  "latitude": 12.4244,
+  "longitude": 75.7382,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101",
+  "weatherTips": "Check local seasonal weather recommendations before travel.",
+  "airports": [
+    {
+      "name": "Coorg Regional Airport",
+      "code": "COO",
+      "distance": "20 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Coorg Railway Station",
+      "code": "COO",
+      "distance": "5 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Coorg Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, local cabs, city buses, rental bikes.",
+  "gallery": [
+    "/images/destinations/coorg.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Abbey Falls",
+      "category": "Waterfall",
+      "description": "Roaring waterfall nestled amidst private coffee plantations and spice estates.",
+      "entryFee": "₹15",
+      "openingHours": "9:00 AM - 5:00 PM",
+      "rating": 4.7,
+      "visitDuration": "1.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Abbey+Falls+Coorg"
+    },
+    {
+      "name": "Raja's Seat",
+      "category": "Sunset Viewpoint",
+      "description": "Scenic garden viewpoint where kings of Coorg watched sunsets over misty valleys.",
+      "entryFee": "₹10",
+      "openingHours": "6:00 AM - 8:00 PM",
+      "rating": 4.6,
+      "visitDuration": "1.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Raja+Seat+Coorg"
+    },
+    {
+      "name": "Dubare Elephant Camp",
+      "category": "Wildlife & River",
+      "description": "Elephant training camp on Kaveri river bank offering elephant bathing sessions.",
+      "entryFee": "₹100",
+      "openingHours": "9:00 AM - 5:00 PM",
+      "rating": 4.8,
+      "visitDuration": "3 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Dubare+Elephant+Camp"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Evolve Back Coorg",
+      "rating": 4.9,
+      "price": "₹26,000/night",
+      "type": "Luxury Coffee Plantation Resort",
+      "location": "Siddapur"
+    },
+    {
+      "name": "Taj Madikeri Resort & Spa",
+      "rating": 4.9,
+      "price": "₹22,000/night",
+      "type": "5-Star Hilltop Luxury",
+      "location": "Madikeri"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Coorg Cuisine",
+      "cuisine": "Authentic Kodava Dishes",
+      "rating": 4.8,
+      "price": "₹800 for two",
+      "specialty": "Pandi Curry & Akki Roti"
+    }
+  ],
+  "shopping": [
+    {
+      "hub": "Madikeri Market",
+      "type": "Coffee & Spices",
+      "specialty": "Fresh Organic Coffee Beans & Homemade Chocolates"
+    }
+  ]
+}

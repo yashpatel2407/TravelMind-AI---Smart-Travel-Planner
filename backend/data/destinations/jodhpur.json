@@ -1,0 +1,40 @@
+{
+  "destinationName": "Jodhpur",
+  "state": "Rajasthan",
+  "country": "India",
+  "category": "historical",
+  "description": "The Blue City of India, Jodhpur is dominated by the mighty Mehrangarh Fort and a sea of indigo-painted houses. It offers vibrant bazaars, royal palaces, and the gateway to the Thar Desert.",
+  "history": "Founded in 1459 by Rao Jodha, Jodhpur was capital of the Marwar Kingdom, one of the most powerful Rajput states.",
+  "culture": "Rajasthani folk music, Kathputli puppet shows, Marwari cuisine, desert safaris, royal architecture.",
+  "famousFood": "Mirchi Bada, Dal Baati Churma, Pyaaz Kachori, Makhaniya Lassi, Mawa Kachori, Ker Sangri",
+  "bestSeason": "October to March",
+  "estimatedBudget": 10000,
+  "rating": 4.7,
+  "image": "/images/destinations/jaipur.jpg",
+  "imageUrl": "/images/destinations/jaipur.jpg",
+  "latitude": 26.2389,
+  "longitude": 73.0243,
+  "languages": "Hindi, Marwari, English",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Summers are extremely hot (45°C). Winter nights are cold. Best time October-March.",
+  "packingAdvice": "Light cotton in summer, layered clothing in winter, comfortable walking shoes for fort cobblestones.",
+  "airports": [{ "name": "Jodhpur Airport", "code": "JDH", "distance": "5 km" }],
+  "railwayStations": [{ "name": "Jodhpur Junction", "code": "JU", "distance": "3 km" }],
+  "busStations": [{ "name": "Jodhpur Central Bus Stand", "type": "Interstate Terminal" }],
+  "localTransport": "Auto-rickshaws, taxis, heritage cycling tours, camel rides near Mehrangarh.",
+  "gallery": ["/images/destinations/jaipur.jpg", "/images/destinations/fallback-destination.jpg"],
+  "nearbyPlaces": [
+    { "name": "Osian", "distance": "65 km", "type": "Rajputana Temple Complex & Camel Safari" },
+    { "name": "Bishnoi Village Safari", "distance": "25 km", "type": "Eco-Village & Blackbuck Sighting" },
+    { "name": "Jaisalmer", "distance": "290 km", "type": "Golden Fort City & Sam Sand Dunes" },
+    { "name": "Ranakpur Jain Temples", "distance": "160 km", "type": "Magnificent Marble Jain Temples" },
+    { "name": "Nagaur Fort", "distance": "137 km", "type": "Restored Mughal-Rajput Fort Complex" }
+  ],
+  "attractions": [
+    { "name": "Mehrangarh Fort", "category": "Majestic Fort Museum", "description": "One of India's largest forts perched 125m above the city — royal palaces, armoury, and panoramic city views.", "entryFee": "₹200 (Indians), ₹600 (Foreigners)", "openingHours": "09:00 AM - 05:00 PM", "rating": 4.9, "visitDuration": "4 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Mehrangarh+Fort+Jodhpur" },
+    { "name": "Jaswant Thada", "category": "Royal Memorial Marble Cenotaph", "description": "Intricate white marble memorial built for Maharaja Jaswant Singh II — glows golden in sunset light.", "entryFee": "₹30", "openingHours": "09:00 AM - 05:00 PM", "rating": 4.7, "visitDuration": "1.5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Jaswant+Thada+Jodhpur" },
+    { "name": "Clock Tower & Sardar Market", "category": "Heritage Bazaar & Shopping", "description": "Vibrant bazaar under a 1880 clock tower — spices, handicrafts, tie-dye textiles, and local street food.", "entryFee": "Free", "openingHours": "09:00 AM - 08:00 PM", "rating": 4.6, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Sardar+Market+Jodhpur" },
+    { "name": "Umaid Bhawan Palace", "category": "Royal Palace Hotel", "description": "World's largest private residence still in use — part museum, part luxury hotel, set on sandstone hill.", "entryFee": "₹100 (Museum)", "openingHours": "09:00 AM - 05:00 PM", "rating": 4.7, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Umaid+Bhawan+Palace+Jodhpur" },
+    { "name": "Blue City View from Mehrangarh", "category": "Photography & Panorama", "description": "Iconic aerial view of thousands of indigo-painted Brahmin houses spreading below the fort walls.", "entryFee": "Included in fort ticket", "openingHours": "09:00 AM - 05:00 PM", "rating": 4.9, "visitDuration": "1 hour", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Blue+City+Jodhpur+View" }
+  ]
+}

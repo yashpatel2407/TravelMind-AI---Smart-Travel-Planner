@@ -1,0 +1,59 @@
+{
+  "destinationName": "Manali",
+  "state": "Himachal Pradesh",
+  "country": "India",
+  "category": "adventure",
+  "description": "Manali is a high-altitude Himalayan resort town nestled in the Beas River Valley, famed for snow sports, pine forests, Solang Valley adventures, and Rohtang Pass.",
+  "history": "Named after the Hindu sage Manu ('Manu-alaya' meaning abode of Manu), legendary for being the cradle of human re-creation after the great deluge.",
+  "culture": "Himachali pahadi culture celebrated through Hadimba temple fairs, Kullu Nati folk dance, woolen handlooms, and vibrant Mall Road markets.",
+  "famousFood": "Siddu, Dham, Trout Fish, Tudkiya Bhath, Mittha, Kullu Trout, Babru, Aktori",
+  "bestSeason": "October to June (Snow: Dec-Feb)",
+  "estimatedBudget": 15000,
+  "rating": 4.8,
+  "imageUrl": "/images/destinations/manali.jpg",
+  "image": "/images/destinations/manali.jpg",
+  "latitude": 32.2432,
+  "longitude": 77.1892,
+  "languages": "Pahari, Hindi, English",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Police: 01902-252326",
+  "weatherTips": "Chilly winters (-5°C to 10°C) with heavy snowfall. Cool summers. Carry heavy thermals, gloves, and snow boots.",
+  "airports": [
+    { "name": "Bhuntar Airport (Kullu)", "code": "KUU", "distance": "50 km from Manali" }
+  ],
+  "railwayStations": [
+    { "name": "Chandigarh Railway Station", "code": "CDG", "distance": "310 km (Vande Bharat connected)" }
+  ],
+  "busStations": [
+    { "name": "Manali Private & Volvo Bus Stand", "type": "Interstate Terminal" },
+    { "name": "HP ROADWAYS Bus Stand (Mall Road)", "type": "State Bus Hub" }
+  ],
+  "localTransport": "Local taxis, shared cabs, auto-rickshaws, rental Royal Enfield bikes.",
+  "gallery": [
+    "/images/destinations/manali.jpg",
+    "https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=800&q=80"
+  ],
+  "attractions": [
+    { "name": "Solang Valley", "category": "Adventure Sports", "description": "Hub for paragliding, zorbing, quad biking, and skiing during winter snow.", "entryFee": "Free (Activities ₹500-3000)", "openingHours": "9:00 AM - 6:00 PM", "rating": 4.9, "visitDuration": "4 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Solang+Valley+Manali" },
+    { "name": "Hadimba Temple", "category": "Wooden Pagoda Temple", "description": "16th-century wooden temple surrounded by dense cedar forests in Old Manali.", "entryFee": "Free", "openingHours": "8:00 AM - 6:00 PM", "rating": 4.8, "visitDuration": "1.5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Hadimba+Temple+Manali" },
+    { "name": "Atal Tunnel & Sissu", "category": "Engineering Marvel & Snow", "description": "World's longest highway tunnel above 10,000 ft connecting Manali to Lahaul valley.", "entryFee": "Free", "openingHours": "24 Hours", "rating": 4.9, "visitDuration": "5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Atal+Tunnel+Manali" },
+    { "name": "Jogini Waterfalls", "category": "Trekking & Nature", "description": "Picturesque waterfall trek from Vashisht village through pine woods and orchards.", "entryFee": "Free", "openingHours": "6:00 AM - 6:00 PM", "rating": 4.8, "visitDuration": "3 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Jogini+Waterfalls+Manali" },
+    { "name": "Old Manali Streets & Cafes", "category": "Culture & Nightlife", "description": "Charming village lanes filled with bohemian cafes, live music, and handicraft shops.", "entryFee": "Free", "openingHours": "24 Hours", "rating": 4.7, "visitDuration": "3 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Old+Manali" },
+    { "name": "Rohtang Pass", "category": "High Mountain Pass", "description": "Snow-capped mountain pass at 13,058 ft offering snow scooter rides and skiing.", "entryFee": "₹550 (Permit Fee)", "openingHours": "6:00 AM - 4:00 PM", "rating": 4.9, "visitDuration": "6 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Rohtang+Pass+Manali" },
+    { "name": "Vashisht Hot Water Springs", "category": "Natural Thermal Springs", "description": "Natural sulfur hot water springs renowned for medicinal healing properties.", "entryFee": "Free", "openingHours": "7:00 AM - 9:00 PM", "rating": 4.5, "visitDuration": "1 hour", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Vashisht+Hot+Springs+Manali" },
+    { "name": "Mall Road Manali", "category": "Shopping & Street Food", "description": "Bustling central pedestrian street for wooden souvenirs, shawls, and Tibetan food.", "entryFee": "Free", "openingHours": "9:00 AM - 10:00 PM", "rating": 4.6, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Mall+Road+Manali" }
+  ],
+  "hotels": [
+    { "name": "The Span Resort & Spa", "rating": 4.9, "price": "₹16,000/night", "type": "Luxury Riverfront", "location": "Baragran" },
+    { "name": "The Himalayan Resort & Spa", "rating": 4.8, "price": "₹12,000/night", "type": "Victorian Castle Luxury", "location": "Hadimba Road" },
+    { "name": "Snow Valley Resorts", "rating": 4.5, "price": "₹4,800/night", "type": "Deluxe Mountain View", "location": "Log Huts Area" }
+  ],
+  "restaurants": [
+    { "name": "The Johnson's Cafe", "cuisine": "Fresh Himalayan Trout & European", "rating": 4.8, "price": "₹1,400 for two", "specialty": "Grilled Trout with Almond Sauce" },
+    { "name": "Cafe 1947", "cuisine": "Italian & Music Cafe", "rating": 4.7, "price": "₹1,200 for two", "specialty": "Woodfired Pizza by Beas River" },
+    { "name": "Chopsticks Restaurant", "cuisine": "Tibetan & Chinese", "rating": 4.6, "price": "₹800 for two", "specialty": "Thukpa & Momos" }
+  ],
+  "shopping": [
+    { "hub": "Mall Road Market", "type": "Woolens & Shawls", "specialty": "Kullu Shawls & Wooden Handicrafts" },
+    { "hub": "Old Manali Bazaars", "type": "Boho Crafts", "specialty": "Brass Prayer Wheels & Jewelry" }
+  ]
+}

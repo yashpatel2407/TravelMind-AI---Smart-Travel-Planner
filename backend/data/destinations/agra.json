@@ -1,0 +1,94 @@
+{
+  "destinationName": "Agra",
+  "state": "Uttar Pradesh",
+  "country": "India",
+  "category": "historical",
+  "description": "Agra is home to the world-famous Taj Mahal, Agra Fort, and Fatehpur Sikri.",
+  "history": "Agra has a storied history spanning centuries.",
+  "culture": "Uttar Pradesh cultural traditions and local festivals.",
+  "famousFood": "Petha, Mughlai Chicken, Bedmi Puri",
+  "bestSeason": "October to March",
+  "estimatedBudget": 12000,
+  "rating": 4.8,
+  "image": "/images/destinations/agra.jpg",
+  "imageUrl": "/images/destinations/agra.jpg",
+  "latitude": 27.1767,
+  "longitude": 78.0081,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Best season to visit is October to March. Carry seasonal wear.",
+  "packingAdvice": "Sunscreen, sunglasses, comfortable footwear, power bank, camera.",
+  "airports": [
+    {
+      "name": "Agra Airport",
+      "code": "AGR",
+      "distance": "15 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Agra Railway Station",
+      "code": "AGR",
+      "distance": "4 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Agra Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, rental scooters, app cabs, city buses.",
+  "gallery": [
+    "/images/destinations/agra.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Taj Mahal",
+      "category": "Wonder of the World",
+      "description": "White marble mausoleum built by Emperor Shah Jahan.",
+      "entryFee": "₹50",
+      "openingHours": "6:00 AM - 6:30 PM",
+      "rating": 4.9,
+      "visitDuration": "3 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Taj%20Mahal%20Agra"
+    },
+    {
+      "name": "Agra Fort",
+      "category": "UNESCO Fort",
+      "description": "Imperial red sandstone fortress of Mughal emperors.",
+      "entryFee": "₹50",
+      "openingHours": "6:00 AM - 6:00 PM",
+      "rating": 4.8,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Agra%20Fort%20Agra"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "The Oberoi Amarvilas Agra",
+      "rating": 4.9,
+      "price": "₹38,000/night",
+      "type": "Ultra Luxury Taj View",
+      "location": "Taj East Gate Road"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Pinch of Spice",
+      "cuisine": "North Indian & Mughlai",
+      "rating": 4.7,
+      "price": "₹1,400 for two",
+      "specialty": "Chicken Lababdar & Naan"
+    }
+  ],
+  "shopping": [
+    "Agra Central Bazaar",
+    "Agra Handicrafts Emporium"
+  ],
+  "activities": [
+    "Agra Guided Heritage Walk",
+    "Agra Sunset Point Experience"
+  ]
+}

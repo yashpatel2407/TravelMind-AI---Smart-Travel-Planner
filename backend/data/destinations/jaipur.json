@@ -1,0 +1,104 @@
+{
+  "destinationName": "Jaipur",
+  "state": "Rajasthan",
+  "country": "India",
+  "category": "historical",
+  "description": "Jaipur, the Pink City, is famous for Hawa Mahal, Amer Fort, and royal heritage.",
+  "history": "Jaipur has a storied history spanning centuries.",
+  "culture": "Rajasthan cultural traditions and local festivals.",
+  "famousFood": "Dal Baati Churma, Pyaz Kachori, Ghevar",
+  "bestSeason": "October to March",
+  "estimatedBudget": 15000,
+  "rating": 4.8,
+  "image": "/images/destinations/jaipur.jpg",
+  "imageUrl": "/images/destinations/jaipur.jpg",
+  "latitude": 26.9124,
+  "longitude": 75.7873,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Best season to visit is October to March. Carry seasonal wear.",
+  "packingAdvice": "Sunscreen, sunglasses, comfortable footwear, power bank, camera.",
+  "airports": [
+    {
+      "name": "Jaipur Airport",
+      "code": "JAI",
+      "distance": "15 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Jaipur Railway Station",
+      "code": "JAI",
+      "distance": "4 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Jaipur Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, rental scooters, app cabs, city buses.",
+  "gallery": [
+    "/images/destinations/jaipur.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Amer Fort",
+      "category": "Fort",
+      "description": "Majestic hilltop fort with Sheesh Mahal.",
+      "entryFee": "₹100",
+      "openingHours": "8:00 AM - 6:00 PM",
+      "rating": 4.9,
+      "visitDuration": "3 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Amer%20Fort%20Jaipur"
+    },
+    {
+      "name": "Hawa Mahal",
+      "category": "Palace",
+      "description": "Iconic honeycomb palace of winds.",
+      "entryFee": "₹50",
+      "openingHours": "9:00 AM - 5:00 PM",
+      "rating": 4.8,
+      "visitDuration": "1.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Hawa%20Mahal%20Jaipur"
+    },
+    {
+      "name": "City Palace Jaipur",
+      "category": "Palace",
+      "description": "Royal museum and courtyard palace.",
+      "entryFee": "₹300",
+      "openingHours": "9:30 AM - 5:00 PM",
+      "rating": 4.8,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=City%20Palace%20Jaipur%20Jaipur"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Rambagh Palace",
+      "rating": 4.9,
+      "price": "₹35,000/night",
+      "type": "Luxury",
+      "location": "Bhawani Singh Road"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Laxmi Mishthan Bhandar (LMB)",
+      "cuisine": "Rajasthani Sweets & Thali",
+      "rating": 4.8,
+      "price": "₹800 for two",
+      "specialty": "Pyaz Kachori"
+    }
+  ],
+  "shopping": [
+    "Jaipur Central Bazaar",
+    "Jaipur Handicrafts Emporium"
+  ],
+  "activities": [
+    "Jaipur Guided Heritage Walk",
+    "Jaipur Sunset Point Experience"
+  ]
+}

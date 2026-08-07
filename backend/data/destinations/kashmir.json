@@ -1,0 +1,104 @@
+{
+  "destinationName": "Kashmir",
+  "state": "Jammu and Kashmir",
+  "country": "India",
+  "category": "nature",
+  "description": "Kashmir, 'Paradise on Earth', is famous for Dal Lake shikaras, Gulmarg snow slopes, and Pahalgam valleys.",
+  "history": "Kashmir has a storied history spanning centuries.",
+  "culture": "Jammu and Kashmir cultural traditions and local festivals.",
+  "famousFood": "Rogan Josh, Kashmiri Kahwa, Dum Aloo, Yakhni",
+  "bestSeason": "October to March",
+  "estimatedBudget": 18000,
+  "rating": 4.8,
+  "image": "/images/destinations/kashmir.jpg",
+  "imageUrl": "/images/destinations/kashmir.jpg",
+  "latitude": 34.0837,
+  "longitude": 74.7973,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Best season to visit is October to March. Carry seasonal wear.",
+  "packingAdvice": "Sunscreen, sunglasses, comfortable footwear, power bank, camera.",
+  "airports": [
+    {
+      "name": "Kashmir Airport",
+      "code": "KAS",
+      "distance": "15 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Kashmir Railway Station",
+      "code": "KAS",
+      "distance": "4 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Kashmir Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, rental scooters, app cabs, city buses.",
+  "gallery": [
+    "/images/destinations/kashmir.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Dal Lake Shikara Ride",
+      "category": "Lake & Boating",
+      "description": "Famous shikara boat rides through floating markets.",
+      "entryFee": "₹500",
+      "openingHours": "6:00 AM - 8:00 PM",
+      "rating": 4.9,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Dal%20Lake%20Shikara%20Ride%20Kashmir"
+    },
+    {
+      "name": "Gulmarg Gondola",
+      "category": "Cable Car & Snow",
+      "description": "Highest cable car ride in Asia offering snow skiing.",
+      "entryFee": "₹740",
+      "openingHours": "9:00 AM - 4:00 PM",
+      "rating": 4.9,
+      "visitDuration": "4 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Gulmarg%20Gondola%20Kashmir"
+    },
+    {
+      "name": "Mughal Gardens Shalimar Bagh",
+      "category": "Royal Gardens",
+      "description": "1619 Mughal terraced garden with water channels.",
+      "entryFee": "₹24",
+      "openingHours": "9:00 AM - 7:00 PM",
+      "rating": 4.8,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Mughal%20Gardens%20Shalimar%20Bagh%20Kashmir"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Khyber Himalayan Resort Gulmarg",
+      "rating": 4.9,
+      "price": "₹28,000/night",
+      "type": "5-Star Snow Resort",
+      "location": "Gulmarg"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Ahdoos Restaurant",
+      "cuisine": "Authentic Kashmiri Wazwan",
+      "rating": 4.8,
+      "price": "₹1,600 for two",
+      "specialty": "Rogan Josh & Wazwan"
+    }
+  ],
+  "shopping": [
+    "Kashmir Central Bazaar",
+    "Kashmir Handicrafts Emporium"
+  ],
+  "activities": [
+    "Kashmir Guided Heritage Walk",
+    "Kashmir Sunset Point Experience"
+  ]
+}

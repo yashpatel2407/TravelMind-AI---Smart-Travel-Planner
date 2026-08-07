@@ -1,0 +1,94 @@
+{
+  "destinationName": "Saputara",
+  "state": "Gujarat",
+  "country": "India",
+  "category": "hillstation",
+  "description": "Saputara is Gujarat's sole hill station nestled in the Sahyadri range, famous for Saputara Lake and sunset views.",
+  "history": "Saputara has a storied history spanning centuries.",
+  "culture": "Gujarat cultural traditions and local festivals.",
+  "famousFood": "Gujarati Thali, Strawberry Snacks, Bamboo Handicrafts",
+  "bestSeason": "October to March",
+  "estimatedBudget": 10000,
+  "rating": 4.8,
+  "image": "/images/destinations/saputara.jpg",
+  "imageUrl": "/images/destinations/saputara.jpg",
+  "latitude": 20.5794,
+  "longitude": 73.7483,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Best season to visit is October to March. Carry seasonal wear.",
+  "packingAdvice": "Sunscreen, sunglasses, comfortable footwear, power bank, camera.",
+  "airports": [
+    {
+      "name": "Saputara Airport",
+      "code": "SAP",
+      "distance": "15 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Saputara Railway Station",
+      "code": "SAP",
+      "distance": "4 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Saputara Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, rental scooters, app cabs, city buses.",
+  "gallery": [
+    "/images/destinations/saputara.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Saputara Lake Boating",
+      "category": "Lake",
+      "description": "Serene lake surrounded by gardens with pedal boating.",
+      "entryFee": "₹100",
+      "openingHours": "9:00 AM - 6:30 PM",
+      "rating": 4.6,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Saputara%20Lake%20Boating%20Saputara"
+    },
+    {
+      "name": "Sunset Point & Ropeway",
+      "category": "Cable Car",
+      "description": "Ropeway ride to Sunset Point offering Sahyadri valley views.",
+      "entryFee": "₹80",
+      "openingHours": "9:00 AM - 7:00 PM",
+      "rating": 4.6,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Sunset%20Point%20%26%20Ropeway%20Saputara"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Club Mahindra Saputara",
+      "rating": 4.6,
+      "price": "₹6,500/night",
+      "type": "Family Resort",
+      "location": "Surat-Nashik Road"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Toran Dining Hall",
+      "cuisine": "Gujarati Thali",
+      "rating": 4.5,
+      "price": "₹450 for two",
+      "specialty": "Kathiyawadi Thali"
+    }
+  ],
+  "shopping": [
+    "Saputara Central Bazaar",
+    "Saputara Handicrafts Emporium"
+  ],
+  "activities": [
+    "Saputara Guided Heritage Walk",
+    "Saputara Sunset Point Experience"
+  ]
+}

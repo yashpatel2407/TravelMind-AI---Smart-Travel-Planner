@@ -1,0 +1,126 @@
+{
+  "destinationName": "Kashmir",
+  "state": "Jammu & Kashmir",
+  "country": "India",
+  "category": "nature",
+  "description": "Kashmir, 'Paradise on Earth', is renowned for snow peaks, Dal Lake shikara rides, blooming tulip gardens, and Gulmarg ski slopes.",
+  "history": "Ancient valley of saints and kings with centuries of Mughal garden heritage.",
+  "culture": "Kashmiri Sufi traditions, Wazwan royal feasts, Pashmina weaving, and wooden houseboat hospitality.",
+  "famousFood": "Rogan Josh, Kashmiri Wazwan, Kahwa Tea, Modur Pulao, Dum Aloo, Yakhni",
+  "bestSeason": "October to March",
+  "estimatedBudget": 20000,
+  "rating": 4.8,
+  "imageUrl": "/images/destinations/kashmir.jpg",
+  "image": "/images/destinations/kashmir.jpg",
+  "latitude": 34.0837,
+  "longitude": 74.7973,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101",
+  "weatherTips": "Check local seasonal weather recommendations before travel.",
+  "airports": [
+    {
+      "name": "Kashmir Regional Airport",
+      "code": "KAS",
+      "distance": "20 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Kashmir Railway Station",
+      "code": "KAS",
+      "distance": "5 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Kashmir Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, local cabs, city buses, rental bikes.",
+  "gallery": [
+    "/images/destinations/kashmir.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Dal Lake & Shikara Ride",
+      "category": "Scenic Lake",
+      "description": "Iconic mirror-like lake famous for wooden shikara boat rides and floating vegetable market.",
+      "entryFee": "₹500 (Shikara Ride)",
+      "openingHours": "6:00 AM - 8:00 PM",
+      "rating": 4.9,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Dal+Lake+Srinagar"
+    },
+    {
+      "name": "Gulmarg Gondola & Ski Slopes",
+      "category": "Cable Car & Snow",
+      "description": "World's second highest operating cable car reaching Apharwat Peak at 13,780 ft.",
+      "entryFee": "₹1,450 (Phase 1+2)",
+      "openingHours": "9:00 AM - 5:00 PM",
+      "rating": 4.9,
+      "visitDuration": "5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Gulmarg+Gondola"
+    },
+    {
+      "name": "Mughal Gardens (Shalimar & Nishat)",
+      "category": "Royal Mughal Gardens",
+      "description": "Terraced lawns, cascading fountains, and ancient chinar trees overlooking Dal Lake.",
+      "entryFee": "₹24",
+      "openingHours": "9:00 AM - 7:00 PM",
+      "rating": 4.8,
+      "visitDuration": "2.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Shalimar+Bagh+Srinagar"
+    },
+    {
+      "name": "Pahalgam Betaab Valley",
+      "category": "Alpine Valley",
+      "description": "Lush green valley surrounded by snow peaks and pine forests along the Lidder River.",
+      "entryFee": "₹100",
+      "openingHours": "8:00 AM - 6:00 PM",
+      "rating": 4.9,
+      "visitDuration": "4 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Betaab+Valley+Pahalgam"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Khyber Himalayan Resort & Spa (Gulmarg)",
+      "rating": 4.9,
+      "price": "₹28,000/night",
+      "type": "5-Star Luxury Resort",
+      "location": "Gulmarg"
+    },
+    {
+      "name": "Lalit Grand Palace Srinagar",
+      "rating": 4.8,
+      "price": "₹18,000/night",
+      "type": "Heritage Palace",
+      "location": "Gupkar Road"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Ahdoos Restaurant",
+      "cuisine": "Authentic Kashmiri Wazwan",
+      "rating": 4.8,
+      "price": "₹1,500 for two",
+      "specialty": "Rogan Josh & Rista"
+    },
+    {
+      "name": "Mughal Darbar",
+      "cuisine": "Traditional Kashmiri",
+      "rating": 4.7,
+      "price": "₹1,200 for two",
+      "specialty": "Tabak Maaz & Kahwa"
+    }
+  ],
+  "shopping": [
+    {
+      "hub": "Lal Chowk Market",
+      "type": "Handicrafts & Dry Fruits",
+      "specialty": "Pashmina Shawls, Saffron & Kashmiri Walnuts"
+    }
+  ]
+}

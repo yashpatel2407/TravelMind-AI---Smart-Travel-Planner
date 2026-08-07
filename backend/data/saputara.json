@@ -1,0 +1,92 @@
+{
+  "destinationName": "Saputara",
+  "state": "Gujarat",
+  "country": "India",
+  "category": "nature",
+  "description": "Saputara is Gujarat's sole hill station nestled in the Sahyadri range, famed for Saputara Lake boating, cable car, and tribal arts.",
+  "history": "Legendary habitat of serpents ('Saputara' meaning Abode of Serpents) inhabited by Dang tribal communities.",
+  "culture": "Dangi tribal heritage, Warli paintings, bamboo crafts, and seasonal monsoon cloud cover.",
+  "famousFood": "Gujarati Kathiyawadi Thali, Bamboo Shoot Snacks, Corn Bhel, Strawberry Shake",
+  "bestSeason": "October to March",
+  "estimatedBudget": 11000,
+  "rating": 4.8,
+  "imageUrl": "/images/destinations/saputara.jpg",
+  "image": "/images/destinations/saputara.jpg",
+  "latitude": 20.5755,
+  "longitude": 73.7497,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101",
+  "weatherTips": "Check local seasonal weather recommendations before travel.",
+  "airports": [
+    {
+      "name": "Saputara Regional Airport",
+      "code": "SAP",
+      "distance": "20 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Saputara Railway Station",
+      "code": "SAP",
+      "distance": "5 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Saputara Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, local cabs, city buses, rental bikes.",
+  "gallery": [
+    "/images/destinations/saputara.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Saputara Lake & Boating",
+      "category": "Lake & Boating",
+      "description": "Picturesque hill lake featuring pedal boating and row boating surrounded by gardens.",
+      "entryFee": "₹50 (Boating)",
+      "openingHours": "9:00 AM - 7:00 PM",
+      "rating": 4.7,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Saputara+Lake"
+    },
+    {
+      "name": "Sunset Point & Ropeway Cable Car",
+      "category": "Viewpoint & Cable Car",
+      "description": "Cable car ride connecting Sunset Point hill top commanding valley sunset views.",
+      "entryFee": "₹90",
+      "openingHours": "9:00 AM - 7:00 PM",
+      "rating": 4.6,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Saputara+Sunset+Point"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Club Mahindra Saputara",
+      "rating": 4.6,
+      "price": "₹6,500/night",
+      "type": "Family Hill Resort",
+      "location": "Surat-Nashik Highway"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Patang Restaurant",
+      "cuisine": "Gujarati & North Indian",
+      "rating": 4.5,
+      "price": "₹600 for two",
+      "specialty": "Kathiyawadi Thali"
+    }
+  ],
+  "shopping": [
+    {
+      "hub": "Tribal Museum & Market",
+      "type": "Tribal Crafts",
+      "specialty": "Warli Paintings & Bamboo Crafts"
+    }
+  ]
+}

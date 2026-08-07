@@ -1,0 +1,40 @@
+{
+  "destinationName": "Spiti Valley",
+  "state": "Himachal Pradesh",
+  "country": "India",
+  "category": "adventure",
+  "description": "A cold desert mountain valley in the trans-Himalaya, Spiti offers ancient Buddhist monasteries, snow leopard habitats, the highest road in the world, and raw untouched landscapes at 3800m+.",
+  "history": "Part of the ancient Tibetan trade route, Spiti means 'The Middle Land' between India and Tibet. Buddhist monasteries here are over 1000 years old.",
+  "culture": "Tibetan Buddhist culture, Spitian festivals (Losar), yak-butter tea, traditional Spiti homestays.",
+  "famousFood": "Thukpa, Tsampa, Yak Butter Tea (Butter Chai), Chhang (local barley beer), Momos, Skyu",
+  "bestSeason": "June to October (Valley is snow-locked Nov-May)",
+  "estimatedBudget": 17000,
+  "rating": 4.9,
+  "image": "/images/destinations/leh-ladakh.jpg",
+  "imageUrl": "/images/destinations/leh-ladakh.jpg",
+  "latitude": 32.2461,
+  "longitude": 78.0337,
+  "languages": "Hindi, Spitian, Tibetan, English",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Tourist Helpline: 1363",
+  "weatherTips": "Temperatures drop to -30°C in winter. Acclimatize at Shimla (2200m) before going higher.",
+  "packingAdvice": "Heavy thermals, windproof jacket, high-SPF sunscreen, altitude sickness medicine (Diamox), trekking boots.",
+  "airports": [{ "name": "Kullu-Bhuntar Airport", "code": "KUU", "distance": "214 km" }],
+  "railwayStations": [{ "name": "Shimla Railway Station (Toy Train base)", "code": "SML", "distance": "211 km" }],
+  "busStations": [{ "name": "Kaza Bus Stand (Spiti HQ)", "type": "Local Mountain Bus" }],
+  "localTransport": "Hired SUVs (Bolero/Innova), shared jeeps, motorcycle rentals, local bus Kaza-Manali.",
+  "gallery": ["/images/destinations/leh-ladakh.jpg", "/images/destinations/fallback-destination.jpg"],
+  "nearbyPlaces": [
+    { "name": "Chandratal Lake", "distance": "94 km", "type": "Crescent Moon High-Altitude Lake (4300m)" },
+    { "name": "Kunzum Pass", "distance": "78 km", "type": "High Mountain Pass (4590m) with Devi Shrine" },
+    { "name": "Pin Valley National Park", "distance": "25 km", "type": "Snow Leopard Habitat & Wildlife" },
+    { "name": "Tabo Monastery", "distance": "47 km", "type": "1000-Year-Old Buddhist Monastery" },
+    { "name": "Dhankar Lake", "distance": "69 km", "type": "Ancient Fort & Turquoise Lake Trek" }
+  ],
+  "attractions": [
+    { "name": "Key Monastery (Ki Gompa)", "category": "Tibetan Buddhist Monastery", "description": "Iconic 11th-century monastery perched on a 4166m hilltop — the largest in Spiti Valley.", "entryFee": "Free (Donation)", "openingHours": "07:00 AM - 08:00 PM", "rating": 4.9, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Key+Monastery+Spiti" },
+    { "name": "Chandratal Lake", "category": "High-Altitude Alpine Lake", "description": "Stunning crescent-shaped lake at 4300m — one of two high-altitude Ramsar wetland sites in India.", "entryFee": "₹50 (Forest Permit)", "openingHours": "Sunrise to Sunset", "rating": 4.9, "visitDuration": "4 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Chandratal+Lake+Spiti" },
+    { "name": "Hikkim Post Office", "category": "World Record & Photography", "description": "World's highest post office at 4400m — send a postcard from the roof of the world.", "entryFee": "Free", "openingHours": "09:00 AM - 05:00 PM", "rating": 4.7, "visitDuration": "30 minutes", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Hikkim+Post+Office+Spiti" },
+    { "name": "Dhankar Monastery & Lake Trek", "category": "Trekking & Heritage", "description": "3-hour trek to Dhankar Lake from the ancient monastery perched on a 1000m eroding cliff.", "entryFee": "Free", "openingHours": "Sunrise to Sunset", "rating": 4.8, "visitDuration": "5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Dhankar+Monastery+Spiti" },
+    { "name": "Langza Village & Buddha Statue", "category": "Fossil Village & Photography", "description": "Ancient sea-fossil village at 4400m with a giant golden Buddha overlooking vast Himalayan panoramas.", "entryFee": "Free", "openingHours": "24 Hours", "rating": 4.8, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Langza+Village+Spiti" }
+  ]
+}

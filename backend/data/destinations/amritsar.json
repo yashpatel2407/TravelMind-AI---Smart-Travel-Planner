@@ -1,0 +1,40 @@
+{
+  "destinationName": "Amritsar",
+  "state": "Punjab",
+  "country": "India",
+  "category": "culture",
+  "description": "Home to the resplendent Golden Temple (Harmandir Sahib), Amritsar is the spiritual heart of Sikhism and the site of the historic Jallianwala Bagh. The city is famous for its soul-stirring Palki Sahib ceremony and the Wagah Border Retreat.",
+  "history": "Founded in 1577 by the 4th Sikh Guru, Ram Das Ji. Site of the 1919 Jallianwala Bagh massacre that galvanized India's independence movement.",
+  "culture": "Sikh spiritual traditions, Bhangra dance, Punjabi hospitality, langar (community kitchen serving 100,000 meals daily).",
+  "famousFood": "Amritsari Kulcha, Sarson da Saag & Makki di Roti, Chole Bhature, Lassi, Amritsari Fish Fry, Pinni",
+  "bestSeason": "October to March",
+  "estimatedBudget": 9000,
+  "rating": 4.9,
+  "image": "/images/destinations/jaipur.jpg",
+  "imageUrl": "/images/destinations/jaipur.jpg",
+  "latitude": 31.6340,
+  "longitude": 74.8723,
+  "languages": "Punjabi, Hindi, English",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Winters (Dec-Jan) are cold and foggy. Summers are very hot. Best time October-March.",
+  "packingAdvice": "Head cover mandatory at Golden Temple (dupatta/hankerchief), modest attire, comfortable shoes.",
+  "airports": [{ "name": "Sri Guru Ram Dass Jee International Airport", "code": "ATQ", "distance": "11 km" }],
+  "railwayStations": [{ "name": "Amritsar Junction", "code": "ASR", "distance": "2 km" }],
+  "busStations": [{ "name": "Amritsar ISBT Bus Stand", "type": "Interstate Terminal" }],
+  "localTransport": "Auto-rickshaws, cycle rickshaws, taxis, walking in Old City.",
+  "gallery": ["/images/destinations/jaipur.jpg", "/images/destinations/fallback-destination.jpg"],
+  "nearbyPlaces": [
+    { "name": "Wagah Border", "distance": "30 km", "type": "India-Pakistan Border Retreat Ceremony" },
+    { "name": "Anandpur Sahib", "distance": "84 km", "type": "Sikh Pilgrimage Fortress City" },
+    { "name": "Tarn Taran Sahib Gurudwara", "distance": "25 km", "type": "Second Sacred Sikh Pilgrimage" },
+    { "name": "Durgiana Temple", "distance": "2 km", "type": "Hindu Lakshmi-Narayan Silver Temple" },
+    { "name": "Partition Museum", "distance": "1 km", "type": "India-Pakistan Partition History Museum" }
+  ],
+  "attractions": [
+    { "name": "Golden Temple (Harmandir Sahib)", "category": "Sacred Sikh Pilgrimage", "description": "The holiest Sikh shrine, covered in 500 kg of pure gold, surrounded by the sacred Amrit Sarovar pool.", "entryFee": "Free", "openingHours": "24 Hours (always open)", "rating": 4.9, "visitDuration": "3 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Golden+Temple+Amritsar" },
+    { "name": "Wagah Border Ceremony", "category": "Patriotic Military Ceremony", "description": "Spectacular daily flag-lowering ceremony at the India-Pakistan border with synchronized drill by BSF and Rangers.", "entryFee": "Free", "openingHours": "Evening Sunset (Timings vary by season)", "rating": 4.9, "visitDuration": "3 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Wagah+Border+Amritsar" },
+    { "name": "Jallianwala Bagh Memorial", "category": "Historic Memorial Garden", "description": "Poignant public garden commemorating the 1919 massacre — bullet marks visible on the walls to this day.", "entryFee": "Free", "openingHours": "06:30 AM - 07:30 PM", "rating": 4.7, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Jallianwala+Bagh+Amritsar" },
+    { "name": "Langar at Golden Temple", "category": "Cultural & Spiritual Experience", "description": "Free community kitchen serving 100,000+ daily meals to all visitors regardless of religion — a unique act of seva.", "entryFee": "Free", "openingHours": "24 Hours", "rating": 4.9, "visitDuration": "1 hour", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Langar+Golden+Temple+Amritsar" },
+    { "name": "Hall Bazaar & Katra Jaimal Singh", "category": "Heritage Shopping & Street Food", "description": "Bustling old bazaar famous for Amritsari kulcha stalls, phulkari dupattas, juttis, and papads.", "entryFee": "Free", "openingHours": "10:00 AM - 09:00 PM", "rating": 4.6, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Hall+Bazaar+Amritsar" }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "destinationName": "Munnar",
+  "state": "Kerala",
+  "country": "India",
+  "category": "nature",
+  "description": "Munnar is a picturesque hill station in Kerala famous for tea gardens, Eravikulam National Park, and Anamudi Peak.",
+  "history": "Munnar has a storied history spanning centuries.",
+  "culture": "Kerala cultural traditions and local festivals.",
+  "famousFood": "Appam with Stew, Kerala Sadhya, Fish Pollichathu",
+  "bestSeason": "October to March",
+  "estimatedBudget": 14000,
+  "rating": 4.8,
+  "image": "/images/destinations/munnar.jpg",
+  "imageUrl": "/images/destinations/munnar.jpg",
+  "latitude": 10.0889,
+  "longitude": 77.0595,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Best season to visit is October to March. Carry seasonal wear.",
+  "packingAdvice": "Sunscreen, sunglasses, comfortable footwear, power bank, camera.",
+  "airports": [
+    {
+      "name": "Munnar Airport",
+      "code": "MUN",
+      "distance": "15 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Munnar Railway Station",
+      "code": "MUN",
+      "distance": "4 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Munnar Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, rental scooters, app cabs, city buses.",
+  "gallery": [
+    "/images/destinations/munnar.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Eravikulam National Park",
+      "category": "National Park",
+      "description": "Home to endangered Nilgiri Tahr mountain goats.",
+      "entryFee": "₹200",
+      "openingHours": "7:30 AM - 4:00 PM",
+      "rating": 4.8,
+      "visitDuration": "3 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Eravikulam%20National%20Park%20Munnar"
+    },
+    {
+      "name": "Tea Museum & Plantation Walk",
+      "category": "Tea Garden",
+      "description": "Guided tea processing tour and lush green tea gardens.",
+      "entryFee": "₹125",
+      "openingHours": "9:00 AM - 5:00 PM",
+      "rating": 4.7,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Tea%20Museum%20%26%20Plantation%20Walk%20Munnar"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Blanket Hotel & Spa",
+      "rating": 4.8,
+      "price": "₹9,500/night",
+      "type": "Luxury Resort",
+      "location": "Attukad Waterfalls"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Saravana Bhavan Munnar",
+      "cuisine": "South Indian Vegetarian",
+      "rating": 4.6,
+      "price": "₹500 for two",
+      "specialty": "Dosa & Meals"
+    }
+  ],
+  "shopping": [
+    "Munnar Central Bazaar",
+    "Munnar Handicrafts Emporium"
+  ],
+  "activities": [
+    "Munnar Guided Heritage Walk",
+    "Munnar Sunset Point Experience"
+  ]
+}

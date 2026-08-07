@@ -1,0 +1,13 @@
+TripId,DestinationName,Category,AmountSpent,TravelDays,Notes,PopularityScore,HotelCostRating
+101,Goa,Food,1200.0,4,Dinner at Curlies,95,4
+102,Manali,Hotel,8500.0,6,Resort stay,88,3
+103,Udaipur,Transport,3200.0,3,Taxi fare,92,4
+104,Jaipur,Shopping,4500.0,4,Local craft,85,3
+105,Munnar,Entertainment,2200.0,5,Tour package,90,3
+101,Goa,Food,1500.0,4,Lunch shack,95,4
+102,Manali,Hotel,9200.0,6,Cabin charge,88,3
+103,Udaipur,Transport,3100.0,3,Cab ride,92,4
+104,Jaipur,Shopping,4900.0,4,Clothing purchase,85,3
+105,Munnar,Entertainment,2500.0,5,Boating cost,90,3
+106,Leh Ladakh,Hotel,18000.0,7,Luxury tent,89,5
+107,Kashmir,Medical,1500.0,6,Emergency clinic stay,94,4

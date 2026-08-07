@@ -1,0 +1,40 @@
+{
+  "destinationName": "Shimla",
+  "state": "Himachal Pradesh",
+  "country": "India",
+  "category": "hillstation",
+  "description": "Shimla, the Queen of Hills, is a charming colonial-era town with toy train rides, dense deodar forests, Mall Road shopping, and panoramic Himalayan views.",
+  "history": "Capital of British India during summers, Shimla retains grand Victorian architecture and heritage buildings.",
+  "culture": "Himachali folk music, Kullu Dussehra traditions, apple orchards, and warm mountain hospitality.",
+  "famousFood": "Sidu, Dham, Chha Gosht, Babru, Aktori, Himachali Kadhi",
+  "bestSeason": "March to June (Summer), December to February (Snow)",
+  "estimatedBudget": 11000,
+  "rating": 4.7,
+  "image": "/images/destinations/manali.jpg",
+  "imageUrl": "/images/destinations/manali.jpg",
+  "latitude": 31.1048,
+  "longitude": 77.1734,
+  "languages": "Hindi, English, Pahari",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Carry heavy woolens from November to February. Summer is pleasant at 15-25°C.",
+  "packingAdvice": "Warm jackets, layered clothing, trekking shoes, raincoat for monsoon.",
+  "airports": [{ "name": "Shimla Airport (Jubbarhatti)", "code": "SLV", "distance": "23 km" }],
+  "railwayStations": [{ "name": "Shimla Railway Station (UNESCO Heritage Toy Train)", "code": "SML", "distance": "1 km" }],
+  "busStations": [{ "name": "Shimla ISBT Bus Terminal", "type": "Interstate Terminal" }],
+  "localTransport": "Toy Train, local buses, taxis, walking on Ridge & Mall Road.",
+  "gallery": ["/images/destinations/manali.jpg", "/images/destinations/fallback-destination.jpg"],
+  "nearbyPlaces": [
+    { "name": "Kufri", "distance": "16 km", "type": "Hill Resort & Ski Slopes" },
+    { "name": "Chail", "distance": "44 km", "type": "Palace & Cricket Ground" },
+    { "name": "Naldehra", "distance": "23 km", "type": "Golf Course & Pine Forest" },
+    { "name": "Narkanda", "distance": "65 km", "type": "Apple Orchards & Ski Destination" },
+    { "name": "Tattapani", "distance": "51 km", "type": "Hot Springs on Sutlej River" }
+  ],
+  "attractions": [
+    { "name": "The Ridge & Mall Road", "category": "Promenade & Shopping", "description": "Famous open promenade with panoramic Himalayan views and colonial-era shops.", "entryFee": "Free", "openingHours": "24 Hours", "rating": 4.8, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Mall+Road+Shimla" },
+    { "name": "Jakhu Temple", "category": "Spiritual & Trekking", "description": "Ancient Hanuman temple atop Jakhu Hill (2455m) with resident monkeys and valley views.", "entryFee": "Free", "openingHours": "06:00 AM - 08:00 PM", "rating": 4.7, "visitDuration": "2.5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Jakhu+Temple+Shimla" },
+    { "name": "Kufri Adventure Park", "category": "Adventure & Nature", "description": "Skiing in winter, horse rides, and panoramic cable car views in summer.", "entryFee": "₹200", "openingHours": "09:00 AM - 05:00 PM", "rating": 4.6, "visitDuration": "3 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Kufri+Shimla" },
+    { "name": "Chadwick Falls", "category": "Waterfall & Nature", "description": "Majestic 100-metre waterfall surrounded by dense forests, best visited post-monsoon.", "entryFee": "Free", "openingHours": "09:00 AM - 05:00 PM", "rating": 4.5, "visitDuration": "1.5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Chadwick+Falls+Shimla" },
+    { "name": "Viceregal Lodge (IIAS)", "category": "Heritage Building", "description": "Grand Scottish Baronial-style building that served as the British Viceroy's summer residence.", "entryFee": "₹50", "openingHours": "09:30 AM - 05:30 PM", "rating": 4.7, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Viceregal+Lodge+Shimla" }
+  ]
+}

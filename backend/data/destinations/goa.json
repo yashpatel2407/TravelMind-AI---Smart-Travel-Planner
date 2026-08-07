@@ -1,0 +1,201 @@
+{
+  "destinationName": "Goa",
+  "state": "Goa",
+  "country": "India",
+  "category": "beach",
+  "description": "Goa is India's premier beach destination, celebrated for its sun-kissed coastline, historic Portuguese churches, vibrant night markets, and water sports.",
+  "history": "Ruled by Portugal for 450 years until 1961, giving Goa a unique Western-Colonial charm.",
+  "culture": "Indo-Portuguese culture, Shigmo & Carnival celebrations, beach shacks, and Susegad lifestyle.",
+  "famousFood": "Goan Fish Curry Rice, Bebinca, Vindaloo, Xacuti, Prawn Balchão, Feni",
+  "bestSeason": "November to February",
+  "estimatedBudget": 18000,
+  "rating": 4.8,
+  "image": "/images/destinations/goa.jpg",
+  "imageUrl": "/images/destinations/goa.jpg",
+  "latitude": 15.2993,
+  "longitude": 74.124,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Best season to visit is November to February. Carry seasonal wear.",
+  "packingAdvice": "Sunscreen, sunglasses, comfortable footwear, power bank, camera.",
+  "airports": [
+    {
+      "name": "Manohar International Airport (MOPA)",
+      "code": "GOX",
+      "distance": "35 km"
+    },
+    {
+      "name": "Dabolim Airport",
+      "code": "GOI",
+      "distance": "28 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Madgaon Junction",
+      "code": "MAO",
+      "distance": "38 km"
+    },
+    {
+      "name": "Thivim Station",
+      "code": "THVM",
+      "distance": "18 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Panaji Kadamba Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, rental scooters, app cabs, city buses.",
+  "gallery": [
+    "/images/destinations/goa.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Baga Beach",
+      "category": "Beach & Nightlife",
+      "description": "Famous for parasailing, jet skiing, beach shacks, and energetic nightlife.",
+      "entryFee": "Free",
+      "openingHours": "24 Hours",
+      "rating": 4.8,
+      "visitDuration": "3 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Baga%20Beach%20Goa"
+    },
+    {
+      "name": "Calangute Beach",
+      "category": "Beach",
+      "description": "Known as the 'Queen of Beaches', bustling with souvenir stalls and seafood joints.",
+      "entryFee": "Free",
+      "openingHours": "24 Hours",
+      "rating": 4.7,
+      "visitDuration": "2.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Calangute%20Beach%20Goa"
+    },
+    {
+      "name": "Aguada Fort",
+      "category": "Historical Fort",
+      "description": "17th-century Portuguese lighthouse and fortress offering panoramic sea views.",
+      "entryFee": "₹50",
+      "openingHours": "9:30 AM - 6:00 PM",
+      "rating": 4.7,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Aguada%20Fort%20Goa"
+    },
+    {
+      "name": "Basilica of Bom Jesus",
+      "category": "UNESCO Church",
+      "description": "Holds the mortal remains of St. Francis Xavier, showcasing Baroque architecture.",
+      "entryFee": "Free",
+      "openingHours": "9:00 AM - 6:30 PM",
+      "rating": 4.9,
+      "visitDuration": "1.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Basilica%20of%20Bom%20Jesus%20Goa"
+    },
+    {
+      "name": "Dudhsagar Waterfalls",
+      "category": "Waterfall & Safari",
+      "description": "Four-tiered majestic waterfall in Bhagwan Mahaveer Sanctuary reachable by jeep.",
+      "entryFee": "₹500",
+      "openingHours": "6:00 AM - 5:00 PM",
+      "rating": 4.9,
+      "visitDuration": "5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Dudhsagar%20Waterfalls%20Goa"
+    },
+    {
+      "name": "Anjuna Beach & Flea Market",
+      "category": "Beach & Shopping",
+      "description": "Hippie haven famous for Wednesday flea markets and rocky red cliffs.",
+      "entryFee": "Free",
+      "openingHours": "24 Hours",
+      "rating": 4.6,
+      "visitDuration": "3 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Anjuna%20Beach%20%26%20Flea%20Market%20Goa"
+    },
+    {
+      "name": "Chapora Fort",
+      "category": "Historical Fort",
+      "description": "Iconic fort commanding sweeping sunset views over Vagator Beach.",
+      "entryFee": "Free",
+      "openingHours": "9:30 AM - 5:30 PM",
+      "rating": 4.7,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Chapora%20Fort%20Goa"
+    },
+    {
+      "name": "Palolem Beach",
+      "category": "South Goa Beach",
+      "description": "Crescent-shaped tranquil beach with colorful beach huts and quiet waters.",
+      "entryFee": "Free",
+      "openingHours": "24 Hours",
+      "rating": 4.9,
+      "visitDuration": "4 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Palolem%20Beach%20Goa"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Taj Fort Aguada Resort",
+      "rating": 4.9,
+      "price": "₹18,500/night",
+      "type": "Luxury Resort",
+      "location": "Candolim"
+    },
+    {
+      "name": "W Goa Resort",
+      "rating": 4.8,
+      "price": "₹22,000/night",
+      "type": "5-Star Luxury",
+      "location": "Vagator"
+    },
+    {
+      "name": "Novotel Goa Candolim",
+      "rating": 4.6,
+      "price": "₹7,200/night",
+      "type": "Deluxe Resort",
+      "location": "Candolim"
+    },
+    {
+      "name": "Zostel Goa",
+      "rating": 4.5,
+      "price": "₹900/night",
+      "type": "Hostel",
+      "location": "Anjuna"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Fisherman's Wharf",
+      "cuisine": "Goan Seafood",
+      "rating": 4.8,
+      "price": "₹1,500 for two",
+      "specialty": "Kingfish Curry"
+    },
+    {
+      "name": "Britto's Shack",
+      "cuisine": "Goan & Continental",
+      "rating": 4.6,
+      "price": "₹1,200 for two",
+      "specialty": "Prawn Balchão"
+    },
+    {
+      "name": "Thalassa",
+      "cuisine": "Greek Mediterranean",
+      "rating": 4.9,
+      "price": "₹2,500 for two",
+      "specialty": "Souvlaki & Sunset Views"
+    }
+  ],
+  "shopping": [
+    "Anjuna Wednesday Flea Market",
+    "Panaji Municipal Market",
+    "Mackie's Saturday Night Bazaar"
+  ],
+  "activities": [
+    "Scuba Diving at Grande Island",
+    "Parasailing at Baga",
+    "Dudhsagar Jeep Safari"
+  ]
+}

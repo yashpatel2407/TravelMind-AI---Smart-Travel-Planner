@@ -1,0 +1,56 @@
+{
+  "destinationName": "Mount Abu",
+  "state": "Rajasthan",
+  "country": "India",
+  "category": "nature",
+  "description": "Mount Abu is Rajasthan's only hill station, located in the Aravalli Range, famous for Nakki Lake boating, 11th-century marble Dilwara Temples, and serene sunset viewpoints.",
+  "history": "Mentioned in Puranic legends as 'Arbudaaranya', a retreat for sages, later developed as a cool summer hill town by the Parmar Rajputs and British officers.",
+  "culture": "A serene mix of Rajasthani and Gujarati hill traditions, celebrated for marble carving craftsmanship, Gangaur festival, and lakeside promenades.",
+  "famousFood": "Dal Baati Churma, Rabdi, Gujrati Thali, Malpua, Makhaniya Lassi, Corn Bhel, Strawberry Shake",
+  "bestSeason": "October to March (and Monsoon: July-Sept)",
+  "estimatedBudget": 14000,
+  "rating": 4.7,
+  "imageUrl": "/images/destinations/fallback-destination.jpg",
+  "image": "/images/destinations/fallback-destination.jpg",
+  "latitude": 24.5926,
+  "longitude": 72.7156,
+  "languages": "Hindi, Gujarati, Rajasthani, English",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 02974-235151",
+  "weatherTips": "Pleasant winters (8°C - 22°C). Light woolens in winter and light cottons in summer.",
+  "airports": [
+    { "name": "Maharana Pratap Airport (Udaipur)", "code": "UDR", "distance": "175 km" },
+    { "name": "Sardar Vallabhbhai Patel Airport (Ahmedabad)", "code": "AMD", "distance": "220 km" }
+  ],
+  "railwayStations": [
+    { "name": "Abu Road Railway Station", "code": "ABR", "distance": "28 km from Hill Top" }
+  ],
+  "busStations": [
+    { "name": "Mount Abu Central Bus Stand", "type": "Interstate Terminal" }
+  ],
+  "localTransport": "Shared taxis, auto-rickshaws, rental two-wheelers.",
+  "gallery": [
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    { "name": "Dilwara Jain Temples", "category": "Marble Temple", "description": "11th-century Jain temples famous for extraordinary intricate marble carvings and ceiling detail.", "entryFee": "Free", "openingHours": "12:00 PM - 5:00 PM", "rating": 4.9, "visitDuration": "2.5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Dilwara+Temples+Mount+Abu" },
+    { "name": "Nakki Lake & Boating", "category": "Scenic Lake", "description": "Picturesque hill lake surrounded by rock formations, offering pedal boat and row boat rides.", "entryFee": "₹50 (Boating)", "openingHours": "8:00 AM - 8:00 PM", "rating": 4.8, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Nakki+Lake+Mount+Abu" },
+    { "name": "Guru Shikhar Peak", "category": "Highest Peak", "description": "Highest point in Aravalli range at 1,722m housing Dattatreya Temple with panoramic views.", "entryFee": "Free", "openingHours": "8:00 AM - 6:30 PM", "rating": 4.7, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Guru+Shikhar+Mount+Abu" },
+    { "name": "Sunset Point Mount Abu", "category": "Sunset Viewpoint", "description": "Scenic cliffside viewpoint providing sweeping sunset views over misty Aravalli hills.", "entryFee": "Free", "openingHours": "4:00 PM - 7:00 PM", "rating": 4.7, "visitDuration": "1.5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Sunset+Point+Mount+Abu" },
+    { "name": "Toad Rock", "category": "Rock Formation", "description": "Natural toad-shaped giant rock formation looking over Nakki Lake.", "entryFee": "Free", "openingHours": "6:00 AM - 6:00 PM", "rating": 4.5, "visitDuration": "1 hour", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Toad+Rock+Mount+Abu" },
+    { "name": "Achalgarh Fort", "category": "Historical Fort", "description": "14th-century fort built by Maharana Kumbha housing Achaleshwar Mahadev temple.", "entryFee": "Free", "openingHours": "9:00 AM - 5:00 PM", "rating": 4.5, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Achalgarh+Fort+Mount+Abu" }
+  ],
+  "hotels": [
+    { "name": "WelcomHeritage Connaught House", "rating": 4.8, "price": "₹9,500/night", "type": "Heritage Cottage Resort", "location": "Rajendra Road" },
+    { "name": "Cama Rajputana Club Resort", "rating": 4.7, "price": "₹8,200/night", "type": "Heritage Club Resort", "location": "Adhar Devi Road" },
+    { "name": "Hotel Hilltone", "rating": 4.6, "price": "₹5,500/night", "type": "Deluxe Garden Resort", "location": "Nakki Lake Road" }
+  ],
+  "restaurants": [
+    { "name": "Mulberry Tree Restaurant", "cuisine": "Multi-Cuisine & North Indian", "rating": 4.7, "price": "₹1,200 for two", "specialty": "Paneer Tikka & Malai Kofta" },
+    { "name": "Chacha Cafe", "cuisine": "Italian, Chinese & Snacks", "rating": 4.6, "price": "₹700 for two", "specialty": "Cold Coffee & Woodfired Pizza" },
+    { "name": "Jodhpur Bhojanalaya", "cuisine": "Authentic Rajasthani Thali", "rating": 4.8, "price": "₹500 for two", "specialty": "Dal Baati Churma & Rabdi" }
+  ],
+  "shopping": [
+    { "hub": "Nakki Lake Market", "type": "Handicrafts & Leather", "specialty": "Rajasthani Leather Goods & Wooden Toys" },
+    { "hub": "Rajasthali Government Emporium", "type": "Textiles & Jewelry", "specialty": "Bandhani Sarees & Marble Statues" }
+  ]
+}

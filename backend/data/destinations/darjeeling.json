@@ -1,0 +1,94 @@
+{
+  "destinationName": "Darjeeling",
+  "state": "West Bengal",
+  "country": "India",
+  "category": "hillstation",
+  "description": "Darjeeling is famous for Tiger Hill sunrise over Kanchenjunga, tea gardens, and Darjeeling Himalayan Railway.",
+  "history": "Darjeeling has a storied history spanning centuries.",
+  "culture": "West Bengal cultural traditions and local festivals.",
+  "famousFood": "Momos, Thukpa, Churpee, Darjeeling Tea",
+  "bestSeason": "October to March",
+  "estimatedBudget": 15000,
+  "rating": 4.8,
+  "image": "/images/destinations/darjeeling.jpg",
+  "imageUrl": "/images/destinations/darjeeling.jpg",
+  "latitude": 27.041,
+  "longitude": 88.2663,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Best season to visit is October to March. Carry seasonal wear.",
+  "packingAdvice": "Sunscreen, sunglasses, comfortable footwear, power bank, camera.",
+  "airports": [
+    {
+      "name": "Darjeeling Airport",
+      "code": "DAR",
+      "distance": "15 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Darjeeling Railway Station",
+      "code": "DAR",
+      "distance": "4 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Darjeeling Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, rental scooters, app cabs, city buses.",
+  "gallery": [
+    "/images/destinations/darjeeling.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Tiger Hill Sunrise",
+      "category": "Viewpoint",
+      "description": "Breathtaking sunrise spot over Kanchenjunga snow peaks.",
+      "entryFee": "₹50",
+      "openingHours": "4:00 AM - 6:00 AM",
+      "rating": 4.9,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Tiger%20Hill%20Sunrise%20Darjeeling"
+    },
+    {
+      "name": "Batasia Loop & War Memorial",
+      "category": "Heritage Loop",
+      "description": "Spiral railway loop with mountain views.",
+      "entryFee": "₹20",
+      "openingHours": "5:00 AM - 8:00 PM",
+      "rating": 4.7,
+      "visitDuration": "1.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Batasia%20Loop%20%26%20War%20Memorial%20Darjeeling"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Mayfair Darjeeling",
+      "rating": 4.8,
+      "price": "₹12,500/night",
+      "type": "Luxury Resort",
+      "location": "Opp. Governor House"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Keventer's Darjeeling",
+      "cuisine": "English Breakfast & Tea",
+      "rating": 4.7,
+      "price": "₹700 for two",
+      "specialty": "Full English Breakfast & Darjeeling Tea"
+    }
+  ],
+  "shopping": [
+    "Darjeeling Central Bazaar",
+    "Darjeeling Handicrafts Emporium"
+  ],
+  "activities": [
+    "Darjeeling Guided Heritage Walk",
+    "Darjeeling Sunset Point Experience"
+  ]
+}

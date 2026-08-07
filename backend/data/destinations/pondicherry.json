@@ -1,0 +1,40 @@
+{
+  "destinationName": "Pondicherry",
+  "state": "Tamil Nadu",
+  "country": "India",
+  "category": "beach",
+  "description": "A unique blend of French colonial heritage and South Indian culture, Pondicherry offers colorful boulevards, pristine beaches, Sri Aurobindo Ashram, and Auroville's global peace community.",
+  "history": "French colony from 1674 to 1954, Pondicherry retains French Quarter architecture and Creole culture.",
+  "culture": "French-Tamil fusion cuisine, Auroville spiritual community, rock beach sunrises, and colonial promenades.",
+  "famousFood": "Bouillabaisse, French Crepes, Cafe de Flore Coffee, Pondicherry Korma, Idiyappam",
+  "bestSeason": "October to March",
+  "estimatedBudget": 9000,
+  "rating": 4.6,
+  "image": "/images/destinations/goa.jpg",
+  "imageUrl": "/images/destinations/goa.jpg",
+  "latitude": 11.9416,
+  "longitude": 79.8083,
+  "languages": "Tamil, French, English, Telugu",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Avoid October-November cyclone season. Winter is perfect at 20-28°C.",
+  "packingAdvice": "Light summer clothes, sunscreen, comfortable walking shoes for French Quarter.",
+  "airports": [{ "name": "Pondicherry Airport", "code": "PNY", "distance": "5 km" }, { "name": "Chennai International Airport", "code": "MAA", "distance": "162 km" }],
+  "railwayStations": [{ "name": "Pondicherry Railway Station", "code": "PDY", "distance": "1 km" }],
+  "busStations": [{ "name": "Pondicherry SETC Bus Stand", "type": "Interstate Terminal" }],
+  "localTransport": "Rental bicycles, scooters, auto-rickshaws, walking in French Quarter.",
+  "gallery": ["/images/destinations/goa.jpg", "/images/destinations/fallback-destination.jpg"],
+  "nearbyPlaces": [
+    { "name": "Auroville", "distance": "12 km", "type": "International Spiritual Community & Matrimandir" },
+    { "name": "Mahabalipuram", "distance": "95 km", "type": "UNESCO Shore Temple & Rock Carvings" },
+    { "name": "Chidambaram Nataraja Temple", "distance": "71 km", "type": "Famous Ancient Shiva Temple" },
+    { "name": "Serene Beach", "distance": "10 km", "type": "Quiet Fishing Village Beach" },
+    { "name": "Chunnambar Boat House", "distance": "8 km", "type": "Backwater Boating & Estuary" }
+  ],
+  "attractions": [
+    { "name": "French Quarter (White Town)", "category": "Colonial Heritage Walk", "description": "Vibrant streets lined with mustard-yellow French colonial mansions, cafes, and bougainvillea walls.", "entryFee": "Free", "openingHours": "24 Hours", "rating": 4.8, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=French+Quarter+Pondicherry" },
+    { "name": "Promenade Beach (Rock Beach)", "category": "Beach & Sunrise", "description": "4 km beachfront boulevard perfect for sunrise cycling, French cafes, and evening sea breeze.", "entryFee": "Free", "openingHours": "24 Hours", "rating": 4.7, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Rock+Beach+Pondicherry" },
+    { "name": "Sri Aurobindo Ashram", "category": "Spiritual & Meditation", "description": "Serene ashram founded by Sri Aurobindo and The Mother — a centre for yoga and spiritual evolution.", "entryFee": "Free", "openingHours": "08:00 AM - 12:00 PM, 02:00 PM - 06:00 PM", "rating": 4.6, "visitDuration": "1.5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Sri+Aurobindo+Ashram+Pondicherry" },
+    { "name": "Auroville Matrimandir", "category": "Iconic Meditation Dome", "description": "Golden geodesic dome designed for individual concentration and inner peace in the universal city.", "entryFee": "Free (Visitor Pass Required)", "openingHours": "09:00 AM - 12:30 PM, 02:00 PM - 05:30 PM", "rating": 4.7, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Auroville+Matrimandir" },
+    { "name": "Paradiso Beach (Serenity Beach)", "category": "Pristine Beach", "description": "Quiet surfing beach 10 km from city — peaceful, clean, with small beach shacks and sunset views.", "entryFee": "Free", "openingHours": "24 Hours", "rating": 4.6, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Serenity+Beach+Pondicherry" }
+  ]
+}

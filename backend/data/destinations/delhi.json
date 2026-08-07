@@ -1,0 +1,104 @@
+{
+  "destinationName": "Delhi",
+  "state": "Delhi NCR",
+  "country": "India",
+  "category": "historical",
+  "description": "Delhi, India's capital, is famous for Red Fort, Qutub Minar, India Gate, and Chandni Chowk street food.",
+  "history": "Delhi has a storied history spanning centuries.",
+  "culture": "Delhi NCR cultural traditions and local festivals.",
+  "famousFood": "Butter Chicken, Chole Bhature, Parathas, Chaat",
+  "bestSeason": "October to March",
+  "estimatedBudget": 15000,
+  "rating": 4.8,
+  "image": "/images/destinations/delhi.jpg",
+  "imageUrl": "/images/destinations/delhi.jpg",
+  "latitude": 28.6139,
+  "longitude": 77.209,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Best season to visit is October to March. Carry seasonal wear.",
+  "packingAdvice": "Sunscreen, sunglasses, comfortable footwear, power bank, camera.",
+  "airports": [
+    {
+      "name": "Delhi Airport",
+      "code": "DEL",
+      "distance": "15 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Delhi Railway Station",
+      "code": "DEL",
+      "distance": "4 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Delhi Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, rental scooters, app cabs, city buses.",
+  "gallery": [
+    "/images/destinations/delhi.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Qutub Minar",
+      "category": "UNESCO Minaret",
+      "description": "73-meter brick minaret built in 1193.",
+      "entryFee": "₹50",
+      "openingHours": "7:00 AM - 5:00 PM",
+      "rating": 4.8,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Qutub%20Minar%20Delhi"
+    },
+    {
+      "name": "Red Fort (Lal Qila)",
+      "category": "UNESCO Fort",
+      "description": "Massive red sandstone Mughal fort.",
+      "entryFee": "₹50",
+      "openingHours": "9:30 AM - 4:30 PM",
+      "rating": 4.7,
+      "visitDuration": "2.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Red%20Fort%20(Lal%20Qila)%20Delhi"
+    },
+    {
+      "name": "India Gate & Kartavya Path",
+      "category": "National Memorial",
+      "description": "War memorial arch surrounded by lush lawns.",
+      "entryFee": "Free",
+      "openingHours": "24 Hours",
+      "rating": 4.9,
+      "visitDuration": "1.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=India%20Gate%20%26%20Kartavya%20Path%20Delhi"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "The Imperial New Delhi",
+      "rating": 4.9,
+      "price": "₹18,000/night",
+      "type": "5-Star Heritage",
+      "location": "Janpath"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Karim's Chandni Chowk",
+      "cuisine": "Mughlai Fine Dining",
+      "rating": 4.7,
+      "price": "₹1,200 for two",
+      "specialty": "Mutton Korma & Tandoori"
+    }
+  ],
+  "shopping": [
+    "Delhi Central Bazaar",
+    "Delhi Handicrafts Emporium"
+  ],
+  "activities": [
+    "Delhi Guided Heritage Walk",
+    "Delhi Sunset Point Experience"
+  ]
+}

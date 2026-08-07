@@ -1,0 +1,1888 @@
+[
+  {
+    "destinationName": "Udaipur",
+    "state": "Rajasthan",
+    "country": "India",
+    "category": "historical",
+    "description": "Udaipur, the 'City of Lakes', is famous for its grand royal palaces, shimmering waters of Lake Pichola, intricate Marwar architecture, and romantic sunset views.",
+    "history": "Founded in 1559 by Maharana Udai Singh II as the new capital of the Mewar Kingdom, renowned for legendary Rajput bravery and heritage.",
+    "culture": "Rich Mewari tradition featuring Ghoomar dance, Kathputli puppet shows, miniature paintings, silver jewelry, and royal hospitality.",
+    "famousFood": "Dal Baati Churma, Gatte ki Sabzi, Ker Sangri, Laal Maas, Mirchi Bada, Mawa Kachori, Kulhad Rabdi",
+    "bestSeason": "October to March",
+    "estimatedBudget": 16000,
+    "rating": 4.9,
+    "imageUrl": "/images/destinations/udaipur.jpg",
+    "image": "/images/destinations/udaipur.jpg",
+    "latitude": 24.5854,
+    "longitude": 73.7125,
+    "languages": "Mewari, Hindi, English",
+    "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 0294-2411535",
+    "weatherTips": "Pleasant winters (10°C - 25°C). Summers are hot. Pack light jacket/shawl for winter evenings.",
+    "airports": [
+      {
+        "name": "Maharana Pratap Airport (Dabok)",
+        "code": "UDR",
+        "distance": "22 km from City Center"
+      }
+    ],
+    "railwayStations": [
+      {
+        "name": "Udaipur City Railway Station",
+        "code": "UDZ",
+        "distance": "3 km from City Palace"
+      },
+      {
+        "name": "Rana Pratap Nagar Station",
+        "code": "RPZ",
+        "distance": "5 km from Lake Pichola"
+      }
+    ],
+    "busStations": [
+      {
+        "name": "Udaipur Central Bus Stand (Udiapol)",
+        "type": "Interstate Terminal"
+      }
+    ],
+    "localTransport": "Auto-rickshaws, battery-operated e-rickshaws around Old City, boat ferries on Lake Pichola, rental bikes.",
+    "gallery": [
+      "/images/destinations/udaipur.jpg",
+      "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1588714477688-cf28a50e94f7?auto=format&fit=crop&w=800&q=80"
+    ],
+    "attractions": [
+      {
+        "name": "City Palace Udaipur",
+        "category": "Royal Palace",
+        "description": "Sprawling palace complex built over 400 years overlooking Lake Pichola.",
+        "entryFee": "₹300",
+        "openingHours": "9:30 AM - 5:30 PM",
+        "rating": 4.9,
+        "visitDuration": "3 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=City+Palace+Udaipur"
+      },
+      {
+        "name": "Lake Pichola Boat Ride",
+        "category": "Lake & Boating",
+        "description": "Picturesque freshwater lake featuring views of Lake Palace and Jagmandir Island.",
+        "entryFee": "₹400 (Boat Ride)",
+        "openingHours": "9:00 AM - 6:00 PM",
+        "rating": 4.9,
+        "visitDuration": "1.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Lake+Pichola+Udaipur"
+      },
+      {
+        "name": "Jag Mandir Island Palace",
+        "category": "Island Palace",
+        "description": "17th-century marble palace on an island in Lake Pichola with grand elephant statues.",
+        "entryFee": "Included in boat ticket",
+        "openingHours": "10:00 AM - 6:00 PM",
+        "rating": 4.8,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Jagmandir+Palace+Udaipur"
+      },
+      {
+        "name": "Saheliyon Ki Bari",
+        "category": "Royal Gardens",
+        "description": "Historic garden built for royal maidens featuring marble fountains and lotus pools.",
+        "entryFee": "₹20",
+        "openingHours": "9:00 AM - 7:00 PM",
+        "rating": 4.6,
+        "visitDuration": "1.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Saheliyon+Ki+Bari+Udaipur"
+      },
+      {
+        "name": "Sajjangarh Monsoon Palace",
+        "category": "Hilltop Palace",
+        "description": "Perched on Bansdara peak, offering sweeping views of Udaipur lakes and sunset.",
+        "entryFee": "₹110",
+        "openingHours": "9:00 AM - 6:30 PM",
+        "rating": 4.7,
+        "visitDuration": "2.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Sajjangarh+Monsoon+Palace+Udaipur"
+      },
+      {
+        "name": "Jagdish Temple",
+        "category": "Indo-Aryan Temple",
+        "description": "Massive 1651 temple dedicated to Lord Vishnu featuring intricate carved pillars.",
+        "entryFee": "Free",
+        "openingHours": "5:00 AM - 10:00 PM",
+        "rating": 4.8,
+        "visitDuration": "1 hour",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Jagdish+Temple+Udaipur"
+      },
+      {
+        "name": "Bagore Ki Haveli",
+        "category": "Heritage Museum & Show",
+        "description": "18th-century haveli on Gangaur Ghat famous for evening Dharohar folk dance show.",
+        "entryFee": "₹100 (Show)",
+        "openingHours": "10:00 AM - 8:00 PM",
+        "rating": 4.9,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Bagore+Ki+Haveli+Udaipur"
+      },
+      {
+        "name": "Fateh Sagar Lake",
+        "category": "Scenic Lake",
+        "description": "Serene lake surrounded by hills with Nehru Park island and street food stalls.",
+        "entryFee": "Free",
+        "openingHours": "8:00 AM - 10:00 PM",
+        "rating": 4.7,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Fateh+Sagar+Lake+Udaipur"
+      },
+      {
+        "name": "Ambrai Ghat",
+        "category": "Sunset Point",
+        "description": "Promenade facing City Palace and Lake Palace with illuminated nighttime views.",
+        "entryFee": "Free",
+        "openingHours": "6:00 AM - 10:00 PM",
+        "rating": 4.9,
+        "visitDuration": "1.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Ambrai+Ghat+Udaipur"
+      },
+      {
+        "name": "Karni Mata Ropeway",
+        "category": "Cable Car",
+        "description": "Ropeway ride to Machhala Hill top temple providing 360-degree cityscape views.",
+        "entryFee": "₹110",
+        "openingHours": "9:00 AM - 9:00 PM",
+        "rating": 4.6,
+        "visitDuration": "1.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Karni+Mata+Ropeway+Udaipur"
+      },
+      {
+        "name": "Shilpgram Cultural Village",
+        "category": "Arts & Crafts",
+        "description": "Rural arts and crafts complex showcasing traditional Rajasthani tribal artisans.",
+        "entryFee": "₹50",
+        "openingHours": "11:00 AM - 7:00 PM",
+        "rating": 4.5,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Shilpgram+Udaipur"
+      },
+      {
+        "name": "Vintage Car Museum",
+        "category": "Museum",
+        "description": "Collection of classic vintage cars owned by the Maharanas of Mewar.",
+        "entryFee": "₹400",
+        "openingHours": "9:00 AM - 9:00 PM",
+        "rating": 4.4,
+        "visitDuration": "1 hour",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Vintage+Car+Museum+Udaipur"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Taj Lake Palace",
+        "rating": 4.9,
+        "price": "₹45,000/night",
+        "type": "Heritage Luxury Palace",
+        "location": "Lake Pichola"
+      },
+      {
+        "name": "The Oberoi Udaivilas",
+        "rating": 4.9,
+        "price": "₹38,000/night",
+        "type": "5-Star Luxury Resort",
+        "location": "Haridas Ji Ki Magri"
+      },
+      {
+        "name": "Trident Udaipur",
+        "rating": 4.7,
+        "price": "₹12,500/night",
+        "type": "Luxury Hotel",
+        "location": "Haridas Ji Ki Magri"
+      },
+      {
+        "name": "Fateh Garh Heritage Resort",
+        "rating": 4.6,
+        "price": "₹8,500/night",
+        "type": "Heritage Palace",
+        "location": "Sisarma"
+      },
+      {
+        "name": "Hotel Lakend",
+        "rating": 4.6,
+        "price": "₹9,200/night",
+        "type": "Lakefront Resort",
+        "location": "Fateh Sagar Lake"
+      },
+      {
+        "name": "Jagat Niwas Palace Hotel",
+        "rating": 4.7,
+        "price": "₹6,800/night",
+        "type": "Heritage Haveli",
+        "location": "Lal Ghat"
+      },
+      {
+        "name": "Radisson Blu Udaipur Palace",
+        "rating": 4.6,
+        "price": "₹11,000/night",
+        "type": "Luxury Hotel",
+        "location": "Fateh Sagar"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Ambrai Restaurant",
+        "cuisine": "Mewari & North Indian",
+        "rating": 4.9,
+        "price": "₹2,200 for two",
+        "specialty": "Laal Maas & Lake Palace View"
+      },
+      {
+        "name": "Upré by 1559 AD",
+        "cuisine": "Fine Dining Rajasthani",
+        "rating": 4.8,
+        "price": "₹2,000 for two",
+        "specialty": "Rooftop Dining & Lake View"
+      },
+      {
+        "name": "Natraj Dining Hall",
+        "cuisine": "Unlimited Rajasthani Thali",
+        "rating": 4.8,
+        "price": "₹600 for two",
+        "specialty": "Dal Baati Churma & Gatte"
+      },
+      {
+        "name": "Jharokha at Taj Lake Palace",
+        "cuisine": "Royal Rajasthani",
+        "rating": 4.9,
+        "price": "₹5,000 for two",
+        "specialty": "Mewari Royal Platter"
+      },
+      {
+        "name": "Millets of Mewar",
+        "cuisine": "Healthy Organic Rajasthani",
+        "rating": 4.7,
+        "price": "₹900 for two",
+        "specialty": "Gluten-Free Bajra Roti & Curry"
+      },
+      {
+        "name": "Charcoal by Carlsson",
+        "cuisine": "Barbecue & Mexican",
+        "rating": 4.6,
+        "price": "₹1,400 for two",
+        "specialty": "Coal Smoked Tacos"
+      },
+      {
+        "name": "Grasswood Cafe",
+        "cuisine": "Italian & Breakfast",
+        "rating": 4.6,
+        "price": "₹700 for two",
+        "specialty": "Cold Brew & Pasta"
+      }
+    ],
+    "shopping": [
+      {
+        "hub": "Hathi Pol Bazaar",
+        "type": "Handicrafts & Paintings",
+        "specialty": "Pichwai & Miniature Paintings"
+      },
+      {
+        "hub": "Bada Bazaar",
+        "type": "Traditional Footwear",
+        "specialty": "Mojaris & Bandhani Sarees"
+      }
+    ]
+  },
+  {
+    "destinationName": "Goa",
+    "state": "Goa",
+    "country": "India",
+    "category": "beach",
+    "description": "Goa is India's premier beach destination, celebrated for its sun-kissed coastline, historic Portuguese churches, vibrant night markets, and thrilling water sports.",
+    "history": "Ruled by the Portuguese for over 450 years until 1961, Goa features a unique blend of Western colonial architecture and traditional Indian heritage.",
+    "culture": "A harmonious blend of Indo-Portuguese traditions, famed for Shigmo and Carnival festivals, Fado music, beach shacks, and laid-back Susegad lifestyle.",
+    "famousFood": "Goan Fish Curry Rice, Bebinca, Vindaloo, Xacuti, Prawn Balchão, Pork Sorpotel, Sol Kadi, Feni",
+    "bestSeason": "November to February",
+    "estimatedBudget": 18000,
+    "rating": 4.9,
+    "imageUrl": "/images/destinations/goa.jpg",
+    "image": "/images/destinations/goa.jpg",
+    "latitude": 15.2993,
+    "longitude": 74.124,
+    "languages": "Konkani, Marathi, English, Hindi",
+    "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+    "weatherTips": "Tropical climate. Lightweight cottons in winter; umbrellas and light woolens in monsoon/cool nights.",
+    "airports": [
+      {
+        "name": "Manohar International Airport (MOPA)",
+        "code": "GOX",
+        "distance": "35 km from Panaji"
+      },
+      {
+        "name": "Dabolim International Airport",
+        "code": "GOI",
+        "distance": "28 km from Panaji"
+      }
+    ],
+    "railwayStations": [
+      {
+        "name": "Madgaon Junction",
+        "code": "MAO",
+        "distance": "38 km from North Goa"
+      },
+      {
+        "name": "Thivim Railway Station",
+        "code": "THVM",
+        "distance": "18 km from Calangute"
+      }
+    ],
+    "busStations": [
+      {
+        "name": "Kadamba Bus Terminus Panaji",
+        "type": "Interstate Terminal"
+      },
+      {
+        "name": "Mapusa Bus Stand",
+        "type": "North Goa Hub"
+      }
+    ],
+    "localTransport": "Self-drive scooters/cars (₹400-1500/day), Pilot motorcycle taxis, Kadamba city buses, app cabs (GoaMiles).",
+    "gallery": [
+      "/images/destinations/goa.jpg",
+      "https://images.unsplash.com/photo-1587922546307-776227941871?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1614082242765-7c98ca0f3df3?auto=format&fit=crop&w=800&q=80"
+    ],
+    "attractions": [
+      {
+        "name": "Baga Beach",
+        "category": "Beach & Water Sports",
+        "description": "Famous for parasailing, jet skiing, beach shacks, and energetic nightlife.",
+        "entryFee": "Free",
+        "openingHours": "24 Hours",
+        "rating": 4.8,
+        "visitDuration": "3 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Baga+Beach+Goa"
+      },
+      {
+        "name": "Calangute Beach",
+        "category": "Beach",
+        "description": "Known as the 'Queen of Beaches', bustling with souvenir stalls and seafood joints.",
+        "entryFee": "Free",
+        "openingHours": "24 Hours",
+        "rating": 4.7,
+        "visitDuration": "2.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Calangute+Beach+Goa"
+      },
+      {
+        "name": "Aguada Fort",
+        "category": "Historical Fort",
+        "description": "17th-century Portuguese lighthouse and fortress offering panoramic Arabian Sea views.",
+        "entryFee": "₹50",
+        "openingHours": "9:30 AM - 6:00 PM",
+        "rating": 4.7,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Aguada+Fort+Goa"
+      },
+      {
+        "name": "Basilica of Bom Jesus",
+        "category": "UNESCO Heritage Church",
+        "description": "Holds the mortal remains of St. Francis Xavier, showcasing Baroque architecture.",
+        "entryFee": "Free",
+        "openingHours": "9:00 AM - 6:30 PM",
+        "rating": 4.9,
+        "visitDuration": "1.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Basilica+of+Bom+Jesus+Goa"
+      },
+      {
+        "name": "Dudhsagar Waterfalls",
+        "category": "Nature & Adventure",
+        "description": "Four-tiered majestic waterfall in Bhagwan Mahaveer Sanctuary reachable by jeep safari.",
+        "entryFee": "₹500 (Jeep Safari)",
+        "openingHours": "6:00 AM - 5:00 PM",
+        "rating": 4.9,
+        "visitDuration": "5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Dudhsagar+Waterfalls+Goa"
+      },
+      {
+        "name": "Anjuna Beach & Flea Market",
+        "category": "Beach & Shopping",
+        "description": "Hippie haven famous for Wednesday flea markets, rocky red cliffs, and trance sunset spots.",
+        "entryFee": "Free",
+        "openingHours": "24 Hours",
+        "rating": 4.6,
+        "visitDuration": "3 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Anjuna+Beach+Goa"
+      },
+      {
+        "name": "Chapora Fort",
+        "category": "Historical Fort",
+        "description": "Iconic fort commanding sweeping sunset views over Vagator Beach.",
+        "entryFee": "Free",
+        "openingHours": "9:30 AM - 5:30 PM",
+        "rating": 4.7,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Chapora+Fort+Goa"
+      },
+      {
+        "name": "Palolem Beach",
+        "category": "South Goa Beach",
+        "description": "Crescent-shaped tranquil beach with colorful beach huts and silent noise parties.",
+        "entryFee": "Free",
+        "openingHours": "24 Hours",
+        "rating": 4.9,
+        "visitDuration": "4 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Palolem+Beach+Goa"
+      },
+      {
+        "name": "Fontainhas Latin Quarter",
+        "category": "Heritage Walk",
+        "description": "Charming UNESCO heritage quarter in Panaji lined with bright pastel Portuguese villas.",
+        "entryFee": "Free",
+        "openingHours": "24 Hours",
+        "rating": 4.8,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Fontainhas+Panaji+Goa"
+      },
+      {
+        "name": "Sahakari Spice Plantation",
+        "category": "Eco Tourism",
+        "description": "Guided spice walk, traditional Goan buffet lunch, and elephant bathing sessions.",
+        "entryFee": "₹500 (Includes Lunch)",
+        "openingHours": "9:00 AM - 4:00 PM",
+        "rating": 4.6,
+        "visitDuration": "3 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Sahakari+Spice+Plantation+Goa"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Taj Fort Aguada Resort & Spa",
+        "rating": 4.9,
+        "price": "₹18,500/night",
+        "type": "Luxury Resort",
+        "location": "Sinquerim, Candolim"
+      },
+      {
+        "name": "Novotel Goa Candolim Hotel",
+        "rating": 4.6,
+        "price": "₹7,200/night",
+        "type": "Deluxe Hotel",
+        "location": "Candolim"
+      },
+      {
+        "name": "W Goa Resort",
+        "rating": 4.8,
+        "price": "₹22,000/night",
+        "type": "Luxury Lifestyle",
+        "location": "Vagator"
+      },
+      {
+        "name": "The Leela Goa",
+        "rating": 4.9,
+        "price": "₹24,000/night",
+        "type": "5-Star Luxury",
+        "location": "Cavelossim"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Fisherman's Wharf",
+        "cuisine": "Goan Seafood & International",
+        "rating": 4.8,
+        "price": "₹1,500 for two",
+        "specialty": "Kingfish Curry & Stuffed Crab"
+      },
+      {
+        "name": "Britto's Shack",
+        "cuisine": "Goan & Continental",
+        "rating": 4.6,
+        "price": "₹1,200 for two",
+        "specialty": "Prawn Balchão & Baked Crabs"
+      },
+      {
+        "name": "Thalassa",
+        "cuisine": "Greek & Mediterranean",
+        "rating": 4.9,
+        "price": "₹2,500 for two",
+        "specialty": "Souvlaki & Sunset Cocktails"
+      },
+      {
+        "name": "Gunpowder",
+        "cuisine": "South Indian Peninsular",
+        "rating": 4.7,
+        "price": "₹1,400 for two",
+        "specialty": "Kerala Beef Fry & Appam"
+      }
+    ],
+    "shopping": [
+      {
+        "hub": "Anjuna Flea Market",
+        "type": "Hippie Crafts & Clothes",
+        "specialty": "Silver Jewelry & Beachwear"
+      },
+      {
+        "hub": "Mapusa Saturday Market",
+        "type": "Spices & Cashews",
+        "specialty": "Goan Spices & Feni"
+      }
+    ]
+  },
+  {
+    "destinationName": "Manali",
+    "state": "Himachal Pradesh",
+    "country": "India",
+    "category": "adventure",
+    "description": "Manali is a high-altitude Himalayan resort town nestled in the Beas River Valley, famed for snow sports, pine forests, Solang Valley adventures, and Rohtang Pass.",
+    "history": "Named after the Hindu sage Manu ('Manu-alaya' meaning abode of Manu), legendary for being the cradle of human re-creation after the great deluge.",
+    "culture": "Himachali pahadi culture celebrated through Hadimba temple fairs, Kullu Nati folk dance, woolen handlooms, and vibrant Mall Road markets.",
+    "famousFood": "Siddu, Dham, Trout Fish, Tudkiya Bhath, Mittha, Kullu Trout, Babru, Aktori",
+    "bestSeason": "October to June (Snow: Dec-Feb)",
+    "estimatedBudget": 15000,
+    "rating": 4.8,
+    "imageUrl": "/images/destinations/manali.jpg",
+    "image": "/images/destinations/manali.jpg",
+    "latitude": 32.2432,
+    "longitude": 77.1892,
+    "languages": "Pahari, Hindi, English",
+    "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Police: 01902-252326",
+    "weatherTips": "Chilly winters (-5°C to 10°C) with heavy snowfall. Cool summers. Carry heavy thermals, gloves, and snow boots.",
+    "airports": [
+      {
+        "name": "Bhuntar Airport (Kullu)",
+        "code": "KUU",
+        "distance": "50 km from Manali"
+      }
+    ],
+    "railwayStations": [
+      {
+        "name": "Chandigarh Railway Station",
+        "code": "CDG",
+        "distance": "310 km (Vande Bharat connected)"
+      }
+    ],
+    "busStations": [
+      {
+        "name": "Manali Private & Volvo Bus Stand",
+        "type": "Interstate Terminal"
+      },
+      {
+        "name": "HP ROADWAYS Bus Stand (Mall Road)",
+        "type": "State Bus Hub"
+      }
+    ],
+    "localTransport": "Local taxis, shared cabs, auto-rickshaws, rental Royal Enfield bikes.",
+    "gallery": [
+      "/images/destinations/manali.jpg",
+      "https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=800&q=80"
+    ],
+    "attractions": [
+      {
+        "name": "Solang Valley",
+        "category": "Adventure Sports",
+        "description": "Hub for paragliding, zorbing, quad biking, and skiing during winter snow.",
+        "entryFee": "Free (Activities ₹500-3000)",
+        "openingHours": "9:00 AM - 6:00 PM",
+        "rating": 4.9,
+        "visitDuration": "4 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Solang+Valley+Manali"
+      },
+      {
+        "name": "Hadimba Temple",
+        "category": "Wooden Pagoda Temple",
+        "description": "16th-century wooden temple surrounded by dense cedar forests in Old Manali.",
+        "entryFee": "Free",
+        "openingHours": "8:00 AM - 6:00 PM",
+        "rating": 4.8,
+        "visitDuration": "1.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Hadimba+Temple+Manali"
+      },
+      {
+        "name": "Atal Tunnel & Sissu",
+        "category": "Engineering Marvel & Snow",
+        "description": "World's longest highway tunnel above 10,000 ft connecting Manali to Lahaul valley.",
+        "entryFee": "Free",
+        "openingHours": "24 Hours",
+        "rating": 4.9,
+        "visitDuration": "5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Atal+Tunnel+Manali"
+      },
+      {
+        "name": "Jogini Waterfalls",
+        "category": "Trekking & Nature",
+        "description": "Picturesque waterfall trek from Vashisht village through pine woods and orchards.",
+        "entryFee": "Free",
+        "openingHours": "6:00 AM - 6:00 PM",
+        "rating": 4.8,
+        "visitDuration": "3 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Jogini+Waterfalls+Manali"
+      },
+      {
+        "name": "Old Manali Streets & Cafes",
+        "category": "Culture & Nightlife",
+        "description": "Charming village lanes filled with bohemian cafes, live music, and handicraft shops.",
+        "entryFee": "Free",
+        "openingHours": "24 Hours",
+        "rating": 4.7,
+        "visitDuration": "3 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Old+Manali"
+      },
+      {
+        "name": "Rohtang Pass",
+        "category": "High Mountain Pass",
+        "description": "Snow-capped mountain pass at 13,058 ft offering snow scooter rides and skiing.",
+        "entryFee": "₹550 (Permit Fee)",
+        "openingHours": "6:00 AM - 4:00 PM",
+        "rating": 4.9,
+        "visitDuration": "6 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Rohtang+Pass+Manali"
+      },
+      {
+        "name": "Vashisht Hot Water Springs",
+        "category": "Natural Thermal Springs",
+        "description": "Natural sulfur hot water springs renowned for medicinal healing properties.",
+        "entryFee": "Free",
+        "openingHours": "7:00 AM - 9:00 PM",
+        "rating": 4.5,
+        "visitDuration": "1 hour",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Vashisht+Hot+Springs+Manali"
+      },
+      {
+        "name": "Mall Road Manali",
+        "category": "Shopping & Street Food",
+        "description": "Bustling central pedestrian street for wooden souvenirs, shawls, and Tibetan food.",
+        "entryFee": "Free",
+        "openingHours": "9:00 AM - 10:00 PM",
+        "rating": 4.6,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Mall+Road+Manali"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "The Span Resort & Spa",
+        "rating": 4.9,
+        "price": "₹16,000/night",
+        "type": "Luxury Riverfront",
+        "location": "Baragran"
+      },
+      {
+        "name": "The Himalayan Resort & Spa",
+        "rating": 4.8,
+        "price": "₹12,000/night",
+        "type": "Victorian Castle Luxury",
+        "location": "Hadimba Road"
+      },
+      {
+        "name": "Snow Valley Resorts",
+        "rating": 4.5,
+        "price": "₹4,800/night",
+        "type": "Deluxe Mountain View",
+        "location": "Log Huts Area"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "The Johnson's Cafe",
+        "cuisine": "Fresh Himalayan Trout & European",
+        "rating": 4.8,
+        "price": "₹1,400 for two",
+        "specialty": "Grilled Trout with Almond Sauce"
+      },
+      {
+        "name": "Cafe 1947",
+        "cuisine": "Italian & Music Cafe",
+        "rating": 4.7,
+        "price": "₹1,200 for two",
+        "specialty": "Woodfired Pizza by Beas River"
+      },
+      {
+        "name": "Chopsticks Restaurant",
+        "cuisine": "Tibetan & Chinese",
+        "rating": 4.6,
+        "price": "₹800 for two",
+        "specialty": "Thukpa & Momos"
+      }
+    ],
+    "shopping": [
+      {
+        "hub": "Mall Road Market",
+        "type": "Woolens & Shawls",
+        "specialty": "Kullu Shawls & Wooden Handicrafts"
+      },
+      {
+        "hub": "Old Manali Bazaars",
+        "type": "Boho Crafts",
+        "specialty": "Brass Prayer Wheels & Jewelry"
+      }
+    ]
+  },
+  {
+    "destinationName": "Ahmedabad",
+    "state": "Gujarat",
+    "country": "India",
+    "category": "historical",
+    "description": "Ahmedabad, India's first UNESCO World Heritage City, is famous for Sabarmati Ashram, intricate stone lattice mosques, pol heritage houses, and vibrant street food culture.",
+    "history": "Founded in 1411 by Sultan Ahmed Shah, later becoming the nerve center of India's independence movement under Mahatma Gandhi.",
+    "culture": "Famed for Navratri Garba celebrations, International Kite Festival (Uttarayan), heritage walks through pols, and textile craftsmanship.",
+    "famousFood": "Gujarati Thali, Khaman Dhokla, Fafda Jalebi, Handvo, Dabeli, Sev Puri, Jasuben Pizza, Maskabun",
+    "bestSeason": "October to March",
+    "estimatedBudget": 12000,
+    "rating": 4.8,
+    "imageUrl": "/images/destinations/ahmedabad.jpg",
+    "image": "/images/destinations/ahmedabad.jpg",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "languages": "Gujarati, Hindi, English",
+    "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Women Helpline: 1091",
+    "weatherTips": "Warm summers (up to 42°C). Mild winters (12°C - 28°C). Carry light cottons and hydration bottle.",
+    "airports": [
+      {
+        "name": "Sardar Vallabhbhai Patel International Airport",
+        "code": "AMD",
+        "distance": "12 km from City Center"
+      }
+    ],
+    "railwayStations": [
+      {
+        "name": "Ahmedabad Junction (Kalupur)",
+        "code": "ADI",
+        "distance": "3 km from Old City"
+      }
+    ],
+    "busStations": [
+      {
+        "name": "GSRTC Central Bus Stand (Geeta Mandir)",
+        "type": "Interstate Terminal"
+      }
+    ],
+    "localTransport": "Janmarg BRTS buses, Ahmedabad Metro, Auto-rickshaws, Uber/Ola cabs.",
+    "gallery": [
+      "/images/destinations/ahmedabad.jpg",
+      "https://images.unsplash.com/photo-1588714477688-cf28a50e94f7?auto=format&fit=crop&w=800&q=80"
+    ],
+    "attractions": [
+      {
+        "name": "Sabarmati Ashram",
+        "category": "Gandhi Heritage",
+        "description": "Former residence of Mahatma Gandhi, nerve center of the Dandi Salt March.",
+        "entryFee": "Free",
+        "openingHours": "8:30 AM - 6:30 PM",
+        "rating": 4.9,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Sabarmati+Ashram+Ahmedabad"
+      },
+      {
+        "name": "Atal Pedestrian Bridge & Riverfront",
+        "category": "Riverfront & Modern Marvel",
+        "description": "Iconic glass-and-steel footbridge over Sabarmati River with flower park.",
+        "entryFee": "₹30",
+        "openingHours": "9:00 AM - 10:00 PM",
+        "rating": 4.9,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Atal+Bridge+Ahmedabad"
+      },
+      {
+        "name": "Adalaj Stepwell (Adalaj ni Vav)",
+        "category": "UNESCO Architecture",
+        "description": "5-storey 15th-century carved sandstone stepwell showcasing Solanki architecture.",
+        "entryFee": "Free",
+        "openingHours": "8:00 AM - 6:00 PM",
+        "rating": 4.8,
+        "visitDuration": "1.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Adalaj+Stepwell+Ahmedabad"
+      },
+      {
+        "name": "Siddi Saiyyed Mosque",
+        "category": "Heritage Architecture",
+        "description": "1573 mosque world-famous for its intricately carved stone latticework (Tree of Life).",
+        "entryFee": "Free",
+        "openingHours": "7:00 AM - 7:00 PM",
+        "rating": 4.8,
+        "visitDuration": "1 hour",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Siddi+Saiyyed+Mosque+Ahmedabad"
+      },
+      {
+        "name": "Kankaria Lake & Entertainment Zone",
+        "category": "Lake & Family Park",
+        "description": "Circular lake built in 1451 with toy train, balloon safari, and night promenade.",
+        "entryFee": "₹20",
+        "openingHours": "9:00 AM - 10:00 PM",
+        "rating": 4.7,
+        "visitDuration": "3 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Kankaria+Lake+Ahmedabad"
+      },
+      {
+        "name": "Manek Chowk Night Market",
+        "category": "Street Food Hub",
+        "description": "Historical square that turns into a midnight street food paradise for cheese ghantiyawala.",
+        "entryFee": "Free",
+        "openingHours": "8:00 PM - 2:00 AM",
+        "rating": 4.8,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Manek+Chowk+Ahmedabad"
+      },
+      {
+        "name": "Science City Ahmedabad",
+        "category": "Science & Aquarium",
+        "description": "Sprawling center featuring India's largest Aquatic Gallery and Robotic Gallery.",
+        "entryFee": "₹50 (Gallery Extra)",
+        "openingHours": "10:00 AM - 8:00 PM",
+        "rating": 4.9,
+        "visitDuration": "4 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Science+City+Ahmedabad"
+      },
+      {
+        "name": "Heritage Walk of Old Pols",
+        "category": "Guided Heritage",
+        "description": "Morning walking tour through ancient residential pols, birdfeeders (Chabutaro), and wooden havelis.",
+        "entryFee": "₹200",
+        "openingHours": "7:30 AM - 10:30 AM",
+        "rating": 4.8,
+        "visitDuration": "2.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Ahmedabad+Heritage+Walk"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "The House of MG (Heritage Hotel)",
+        "rating": 4.8,
+        "price": "₹7,500/night",
+        "type": "UNESCO Heritage Hotel",
+        "location": "Lal Darwaja"
+      },
+      {
+        "name": "Courtyard by Marriott Ahmedabad",
+        "rating": 4.7,
+        "price": "₹6,800/night",
+        "type": "5-Star Business",
+        "location": "Satellite"
+      },
+      {
+        "name": "Hyatt Regency Ahmedabad",
+        "rating": 4.8,
+        "price": "₹8,200/night",
+        "type": "Luxury Riverfront",
+        "location": "Ashram Road"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Agashiye (House of MG)",
+        "cuisine": "Authentic Gujarati Thali",
+        "rating": 4.9,
+        "price": "₹1,800 for two",
+        "specialty": "Terrace Fine Dining Thali"
+      },
+      {
+        "name": "Gordhan Thal",
+        "cuisine": "Unlimited Gujarati Thali",
+        "rating": 4.8,
+        "price": "₹800 for two",
+        "specialty": "Khaman, Undhiyu & Basundi"
+      },
+      {
+        "name": "Chandravilas Dining Hall",
+        "cuisine": "Historic Gujarati Snacks",
+        "rating": 4.7,
+        "price": "₹300 for two",
+        "specialty": "Fafda Jalebi & Kadhi"
+      }
+    ],
+    "shopping": [
+      {
+        "hub": "Law Garden Night Market",
+        "type": "Traditional Handicrafts",
+        "specialty": "Chaniya Cholis & Kutchi Embroidery"
+      },
+      {
+        "hub": "Lal Darwaja Market",
+        "type": "Street Bazaar",
+        "specialty": "Garments & Souvenirs"
+      }
+    ]
+  },
+  {
+    "destinationName": "Jaipur",
+    "state": "Rajasthan",
+    "country": "India",
+    "category": "historical",
+    "description": "Jaipur, the Pink City of India, is world-famous for its majestic hill forts, royal palaces, pink sandstone architecture, and vibrant bazaars.",
+    "history": "Founded in 1727 by Maharaja Jai Singh II, designed according to Vastu Shastra principles.",
+    "culture": "Rajput heritage, royal folk music, Kathputli puppet arts, block printing, and bandhani textiles.",
+    "famousFood": "Dal Baati Churma, Pyaaz Kachori, Ghevar, Laal Maas, Ker Sangri",
+    "bestSeason": "October to March",
+    "estimatedBudget": 16000,
+    "rating": 4.8,
+    "imageUrl": "/images/destinations/jaipur.jpg",
+    "image": "/images/destinations/jaipur.jpg",
+    "latitude": 26.9124,
+    "longitude": 75.7873,
+    "languages": "Hindi, English, Regional",
+    "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101",
+    "weatherTips": "Check local seasonal weather recommendations before travel.",
+    "airports": [
+      {
+        "name": "Jaipur Regional Airport",
+        "code": "JAI",
+        "distance": "20 km"
+      }
+    ],
+    "railwayStations": [
+      {
+        "name": "Jaipur Railway Station",
+        "code": "JAI",
+        "distance": "5 km"
+      }
+    ],
+    "busStations": [
+      {
+        "name": "Jaipur Central Bus Stand",
+        "type": "Interstate Terminal"
+      }
+    ],
+    "localTransport": "Auto-rickshaws, local cabs, city buses, rental bikes.",
+    "gallery": [
+      "/images/destinations/jaipur.jpg",
+      "/images/destinations/fallback-destination.jpg"
+    ],
+    "attractions": [
+      {
+        "name": "Amber Fort (Amer Fort)",
+        "category": "Fort",
+        "description": "16th-century hilltop fort overlooking Maota Lake with Sheesh Mahal mirror palace.",
+        "entryFee": "₹100",
+        "openingHours": "8:00 AM - 5:30 PM",
+        "rating": 4.9,
+        "visitDuration": "3.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Amber+Fort+Jaipur"
+      },
+      {
+        "name": "Hawa Mahal (Palace of Winds)",
+        "category": "Palace",
+        "description": "5-storey pink honeycomb facade with 953 lattice windows built for royal women.",
+        "entryFee": "₹50",
+        "openingHours": "9:00 AM - 5:00 PM",
+        "rating": 4.8,
+        "visitDuration": "1.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Hawa+Mahal+Jaipur"
+      },
+      {
+        "name": "City Palace Jaipur",
+        "category": "Royal Residence",
+        "description": "Royal palace complex housing Chandra Mahal, Mubarak Mahal, and royal armor museum.",
+        "entryFee": "₹300",
+        "openingHours": "9:30 AM - 5:00 PM",
+        "rating": 4.9,
+        "visitDuration": "3 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=City+Palace+Jaipur"
+      },
+      {
+        "name": "Jantar Mantar Jaipur",
+        "category": "UNESCO Observatory",
+        "description": "18th-century astronomical observatory featuring the world's largest stone sundial.",
+        "entryFee": "₹50",
+        "openingHours": "9:00 AM - 5:00 PM",
+        "rating": 4.7,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Jantar+Mantar+Jaipur"
+      },
+      {
+        "name": "Nahargarh Fort",
+        "category": "Hilltop Fort",
+        "description": "Perched on Aravalli hills offering panoramic sunset views over Jaipur cityscape.",
+        "entryFee": "₹50",
+        "openingHours": "10:00 AM - 5:30 PM",
+        "rating": 4.8,
+        "visitDuration": "2.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Nahargarh+Fort+Jaipur"
+      },
+      {
+        "name": "Albert Hall Museum",
+        "category": "Museum",
+        "description": "Indo-Saracenic architecture museum displaying ancient artifacts, carpets, and sculptures.",
+        "entryFee": "₹40",
+        "openingHours": "9:00 AM - 5:00 PM",
+        "rating": 4.7,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Albert+Hall+Museum+Jaipur"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Rambagh Palace (Taj)",
+        "rating": 4.9,
+        "price": "₹35,000/night",
+        "type": "5-Star Heritage Palace",
+        "location": "Bhawani Singh Road"
+      },
+      {
+        "name": "The Oberoi Rajvilas",
+        "rating": 4.9,
+        "price": "₹32,000/night",
+        "type": "Luxury Resort",
+        "location": "Goner Road"
+      },
+      {
+        "name": "Fairfield by Marriott Jaipur",
+        "rating": 4.5,
+        "price": "₹4,500/night",
+        "type": "Deluxe Hotel",
+        "location": "Bani Park"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "LMB (Laxmi Misthan Bhandar)",
+        "cuisine": "Authentic Rajasthani Sweets & Thali",
+        "rating": 4.8,
+        "price": "₹700 for two",
+        "specialty": "Pyaaz Kachori & Ghevar"
+      },
+      {
+        "name": "Handi Restaurant",
+        "cuisine": "North Indian & Mughlai",
+        "rating": 4.7,
+        "price": "₹1,200 for two",
+        "specialty": "Laal Maas & Handi Meat"
+      }
+    ],
+    "shopping": [
+      {
+        "hub": "Johari Bazaar",
+        "type": "Jewelry & Gems",
+        "specialty": "Kundhan & Meenakari Silver Jewelry"
+      },
+      {
+        "hub": "Bapu Bazaar",
+        "type": "Textiles & Mojaris",
+        "specialty": "Jaipuri Prints & Leather Mojaris"
+      }
+    ]
+  },
+  {
+    "destinationName": "Leh Ladakh",
+    "state": "Ladakh",
+    "country": "India",
+    "category": "adventure",
+    "description": "Leh Ladakh is a high-altitude cold desert surrounded by snow peaks, turquoise lakes, high passes, and ancient Tibetan Buddhist monasteries.",
+    "history": "Historic capital of the Himalayan Kingdom of Ladakh, positioned on ancient Silk Road trade routes.",
+    "culture": "Tibetan Buddhist culture, prayer wheels, Losar festival, butter tea, and mountain hospitality.",
+    "famousFood": "Thukpa, Momos, Skyu, Chutagi, Butter Tea, Khambir, Apricot Jam",
+    "bestSeason": "October to March",
+    "estimatedBudget": 22000,
+    "rating": 4.8,
+    "imageUrl": "/images/destinations/leh-ladakh.jpg",
+    "image": "/images/destinations/leh-ladakh.jpg",
+    "latitude": 34.1526,
+    "longitude": 77.5771,
+    "languages": "Hindi, English, Regional",
+    "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101",
+    "weatherTips": "Check local seasonal weather recommendations before travel.",
+    "airports": [
+      {
+        "name": "Leh Ladakh Regional Airport",
+        "code": "LEH",
+        "distance": "20 km"
+      }
+    ],
+    "railwayStations": [
+      {
+        "name": "Leh Ladakh Railway Station",
+        "code": "LEH",
+        "distance": "5 km"
+      }
+    ],
+    "busStations": [
+      {
+        "name": "Leh Ladakh Central Bus Stand",
+        "type": "Interstate Terminal"
+      }
+    ],
+    "localTransport": "Auto-rickshaws, local cabs, city buses, rental bikes.",
+    "gallery": [
+      "/images/destinations/leh-ladakh.jpg",
+      "/images/destinations/fallback-destination.jpg"
+    ],
+    "attractions": [
+      {
+        "name": "Pangong Tso Lake",
+        "category": "High Altitude Lake",
+        "description": "World-famous 134 km long lake changing colors from turquoise blue to emerald green.",
+        "entryFee": "Inner Line Permit Required",
+        "openingHours": "24 Hours",
+        "rating": 4.9,
+        "visitDuration": "5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Pangong+Lake+Ladakh"
+      },
+      {
+        "name": "Nubra Valley & Hunder Dunes",
+        "category": "Cold Desert",
+        "description": "High-altitude desert famous for double-humped Bactrian camel rides amongst white sand dunes.",
+        "entryFee": "Free",
+        "openingHours": "24 Hours",
+        "rating": 4.9,
+        "visitDuration": "6 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Nubra+Valley+Hunder"
+      },
+      {
+        "name": "Khardung La Pass",
+        "category": "High Mountain Pass",
+        "description": "One of the world's highest motorable passes at 17,582 ft offering mountain peak vistas.",
+        "entryFee": "Free",
+        "openingHours": "24 Hours",
+        "rating": 4.8,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Khardung+La+Pass"
+      },
+      {
+        "name": "Shanti Stupa",
+        "category": "Buddhist Monument",
+        "description": "White-domed Buddhist stupa built on a hilltop offering panoramic views of Leh town.",
+        "entryFee": "Free",
+        "openingHours": "5:00 AM - 9:00 PM",
+        "rating": 4.9,
+        "visitDuration": "1.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Shanti+Stupa+Leh"
+      },
+      {
+        "name": "Magnetic Hill",
+        "category": "Gravity Defying Hill",
+        "description": "Cyclops hill where vehicle appears to defy gravity and roll uphill.",
+        "entryFee": "Free",
+        "openingHours": "24 Hours",
+        "rating": 4.5,
+        "visitDuration": "1 hour",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Magnetic+Hill+Leh"
+      },
+      {
+        "name": "Thiksey Monastery",
+        "category": "Tibetan Monastery",
+        "description": "12-storey monastery resembling Lhasa's Potala Palace housing a 49 ft Maitreya Buddha.",
+        "entryFee": "₹50",
+        "openingHours": "7:00 AM - 7:00 PM",
+        "rating": 4.9,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Thiksey+Monastery+Leh"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "The Grand Dragon Ladakh",
+        "rating": 4.9,
+        "price": "₹18,000/night",
+        "type": "5-Star Luxury Eco Hotel",
+        "location": "Old Road Leh"
+      },
+      {
+        "name": "Stok Palace Heritage Hotel",
+        "rating": 4.8,
+        "price": "₹14,000/night",
+        "type": "Royal Heritage Stay",
+        "location": "Stok Village"
+      },
+      {
+        "name": "Zostel Leh",
+        "rating": 4.6,
+        "price": "₹950/night",
+        "type": "Backpacker Hostel",
+        "location": "Karzoo Leh"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "The Tibetan Kitchen",
+        "cuisine": "Authentic Tibetan & Ladakhi",
+        "rating": 4.8,
+        "price": "₹800 for two",
+        "specialty": "Skyu, Thukpa & Shapta"
+      },
+      {
+        "name": "Bon Appetit Leh",
+        "cuisine": "Continental & Fusion",
+        "rating": 4.7,
+        "price": "₹1,200 for two",
+        "specialty": "Woodfired Pizza & Sunset View"
+      }
+    ],
+    "shopping": [
+      {
+        "hub": "Leh Main Bazaar",
+        "type": "Handicrafts & Woolens",
+        "specialty": "Pashmina Shawls, Apricots & Prayer Wheels"
+      }
+    ]
+  },
+  {
+    "destinationName": "Kashmir",
+    "state": "Jammu & Kashmir",
+    "country": "India",
+    "category": "nature",
+    "description": "Kashmir, 'Paradise on Earth', is renowned for snow peaks, Dal Lake shikara rides, blooming tulip gardens, and Gulmarg ski slopes.",
+    "history": "Ancient valley of saints and kings with centuries of Mughal garden heritage.",
+    "culture": "Kashmiri Sufi traditions, Wazwan royal feasts, Pashmina weaving, and wooden houseboat hospitality.",
+    "famousFood": "Rogan Josh, Kashmiri Wazwan, Kahwa Tea, Modur Pulao, Dum Aloo, Yakhni",
+    "bestSeason": "October to March",
+    "estimatedBudget": 20000,
+    "rating": 4.8,
+    "imageUrl": "/images/destinations/kashmir.jpg",
+    "image": "/images/destinations/kashmir.jpg",
+    "latitude": 34.0837,
+    "longitude": 74.7973,
+    "languages": "Hindi, English, Regional",
+    "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101",
+    "weatherTips": "Check local seasonal weather recommendations before travel.",
+    "airports": [
+      {
+        "name": "Kashmir Regional Airport",
+        "code": "KAS",
+        "distance": "20 km"
+      }
+    ],
+    "railwayStations": [
+      {
+        "name": "Kashmir Railway Station",
+        "code": "KAS",
+        "distance": "5 km"
+      }
+    ],
+    "busStations": [
+      {
+        "name": "Kashmir Central Bus Stand",
+        "type": "Interstate Terminal"
+      }
+    ],
+    "localTransport": "Auto-rickshaws, local cabs, city buses, rental bikes.",
+    "gallery": [
+      "/images/destinations/kashmir.jpg",
+      "/images/destinations/fallback-destination.jpg"
+    ],
+    "attractions": [
+      {
+        "name": "Dal Lake & Shikara Ride",
+        "category": "Scenic Lake",
+        "description": "Iconic mirror-like lake famous for wooden shikara boat rides and floating vegetable market.",
+        "entryFee": "₹500 (Shikara Ride)",
+        "openingHours": "6:00 AM - 8:00 PM",
+        "rating": 4.9,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Dal+Lake+Srinagar"
+      },
+      {
+        "name": "Gulmarg Gondola & Ski Slopes",
+        "category": "Cable Car & Snow",
+        "description": "World's second highest operating cable car reaching Apharwat Peak at 13,780 ft.",
+        "entryFee": "₹1,450 (Phase 1+2)",
+        "openingHours": "9:00 AM - 5:00 PM",
+        "rating": 4.9,
+        "visitDuration": "5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Gulmarg+Gondola"
+      },
+      {
+        "name": "Mughal Gardens (Shalimar & Nishat)",
+        "category": "Royal Mughal Gardens",
+        "description": "Terraced lawns, cascading fountains, and ancient chinar trees overlooking Dal Lake.",
+        "entryFee": "₹24",
+        "openingHours": "9:00 AM - 7:00 PM",
+        "rating": 4.8,
+        "visitDuration": "2.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Shalimar+Bagh+Srinagar"
+      },
+      {
+        "name": "Pahalgam Betaab Valley",
+        "category": "Alpine Valley",
+        "description": "Lush green valley surrounded by snow peaks and pine forests along the Lidder River.",
+        "entryFee": "₹100",
+        "openingHours": "8:00 AM - 6:00 PM",
+        "rating": 4.9,
+        "visitDuration": "4 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Betaab+Valley+Pahalgam"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Khyber Himalayan Resort & Spa (Gulmarg)",
+        "rating": 4.9,
+        "price": "₹28,000/night",
+        "type": "5-Star Luxury Resort",
+        "location": "Gulmarg"
+      },
+      {
+        "name": "Lalit Grand Palace Srinagar",
+        "rating": 4.8,
+        "price": "₹18,000/night",
+        "type": "Heritage Palace",
+        "location": "Gupkar Road"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Ahdoos Restaurant",
+        "cuisine": "Authentic Kashmiri Wazwan",
+        "rating": 4.8,
+        "price": "₹1,500 for two",
+        "specialty": "Rogan Josh & Rista"
+      },
+      {
+        "name": "Mughal Darbar",
+        "cuisine": "Traditional Kashmiri",
+        "rating": 4.7,
+        "price": "₹1,200 for two",
+        "specialty": "Tabak Maaz & Kahwa"
+      }
+    ],
+    "shopping": [
+      {
+        "hub": "Lal Chowk Market",
+        "type": "Handicrafts & Dry Fruits",
+        "specialty": "Pashmina Shawls, Saffron & Kashmiri Walnuts"
+      }
+    ]
+  },
+  {
+    "destinationName": "Coorg",
+    "state": "Karnataka",
+    "country": "India",
+    "category": "nature",
+    "description": "Coorg (Kodagu), the 'Scotland of India', is famous for sprawling coffee plantations, cascading waterfalls, misty green hills, and Kodava culture.",
+    "history": "Ancient warrior land of the Kodava tribe with rich ancestral coffee estate traditions.",
+    "culture": "Kodava warrior heritage, Keilpoldu festival, spicy pork curries, and coffee estate stays.",
+    "famousFood": "Pandi Curry (Coorg Pork), Akki Oti, Kadambuttu, Bamboo Shoot Curry, Filter Coffee",
+    "bestSeason": "October to March",
+    "estimatedBudget": 15000,
+    "rating": 4.8,
+    "imageUrl": "/images/destinations/coorg.jpg",
+    "image": "/images/destinations/coorg.jpg",
+    "latitude": 12.4244,
+    "longitude": 75.7382,
+    "languages": "Hindi, English, Regional",
+    "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101",
+    "weatherTips": "Check local seasonal weather recommendations before travel.",
+    "airports": [
+      {
+        "name": "Coorg Regional Airport",
+        "code": "COO",
+        "distance": "20 km"
+      }
+    ],
+    "railwayStations": [
+      {
+        "name": "Coorg Railway Station",
+        "code": "COO",
+        "distance": "5 km"
+      }
+    ],
+    "busStations": [
+      {
+        "name": "Coorg Central Bus Stand",
+        "type": "Interstate Terminal"
+      }
+    ],
+    "localTransport": "Auto-rickshaws, local cabs, city buses, rental bikes.",
+    "gallery": [
+      "/images/destinations/coorg.jpg",
+      "/images/destinations/fallback-destination.jpg"
+    ],
+    "attractions": [
+      {
+        "name": "Abbey Falls",
+        "category": "Waterfall",
+        "description": "Roaring waterfall nestled amidst private coffee plantations and spice estates.",
+        "entryFee": "₹15",
+        "openingHours": "9:00 AM - 5:00 PM",
+        "rating": 4.7,
+        "visitDuration": "1.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Abbey+Falls+Coorg"
+      },
+      {
+        "name": "Raja's Seat",
+        "category": "Sunset Viewpoint",
+        "description": "Scenic garden viewpoint where kings of Coorg watched sunsets over misty valleys.",
+        "entryFee": "₹10",
+        "openingHours": "6:00 AM - 8:00 PM",
+        "rating": 4.6,
+        "visitDuration": "1.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Raja+Seat+Coorg"
+      },
+      {
+        "name": "Dubare Elephant Camp",
+        "category": "Wildlife & River",
+        "description": "Elephant training camp on Kaveri river bank offering elephant bathing sessions.",
+        "entryFee": "₹100",
+        "openingHours": "9:00 AM - 5:00 PM",
+        "rating": 4.8,
+        "visitDuration": "3 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Dubare+Elephant+Camp"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Evolve Back Coorg",
+        "rating": 4.9,
+        "price": "₹26,000/night",
+        "type": "Luxury Coffee Plantation Resort",
+        "location": "Siddapur"
+      },
+      {
+        "name": "Taj Madikeri Resort & Spa",
+        "rating": 4.9,
+        "price": "₹22,000/night",
+        "type": "5-Star Hilltop Luxury",
+        "location": "Madikeri"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Coorg Cuisine",
+        "cuisine": "Authentic Kodava Dishes",
+        "rating": 4.8,
+        "price": "₹800 for two",
+        "specialty": "Pandi Curry & Akki Roti"
+      }
+    ],
+    "shopping": [
+      {
+        "hub": "Madikeri Market",
+        "type": "Coffee & Spices",
+        "specialty": "Fresh Organic Coffee Beans & Homemade Chocolates"
+      }
+    ]
+  },
+  {
+    "destinationName": "Munnar",
+    "state": "Kerala",
+    "country": "India",
+    "category": "nature",
+    "description": "Munnar is a idyllic hill station in Western Ghats celebrated for endless tea gardens, misty valleys, endangered Nilgiri Tahr, and waterfalls.",
+    "history": "Former summer resort of the British Government in South India surrounded by tea plantations.",
+    "culture": "Tea cultivation heritage, Kathakali folk arts, Ayurvedic retreats, and serene mountain walks.",
+    "famousFood": "Kerala Sadya, Puttu and Kadala Curry, Appam with Stew, Banana Fritters, Fresh Tea",
+    "bestSeason": "October to March",
+    "estimatedBudget": 14000,
+    "rating": 4.8,
+    "imageUrl": "/images/destinations/munnar.jpg",
+    "image": "/images/destinations/munnar.jpg",
+    "latitude": 10.0889,
+    "longitude": 77.0595,
+    "languages": "Hindi, English, Regional",
+    "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101",
+    "weatherTips": "Check local seasonal weather recommendations before travel.",
+    "airports": [
+      {
+        "name": "Munnar Regional Airport",
+        "code": "MUN",
+        "distance": "20 km"
+      }
+    ],
+    "railwayStations": [
+      {
+        "name": "Munnar Railway Station",
+        "code": "MUN",
+        "distance": "5 km"
+      }
+    ],
+    "busStations": [
+      {
+        "name": "Munnar Central Bus Stand",
+        "type": "Interstate Terminal"
+      }
+    ],
+    "localTransport": "Auto-rickshaws, local cabs, city buses, rental bikes.",
+    "gallery": [
+      "/images/destinations/munnar.jpg",
+      "/images/destinations/fallback-destination.jpg"
+    ],
+    "attractions": [
+      {
+        "name": "Tea Gardens & Mattupetty Dam",
+        "category": "Tea Plantation & Boating",
+        "description": "Rolling green tea estates and scenic dam with speed boating facilities.",
+        "entryFee": "₹10",
+        "openingHours": "9:00 AM - 5:30 PM",
+        "rating": 4.8,
+        "visitDuration": "2.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Mattupetty+Dam+Munnar"
+      },
+      {
+        "name": "Eravikulam National Park (Rajamalai)",
+        "category": "National Park",
+        "description": "Home to the endangered Nilgiri Tahr mountain goat and blooming Neelakurinji flowers.",
+        "entryFee": "₹200",
+        "openingHours": "7:30 AM - 4:00 PM",
+        "rating": 4.9,
+        "visitDuration": "3 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Eravikulam+National+Park"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Chandys Windy Woods",
+        "rating": 4.8,
+        "price": "₹9,500/night",
+        "type": "Luxury Hilltop Resort",
+        "location": "Chithirapuram"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Saravana Bhavan Munnar",
+        "cuisine": "Authentic South Indian Thali",
+        "rating": 4.6,
+        "price": "₹400 for two",
+        "specialty": "Kerala Sadya & Dosa"
+      }
+    ],
+    "shopping": [
+      {
+        "hub": "Munnar Town Market",
+        "type": "Tea & Spices",
+        "specialty": "Fresh Spices, Green Tea & Homemade Chocolates"
+      }
+    ]
+  },
+  {
+    "destinationName": "Saputara",
+    "state": "Gujarat",
+    "country": "India",
+    "category": "nature",
+    "description": "Saputara is Gujarat's sole hill station nestled in the Sahyadri range, famed for Saputara Lake boating, cable car, and tribal arts.",
+    "history": "Legendary habitat of serpents ('Saputara' meaning Abode of Serpents) inhabited by Dang tribal communities.",
+    "culture": "Dangi tribal heritage, Warli paintings, bamboo crafts, and seasonal monsoon cloud cover.",
+    "famousFood": "Gujarati Kathiyawadi Thali, Bamboo Shoot Snacks, Corn Bhel, Strawberry Shake",
+    "bestSeason": "October to March",
+    "estimatedBudget": 11000,
+    "rating": 4.8,
+    "imageUrl": "/images/destinations/saputara.jpg",
+    "image": "/images/destinations/saputara.jpg",
+    "latitude": 20.5755,
+    "longitude": 73.7497,
+    "languages": "Hindi, English, Regional",
+    "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101",
+    "weatherTips": "Check local seasonal weather recommendations before travel.",
+    "airports": [
+      {
+        "name": "Saputara Regional Airport",
+        "code": "SAP",
+        "distance": "20 km"
+      }
+    ],
+    "railwayStations": [
+      {
+        "name": "Saputara Railway Station",
+        "code": "SAP",
+        "distance": "5 km"
+      }
+    ],
+    "busStations": [
+      {
+        "name": "Saputara Central Bus Stand",
+        "type": "Interstate Terminal"
+      }
+    ],
+    "localTransport": "Auto-rickshaws, local cabs, city buses, rental bikes.",
+    "gallery": [
+      "/images/destinations/saputara.jpg",
+      "/images/destinations/fallback-destination.jpg"
+    ],
+    "attractions": [
+      {
+        "name": "Saputara Lake & Boating",
+        "category": "Lake & Boating",
+        "description": "Picturesque hill lake featuring pedal boating and row boating surrounded by gardens.",
+        "entryFee": "₹50 (Boating)",
+        "openingHours": "9:00 AM - 7:00 PM",
+        "rating": 4.7,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Saputara+Lake"
+      },
+      {
+        "name": "Sunset Point & Ropeway Cable Car",
+        "category": "Viewpoint & Cable Car",
+        "description": "Cable car ride connecting Sunset Point hill top commanding valley sunset views.",
+        "entryFee": "₹90",
+        "openingHours": "9:00 AM - 7:00 PM",
+        "rating": 4.6,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Saputara+Sunset+Point"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Club Mahindra Saputara",
+        "rating": 4.6,
+        "price": "₹6,500/night",
+        "type": "Family Hill Resort",
+        "location": "Surat-Nashik Highway"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Patang Restaurant",
+        "cuisine": "Gujarati & North Indian",
+        "rating": 4.5,
+        "price": "₹600 for two",
+        "specialty": "Kathiyawadi Thali"
+      }
+    ],
+    "shopping": [
+      {
+        "hub": "Tribal Museum & Market",
+        "type": "Tribal Crafts",
+        "specialty": "Warli Paintings & Bamboo Crafts"
+      }
+    ]
+  },
+  {
+    "destinationName": "Rann of Kutch",
+    "state": "Gujarat",
+    "country": "India",
+    "category": "cultural",
+    "description": "The Great Rann of Kutch is the world's largest salt marsh desert, famed for Rann Utsav cultural carnival, full moon white desert, and Kutchi embroidery.",
+    "history": "Ancient salt wetland basin steeped in Kutchi folklore, artisan traditions, and Kalo Dungar hill.",
+    "culture": "Kutchi tribal crafts, Rogan art, Mutwa embroidery, Bhunga round hut stay, and folk music.",
+    "famousFood": "Kutchi Dabeli, Bajra Roti with White Butter, Khichdi Kadhi, Gulab Pak",
+    "bestSeason": "October to March",
+    "estimatedBudget": 17000,
+    "rating": 4.8,
+    "imageUrl": "/images/destinations/rann-of-kutch.jpg",
+    "image": "/images/destinations/rann-of-kutch.jpg",
+    "latitude": 23.7337,
+    "longitude": 69.8597,
+    "languages": "Hindi, English, Regional",
+    "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101",
+    "weatherTips": "Check local seasonal weather recommendations before travel.",
+    "airports": [
+      {
+        "name": "Rann of Kutch Regional Airport",
+        "code": "RAN",
+        "distance": "20 km"
+      }
+    ],
+    "railwayStations": [
+      {
+        "name": "Rann of Kutch Railway Station",
+        "code": "RAN",
+        "distance": "5 km"
+      }
+    ],
+    "busStations": [
+      {
+        "name": "Rann of Kutch Central Bus Stand",
+        "type": "Interstate Terminal"
+      }
+    ],
+    "localTransport": "Auto-rickshaws, local cabs, city buses, rental bikes.",
+    "gallery": [
+      "/images/destinations/rann-of-kutch.jpg",
+      "/images/destinations/fallback-destination.jpg"
+    ],
+    "attractions": [
+      {
+        "name": "White Desert (Dhordo Salt Flat)",
+        "category": "Salt Marsh Desert",
+        "description": "Endless stark white salt salt marsh shimmering under full moon light.",
+        "entryFee": "₹100 (Permit)",
+        "openingHours": "24 Hours",
+        "rating": 4.9,
+        "visitDuration": "4 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=White+Rann+Dhordo"
+      },
+      {
+        "name": "Kalo Dungar (Black Hill)",
+        "category": "Highest Hill Viewpoint",
+        "description": "Highest point in Kutch at 462m providing sweeping views of the Rann and Dattatreya Temple.",
+        "entryFee": "Free",
+        "openingHours": "6:00 AM - 7:00 PM",
+        "rating": 4.8,
+        "visitDuration": "2.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Kalo+Dungar+Kutch"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Rann Utsav Tent City Dhordo",
+        "rating": 4.8,
+        "price": "₹14,000/night",
+        "type": "Luxury Desert Tent City",
+        "location": "Dhordo"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Tent City Dining Hall",
+        "cuisine": "Kutchi & Gujarati Thali",
+        "rating": 4.7,
+        "price": "₹1,000 for two",
+        "specialty": "Bajra No Rotlo & White Butter"
+      }
+    ],
+    "shopping": [
+      {
+        "hub": "Hodka Craft Village",
+        "type": "Handicrafts & Leather",
+        "specialty": "Kutchi Mirror Work & Leather Goods"
+      }
+    ]
+  },
+  {
+    "destinationName": "Mount Abu",
+    "state": "Rajasthan",
+    "country": "India",
+    "category": "nature",
+    "description": "Mount Abu is Rajasthan's only hill station, located in the Aravalli Range, famous for Nakki Lake boating, 11th-century marble Dilwara Temples, and serene sunset viewpoints.",
+    "history": "Mentioned in Puranic legends as 'Arbudaaranya', a retreat for sages, later developed as a cool summer hill town by the Parmar Rajputs and British officers.",
+    "culture": "A serene mix of Rajasthani and Gujarati hill traditions, celebrated for marble carving craftsmanship, Gangaur festival, and lakeside promenades.",
+    "famousFood": "Dal Baati Churma, Rabdi, Gujrati Thali, Malpua, Makhaniya Lassi, Corn Bhel, Strawberry Shake",
+    "bestSeason": "October to March (and Monsoon: July-Sept)",
+    "estimatedBudget": 14000,
+    "rating": 4.7,
+    "imageUrl": "/images/destinations/fallback-destination.jpg",
+    "image": "/images/destinations/fallback-destination.jpg",
+    "latitude": 24.5926,
+    "longitude": 72.7156,
+    "languages": "Hindi, Gujarati, Rajasthani, English",
+    "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 02974-235151",
+    "weatherTips": "Pleasant winters (8°C - 22°C). Light woolens in winter and light cottons in summer.",
+    "airports": [
+      {
+        "name": "Maharana Pratap Airport (Udaipur)",
+        "code": "UDR",
+        "distance": "175 km"
+      },
+      {
+        "name": "Sardar Vallabhbhai Patel Airport (Ahmedabad)",
+        "code": "AMD",
+        "distance": "220 km"
+      }
+    ],
+    "railwayStations": [
+      {
+        "name": "Abu Road Railway Station",
+        "code": "ABR",
+        "distance": "28 km from Hill Top"
+      }
+    ],
+    "busStations": [
+      {
+        "name": "Mount Abu Central Bus Stand",
+        "type": "Interstate Terminal"
+      }
+    ],
+    "localTransport": "Shared taxis, auto-rickshaws, rental two-wheelers.",
+    "gallery": [
+      "/images/destinations/fallback-destination.jpg"
+    ],
+    "attractions": [
+      {
+        "name": "Dilwara Jain Temples",
+        "category": "Marble Temple",
+        "description": "11th-century Jain temples famous for extraordinary intricate marble carvings and ceiling detail.",
+        "entryFee": "Free",
+        "openingHours": "12:00 PM - 5:00 PM",
+        "rating": 4.9,
+        "visitDuration": "2.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Dilwara+Temples+Mount+Abu"
+      },
+      {
+        "name": "Nakki Lake & Boating",
+        "category": "Scenic Lake",
+        "description": "Picturesque hill lake surrounded by rock formations, offering pedal boat and row boat rides.",
+        "entryFee": "₹50 (Boating)",
+        "openingHours": "8:00 AM - 8:00 PM",
+        "rating": 4.8,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Nakki+Lake+Mount+Abu"
+      },
+      {
+        "name": "Guru Shikhar Peak",
+        "category": "Highest Peak",
+        "description": "Highest point in Aravalli range at 1,722m housing Dattatreya Temple with panoramic views.",
+        "entryFee": "Free",
+        "openingHours": "8:00 AM - 6:30 PM",
+        "rating": 4.7,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Guru+Shikhar+Mount+Abu"
+      },
+      {
+        "name": "Sunset Point Mount Abu",
+        "category": "Sunset Viewpoint",
+        "description": "Scenic cliffside viewpoint providing sweeping sunset views over misty Aravalli hills.",
+        "entryFee": "Free",
+        "openingHours": "4:00 PM - 7:00 PM",
+        "rating": 4.7,
+        "visitDuration": "1.5 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Sunset+Point+Mount+Abu"
+      },
+      {
+        "name": "Toad Rock",
+        "category": "Rock Formation",
+        "description": "Natural toad-shaped giant rock formation looking over Nakki Lake.",
+        "entryFee": "Free",
+        "openingHours": "6:00 AM - 6:00 PM",
+        "rating": 4.5,
+        "visitDuration": "1 hour",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Toad+Rock+Mount+Abu"
+      },
+      {
+        "name": "Achalgarh Fort",
+        "category": "Historical Fort",
+        "description": "14th-century fort built by Maharana Kumbha housing Achaleshwar Mahadev temple.",
+        "entryFee": "Free",
+        "openingHours": "9:00 AM - 5:00 PM",
+        "rating": 4.5,
+        "visitDuration": "2 hours",
+        "mapsLink": "https://www.google.com/maps/search/?api=1&query=Achalgarh+Fort+Mount+Abu"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "WelcomHeritage Connaught House",
+        "rating": 4.8,
+        "price": "₹9,500/night",
+        "type": "Heritage Cottage Resort",
+        "location": "Rajendra Road"
+      },
+      {
+        "name": "Cama Rajputana Club Resort",
+        "rating": 4.7,
+        "price": "₹8,200/night",
+        "type": "Heritage Club Resort",
+        "location": "Adhar Devi Road"
+      },
+      {
+        "name": "Hotel Hilltone",
+        "rating": 4.6,
+        "price": "₹5,500/night",
+        "type": "Deluxe Garden Resort",
+        "location": "Nakki Lake Road"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Mulberry Tree Restaurant",
+        "cuisine": "Multi-Cuisine & North Indian",
+        "rating": 4.7,
+        "price": "₹1,200 for two",
+        "specialty": "Paneer Tikka & Malai Kofta"
+      },
+      {
+        "name": "Chacha Cafe",
+        "cuisine": "Italian, Chinese & Snacks",
+        "rating": 4.6,
+        "price": "₹700 for two",
+        "specialty": "Cold Coffee & Woodfired Pizza"
+      },
+      {
+        "name": "Jodhpur Bhojanalaya",
+        "cuisine": "Authentic Rajasthani Thali",
+        "rating": 4.8,
+        "price": "₹500 for two",
+        "specialty": "Dal Baati Churma & Rabdi"
+      }
+    ],
+    "shopping": [
+      {
+        "hub": "Nakki Lake Market",
+        "type": "Handicrafts & Leather",
+        "specialty": "Rajasthani Leather Goods & Wooden Toys"
+      },
+      {
+        "hub": "Rajasthali Government Emporium",
+        "type": "Textiles & Jewelry",
+        "specialty": "Bandhani Sarees & Marble Statues"
+      }
+    ]
+  }
+]

@@ -1,0 +1,153 @@
+{
+  "destinationName": "Leh Ladakh",
+  "state": "Ladakh",
+  "country": "India",
+  "category": "adventure",
+  "description": "Leh Ladakh is a high-altitude cold desert surrounded by snow peaks, turquoise lakes, high passes, and ancient Tibetan Buddhist monasteries.",
+  "history": "Historic capital of the Himalayan Kingdom of Ladakh, positioned on ancient Silk Road trade routes.",
+  "culture": "Tibetan Buddhist culture, prayer wheels, Losar festival, butter tea, and mountain hospitality.",
+  "famousFood": "Thukpa, Momos, Skyu, Chutagi, Butter Tea, Khambir, Apricot Jam",
+  "bestSeason": "October to March",
+  "estimatedBudget": 22000,
+  "rating": 4.8,
+  "imageUrl": "/images/destinations/leh-ladakh.jpg",
+  "image": "/images/destinations/leh-ladakh.jpg",
+  "latitude": 34.1526,
+  "longitude": 77.5771,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101",
+  "weatherTips": "Check local seasonal weather recommendations before travel.",
+  "airports": [
+    {
+      "name": "Leh Ladakh Regional Airport",
+      "code": "LEH",
+      "distance": "20 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Leh Ladakh Railway Station",
+      "code": "LEH",
+      "distance": "5 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Leh Ladakh Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, local cabs, city buses, rental bikes.",
+  "gallery": [
+    "/images/destinations/leh-ladakh.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Pangong Tso Lake",
+      "category": "High Altitude Lake",
+      "description": "World-famous 134 km long lake changing colors from turquoise blue to emerald green.",
+      "entryFee": "Inner Line Permit Required",
+      "openingHours": "24 Hours",
+      "rating": 4.9,
+      "visitDuration": "5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Pangong+Lake+Ladakh"
+    },
+    {
+      "name": "Nubra Valley & Hunder Dunes",
+      "category": "Cold Desert",
+      "description": "High-altitude desert famous for double-humped Bactrian camel rides amongst white sand dunes.",
+      "entryFee": "Free",
+      "openingHours": "24 Hours",
+      "rating": 4.9,
+      "visitDuration": "6 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Nubra+Valley+Hunder"
+    },
+    {
+      "name": "Khardung La Pass",
+      "category": "High Mountain Pass",
+      "description": "One of the world's highest motorable passes at 17,582 ft offering mountain peak vistas.",
+      "entryFee": "Free",
+      "openingHours": "24 Hours",
+      "rating": 4.8,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Khardung+La+Pass"
+    },
+    {
+      "name": "Shanti Stupa",
+      "category": "Buddhist Monument",
+      "description": "White-domed Buddhist stupa built on a hilltop offering panoramic views of Leh town.",
+      "entryFee": "Free",
+      "openingHours": "5:00 AM - 9:00 PM",
+      "rating": 4.9,
+      "visitDuration": "1.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Shanti+Stupa+Leh"
+    },
+    {
+      "name": "Magnetic Hill",
+      "category": "Gravity Defying Hill",
+      "description": "Cyclops hill where vehicle appears to defy gravity and roll uphill.",
+      "entryFee": "Free",
+      "openingHours": "24 Hours",
+      "rating": 4.5,
+      "visitDuration": "1 hour",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Magnetic+Hill+Leh"
+    },
+    {
+      "name": "Thiksey Monastery",
+      "category": "Tibetan Monastery",
+      "description": "12-storey monastery resembling Lhasa's Potala Palace housing a 49 ft Maitreya Buddha.",
+      "entryFee": "₹50",
+      "openingHours": "7:00 AM - 7:00 PM",
+      "rating": 4.9,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Thiksey+Monastery+Leh"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "The Grand Dragon Ladakh",
+      "rating": 4.9,
+      "price": "₹18,000/night",
+      "type": "5-Star Luxury Eco Hotel",
+      "location": "Old Road Leh"
+    },
+    {
+      "name": "Stok Palace Heritage Hotel",
+      "rating": 4.8,
+      "price": "₹14,000/night",
+      "type": "Royal Heritage Stay",
+      "location": "Stok Village"
+    },
+    {
+      "name": "Zostel Leh",
+      "rating": 4.6,
+      "price": "₹950/night",
+      "type": "Backpacker Hostel",
+      "location": "Karzoo Leh"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "The Tibetan Kitchen",
+      "cuisine": "Authentic Tibetan & Ladakhi",
+      "rating": 4.8,
+      "price": "₹800 for two",
+      "specialty": "Skyu, Thukpa & Shapta"
+    },
+    {
+      "name": "Bon Appetit Leh",
+      "cuisine": "Continental & Fusion",
+      "rating": 4.7,
+      "price": "₹1,200 for two",
+      "specialty": "Woodfired Pizza & Sunset View"
+    }
+  ],
+  "shopping": [
+    {
+      "hub": "Leh Main Bazaar",
+      "type": "Handicrafts & Woolens",
+      "specialty": "Pashmina Shawls, Apricots & Prayer Wheels"
+    }
+  ]
+}

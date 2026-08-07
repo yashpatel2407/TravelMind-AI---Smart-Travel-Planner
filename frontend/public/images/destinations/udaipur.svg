@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="udaipurGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8E2DE2" />
+      <stop offset="100%" stop-color="#4A00E0" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#udaipurGrad)" />
+  <!-- Palace Dome Silhouettes -->
+  <rect x="250" y="320" width="300" height="80" fill="#E040FB" opacity="0.6" />
+  <path d="M 300,320 C 300,280 340,280 340,320 Z" fill="#E040FB" opacity="0.7" />
+  <path d="M 460,320 C 460,280 500,280 500,320 Z" fill="#E040FB" opacity="0.7" />
+  <!-- Lake Pichola -->
+  <rect x="0" y="400" width="800" height="100" fill="#00c6ff" opacity="0.5" />
+  <line x1="0" y1="410" x2="800" y2="410" stroke="#FFF" stroke-width="2" opacity="0.4" />
+  <line x1="0" y1="430" x2="800" y2="430" stroke="#FFF" stroke-width="1.5" opacity="0.3" />
+  <!-- Moon -->
+  <circle cx="620" cy="180" r="40" fill="#FFF" opacity="0.9" />
+  <!-- Text -->
+  <text x="400" y="120" font-family="'Inter', sans-serif" font-weight="900" font-size="52" fill="#FFF" text-anchor="middle" letter-spacing="4" filter="drop-shadow(0px 4px 6px rgba(0,0,0,0.1))">UDAIPUR</text>
+  <text x="400" y="160" font-family="'Inter', sans-serif" font-weight="600" font-size="18" fill="#FFF" text-anchor="middle" opacity="0.9">THE CITY OF LAKES & PALACES</text>
+</svg>

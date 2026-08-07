@@ -1,0 +1,104 @@
+{
+  "destinationName": "Coorg",
+  "state": "Karnataka",
+  "country": "India",
+  "category": "nature",
+  "description": "Coorg, the 'Scotland of India', is famous for misty coffee plantations, waterfalls, and Kodava culture.",
+  "history": "Coorg has a storied history spanning centuries.",
+  "culture": "Karnataka cultural traditions and local festivals.",
+  "famousFood": "Pandi Curry, Akki Oti, Kadambuttu",
+  "bestSeason": "October to March",
+  "estimatedBudget": 14000,
+  "rating": 4.8,
+  "image": "/images/destinations/coorg.jpg",
+  "imageUrl": "/images/destinations/coorg.jpg",
+  "latitude": 12.3375,
+  "longitude": 75.8069,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Best season to visit is October to March. Carry seasonal wear.",
+  "packingAdvice": "Sunscreen, sunglasses, comfortable footwear, power bank, camera.",
+  "airports": [
+    {
+      "name": "Coorg Airport",
+      "code": "COO",
+      "distance": "15 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Coorg Railway Station",
+      "code": "COO",
+      "distance": "4 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Coorg Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, rental scooters, app cabs, city buses.",
+  "gallery": [
+    "/images/destinations/coorg.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Abbey Falls",
+      "category": "Waterfall",
+      "description": "Cascading waterfall nestled among coffee estates.",
+      "entryFee": "₹15",
+      "openingHours": "9:00 AM - 5:00 PM",
+      "rating": 4.7,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Abbey%20Falls%20Coorg"
+    },
+    {
+      "name": "Raja's Seat",
+      "category": "Viewpoint",
+      "description": "Scenic sunset garden overlooking green hills.",
+      "entryFee": "₹10",
+      "openingHours": "6:00 AM - 8:00 PM",
+      "rating": 4.6,
+      "visitDuration": "1.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Raja's%20Seat%20Coorg"
+    },
+    {
+      "name": "Dubare Elephant Camp",
+      "category": "Wildlife",
+      "description": "Elephant bathing and feeding camp on Cauvery riverbanks.",
+      "entryFee": "₹100",
+      "openingHours": "9:00 AM - 5:00 PM",
+      "rating": 4.8,
+      "visitDuration": "3 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Dubare%20Elephant%20Camp%20Coorg"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Evolve Back Coorg",
+      "rating": 4.9,
+      "price": "₹25,000/night",
+      "type": "Luxury Plantation Resort",
+      "location": "Karadigodu"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Raintree Restaurant",
+      "cuisine": "Kodava Cuisine",
+      "rating": 4.7,
+      "price": "₹1,000 for two",
+      "specialty": "Pandi Curry"
+    }
+  ],
+  "shopping": [
+    "Coorg Central Bazaar",
+    "Coorg Handicrafts Emporium"
+  ],
+  "activities": [
+    "Coorg Guided Heritage Walk",
+    "Coorg Sunset Point Experience"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "destinationName": "Udaipur",
+  "state": "Rajasthan",
+  "country": "India",
+  "category": "historical",
+  "description": "Udaipur, the 'City of Lakes', is famous for its grand royal palaces, shimmering waters of Lake Pichola, intricate Marwar architecture, and romantic sunset views.",
+  "history": "Founded in 1559 by Maharana Udai Singh II as the new capital of the Mewar Kingdom, renowned for legendary Rajput bravery and heritage.",
+  "culture": "Rich Mewari tradition featuring Ghoomar dance, Kathputli puppet shows, miniature paintings, silver jewelry, and royal hospitality.",
+  "famousFood": "Dal Baati Churma, Gatte ki Sabzi, Ker Sangri, Laal Maas, Mirchi Bada, Mawa Kachori, Kulhad Rabdi",
+  "bestSeason": "October to March",
+  "estimatedBudget": 16000,
+  "rating": 4.9,
+  "imageUrl": "/images/destinations/udaipur.jpg",
+  "image": "/images/destinations/udaipur.jpg",
+  "latitude": 24.5854,
+  "longitude": 73.7125,
+  "languages": "Mewari, Hindi, English",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 0294-2411535",
+  "weatherTips": "Pleasant winters (10°C - 25°C). Summers are hot. Pack light jacket/shawl for winter evenings.",
+  "airports": [
+    { "name": "Maharana Pratap Airport (Dabok)", "code": "UDR", "distance": "22 km from City Center" }
+  ],
+  "railwayStations": [
+    { "name": "Udaipur City Railway Station", "code": "UDZ", "distance": "3 km from City Palace" },
+    { "name": "Rana Pratap Nagar Station", "code": "RPZ", "distance": "5 km from Lake Pichola" }
+  ],
+  "busStations": [
+    { "name": "Udaipur Central Bus Stand (Udiapol)", "type": "Interstate Terminal" }
+  ],
+  "localTransport": "Auto-rickshaws, battery-operated e-rickshaws around Old City, boat ferries on Lake Pichola, rental bikes.",
+  "gallery": [
+    "/images/destinations/udaipur.jpg",
+    "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=800&q=80",
+    "https://images.unsplash.com/photo-1588714477688-cf28a50e94f7?auto=format&fit=crop&w=800&q=80"
+  ],
+  "attractions": [
+    { "name": "City Palace Udaipur", "category": "Royal Palace", "description": "Sprawling palace complex built over 400 years overlooking Lake Pichola.", "entryFee": "₹300", "openingHours": "9:30 AM - 5:30 PM", "rating": 4.9, "visitDuration": "3 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=City+Palace+Udaipur" },
+    { "name": "Lake Pichola Boat Ride", "category": "Lake & Boating", "description": "Picturesque freshwater lake featuring views of Lake Palace and Jagmandir Island.", "entryFee": "₹400 (Boat Ride)", "openingHours": "9:00 AM - 6:00 PM", "rating": 4.9, "visitDuration": "1.5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Lake+Pichola+Udaipur" },
+    { "name": "Jag Mandir Island Palace", "category": "Island Palace", "description": "17th-century marble palace on an island in Lake Pichola with grand elephant statues.", "entryFee": "Included in boat ticket", "openingHours": "10:00 AM - 6:00 PM", "rating": 4.8, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Jagmandir+Palace+Udaipur" },
+    { "name": "Saheliyon Ki Bari", "category": "Royal Gardens", "description": "Historic garden built for royal maidens featuring marble fountains and lotus pools.", "entryFee": "₹20", "openingHours": "9:00 AM - 7:00 PM", "rating": 4.6, "visitDuration": "1.5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Saheliyon+Ki+Bari+Udaipur" },
+    { "name": "Sajjangarh Monsoon Palace", "category": "Hilltop Palace", "description": "Perched on Bansdara peak, offering sweeping views of Udaipur lakes and sunset.", "entryFee": "₹110", "openingHours": "9:00 AM - 6:30 PM", "rating": 4.7, "visitDuration": "2.5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Sajjangarh+Monsoon+Palace+Udaipur" },
+    { "name": "Jagdish Temple", "category": "Indo-Aryan Temple", "description": "Massive 1651 temple dedicated to Lord Vishnu featuring intricate carved pillars.", "entryFee": "Free", "openingHours": "5:00 AM - 10:00 PM", "rating": 4.8, "visitDuration": "1 hour", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Jagdish+Temple+Udaipur" },
+    { "name": "Bagore Ki Haveli", "category": "Heritage Museum & Show", "description": "18th-century haveli on Gangaur Ghat famous for evening Dharohar folk dance show.", "entryFee": "₹100 (Show)", "openingHours": "10:00 AM - 8:00 PM", "rating": 4.9, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Bagore+Ki+Haveli+Udaipur" },
+    { "name": "Fateh Sagar Lake", "category": "Scenic Lake", "description": "Serene lake surrounded by hills with Nehru Park island and street food stalls.", "entryFee": "Free", "openingHours": "8:00 AM - 10:00 PM", "rating": 4.7, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Fateh+Sagar+Lake+Udaipur" },
+    { "name": "Ambrai Ghat", "category": "Sunset Point", "description": "Promenade facing City Palace and Lake Palace with illuminated nighttime views.", "entryFee": "Free", "openingHours": "6:00 AM - 10:00 PM", "rating": 4.9, "visitDuration": "1.5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Ambrai+Ghat+Udaipur" },
+    { "name": "Karni Mata Ropeway", "category": "Cable Car", "description": "Ropeway ride to Machhala Hill top temple providing 360-degree cityscape views.", "entryFee": "₹110", "openingHours": "9:00 AM - 9:00 PM", "rating": 4.6, "visitDuration": "1.5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Karni+Mata+Ropeway+Udaipur" },
+    { "name": "Shilpgram Cultural Village", "category": "Arts & Crafts", "description": "Rural arts and crafts complex showcasing traditional Rajasthani tribal artisans.", "entryFee": "₹50", "openingHours": "11:00 AM - 7:00 PM", "rating": 4.5, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Shilpgram+Udaipur" },
+    { "name": "Vintage Car Museum", "category": "Museum", "description": "Collection of classic vintage cars owned by the Maharanas of Mewar.", "entryFee": "₹400", "openingHours": "9:00 AM - 9:00 PM", "rating": 4.4, "visitDuration": "1 hour", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Vintage+Car+Museum+Udaipur" }
+  ],
+  "hotels": [
+    { "name": "Taj Lake Palace", "rating": 4.9, "price": "₹45,000/night", "type": "Heritage Luxury Palace", "location": "Lake Pichola" },
+    { "name": "The Oberoi Udaivilas", "rating": 4.9, "price": "₹38,000/night", "type": "5-Star Luxury Resort", "location": "Haridas Ji Ki Magri" },
+    { "name": "Trident Udaipur", "rating": 4.7, "price": "₹12,500/night", "type": "Luxury Hotel", "location": "Haridas Ji Ki Magri" },
+    { "name": "Fateh Garh Heritage Resort", "rating": 4.6, "price": "₹8,500/night", "type": "Heritage Palace", "location": "Sisarma" },
+    { "name": "Hotel Lakend", "rating": 4.6, "price": "₹9,200/night", "type": "Lakefront Resort", "location": "Fateh Sagar Lake" },
+    { "name": "Jagat Niwas Palace Hotel", "rating": 4.7, "price": "₹6,800/night", "type": "Heritage Haveli", "location": "Lal Ghat" },
+    { "name": "Radisson Blu Udaipur Palace", "rating": 4.6, "price": "₹11,000/night", "type": "Luxury Hotel", "location": "Fateh Sagar" }
+  ],
+  "restaurants": [
+    { "name": "Ambrai Restaurant", "cuisine": "Mewari & North Indian", "rating": 4.9, "price": "₹2,200 for two", "specialty": "Laal Maas & Lake Palace View" },
+    { "name": "Upré by 1559 AD", "cuisine": "Fine Dining Rajasthani", "rating": 4.8, "price": "₹2,000 for two", "specialty": "Rooftop Dining & Lake View" },
+    { "name": "Natraj Dining Hall", "cuisine": "Unlimited Rajasthani Thali", "rating": 4.8, "price": "₹600 for two", "specialty": "Dal Baati Churma & Gatte" },
+    { "name": "Jharokha at Taj Lake Palace", "cuisine": "Royal Rajasthani", "rating": 4.9, "price": "₹5,000 for two", "specialty": "Mewari Royal Platter" },
+    { "name": "Millets of Mewar", "cuisine": "Healthy Organic Rajasthani", "rating": 4.7, "price": "₹900 for two", "specialty": "Gluten-Free Bajra Roti & Curry" },
+    { "name": "Charcoal by Carlsson", "cuisine": "Barbecue & Mexican", "rating": 4.6, "price": "₹1,400 for two", "specialty": "Coal Smoked Tacos" },
+    { "name": "Grasswood Cafe", "cuisine": "Italian & Breakfast", "rating": 4.6, "price": "₹700 for two", "specialty": "Cold Brew & Pasta" }
+  ],
+  "shopping": [
+    { "hub": "Hathi Pol Bazaar", "type": "Handicrafts & Paintings", "specialty": "Pichwai & Miniature Paintings" },
+    { "hub": "Bada Bazaar", "type": "Traditional Footwear", "specialty": "Mojaris & Bandhani Sarees" }
+  ]
+}

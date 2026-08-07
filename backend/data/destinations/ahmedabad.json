@@ -1,0 +1,150 @@
+{
+  "destinationName": "Ahmedabad",
+  "state": "Gujarat",
+  "country": "India",
+  "category": "historical",
+  "description": "Ahmedabad, India's first UNESCO World Heritage City, is famous for Sabarmati Ashram, stone lattice mosques, pol heritage houses, and street food.",
+  "history": "Founded in 1411 by Sultan Ahmed Shah, later becoming Mahatma Gandhi's independence headquarters.",
+  "culture": "Famed for Navratri Garba, International Kite Festival, pol heritage walks, and textile craftsmanship.",
+  "famousFood": "Gujarati Thali, Khaman Dhokla, Fafda Jalebi, Handvo, Dabeli, Sev Puri",
+  "bestSeason": "October to March",
+  "estimatedBudget": 12000,
+  "rating": 4.8,
+  "image": "/images/destinations/ahmedabad.jpg",
+  "imageUrl": "/images/destinations/ahmedabad.jpg",
+  "latitude": 23.0225,
+  "longitude": 72.5714,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Best season to visit is October to March. Carry seasonal wear.",
+  "packingAdvice": "Sunscreen, sunglasses, comfortable footwear, power bank, camera.",
+  "airports": [
+    {
+      "name": "Sardar Vallabhbhai Patel International Airport",
+      "code": "AMD",
+      "distance": "12 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Ahmedabad Junction (Kalupur)",
+      "code": "ADI",
+      "distance": "3 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "GSRTC Geeta Mandir Bus Stand",
+      "type": "Central Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, rental scooters, app cabs, city buses.",
+  "gallery": [
+    "/images/destinations/ahmedabad.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Sabarmati Ashram",
+      "category": "Gandhi Heritage",
+      "description": "Former residence of Mahatma Gandhi, nerve center of the Dandi Salt March.",
+      "entryFee": "Free",
+      "openingHours": "8:30 AM - 6:30 PM",
+      "rating": 4.9,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Sabarmati%20Ashram%20Ahmedabad"
+    },
+    {
+      "name": "Atal Pedestrian Bridge & Riverfront",
+      "category": "Riverfront Marvel",
+      "description": "Iconic glass-and-steel footbridge over Sabarmati River with flower park.",
+      "entryFee": "₹30",
+      "openingHours": "9:00 AM - 10:00 PM",
+      "rating": 4.9,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Atal%20Pedestrian%20Bridge%20%26%20Riverfront%20Ahmedabad"
+    },
+    {
+      "name": "Adalaj Stepwell",
+      "category": "UNESCO Architecture",
+      "description": "5-storey 15th-century carved sandstone stepwell showcasing Solanki architecture.",
+      "entryFee": "Free",
+      "openingHours": "8:00 AM - 6:00 PM",
+      "rating": 4.8,
+      "visitDuration": "1.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Adalaj%20Stepwell%20Ahmedabad"
+    },
+    {
+      "name": "Siddi Saiyyed Mosque",
+      "category": "Heritage Architecture",
+      "description": "1573 mosque world-famous for its intricately carved stone Tree of Life jali.",
+      "entryFee": "Free",
+      "openingHours": "7:00 AM - 7:00 PM",
+      "rating": 4.8,
+      "visitDuration": "1 hour",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Siddi%20Saiyyed%20Mosque%20Ahmedabad"
+    },
+    {
+      "name": "Manek Chowk Night Market",
+      "category": "Street Food Hub",
+      "description": "Historical square that turns into a midnight street food paradise.",
+      "entryFee": "Free",
+      "openingHours": "8:00 PM - 2:00 AM",
+      "rating": 4.8,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Manek%20Chowk%20Night%20Market%20Ahmedabad"
+    },
+    {
+      "name": "Science City Ahmedabad",
+      "category": "Science & Aquarium",
+      "description": "Sprawling center featuring India's largest Aquatic Gallery and Robotic Gallery.",
+      "entryFee": "₹50",
+      "openingHours": "10:00 AM - 8:00 PM",
+      "rating": 4.9,
+      "visitDuration": "4 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Science%20City%20Ahmedabad%20Ahmedabad"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "The House of MG",
+      "rating": 4.8,
+      "price": "₹7,500/night",
+      "type": "Heritage Hotel",
+      "location": "Lal Darwaja"
+    },
+    {
+      "name": "Courtyard by Marriott",
+      "rating": 4.7,
+      "price": "₹6,800/night",
+      "type": "5-Star Hotel",
+      "location": "Satellite"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Agashiye (House of MG)",
+      "cuisine": "Authentic Gujarati Thali",
+      "rating": 4.9,
+      "price": "₹1,800 for two",
+      "specialty": "Terrace Fine Dining Thali"
+    },
+    {
+      "name": "Gordhan Thal",
+      "cuisine": "Unlimited Gujarati Thali",
+      "rating": 4.8,
+      "price": "₹800 for two",
+      "specialty": "Khaman & Undhiyu"
+    }
+  ],
+  "shopping": [
+    "Law Garden Night Market",
+    "Lal Darwaja Bazaar",
+    "Ravivari Sunday Market"
+  ],
+  "activities": [
+    "Sabarmati Riverfront Walk",
+    "Old City Heritage Walk",
+    "Kankaria Lake Balloon Safari"
+  ]
+}

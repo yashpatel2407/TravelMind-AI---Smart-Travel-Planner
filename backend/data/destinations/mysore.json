@@ -1,0 +1,94 @@
+{
+  "destinationName": "Mysore",
+  "state": "Karnataka",
+  "country": "India",
+  "category": "historical",
+  "description": "Mysore is famous for Mysore Palace illuminations, Chamundeshwari Temple, and Silk sarees.",
+  "history": "Mysore has a storied history spanning centuries.",
+  "culture": "Karnataka cultural traditions and local festivals.",
+  "famousFood": "Mysore Pak, Mysore Masala Dosa, Filter Coffee",
+  "bestSeason": "October to March",
+  "estimatedBudget": 11000,
+  "rating": 4.8,
+  "image": "/images/destinations/mysore.jpg",
+  "imageUrl": "/images/destinations/mysore.jpg",
+  "latitude": 12.2958,
+  "longitude": 76.6394,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Best season to visit is October to March. Carry seasonal wear.",
+  "packingAdvice": "Sunscreen, sunglasses, comfortable footwear, power bank, camera.",
+  "airports": [
+    {
+      "name": "Mysore Airport",
+      "code": "MYS",
+      "distance": "15 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Mysore Railway Station",
+      "code": "MYS",
+      "distance": "4 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Mysore Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, rental scooters, app cabs, city buses.",
+  "gallery": [
+    "/images/destinations/mysore.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Mysore Palace",
+      "category": "Royal Palace",
+      "description": "Grand Indo-Saracenic royal palace lit by 100,000 bulbs.",
+      "entryFee": "₹100",
+      "openingHours": "10:00 AM - 5:30 PM",
+      "rating": 4.9,
+      "visitDuration": "3 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Mysore%20Palace%20Mysore"
+    },
+    {
+      "name": "Chamundi Hill Temple",
+      "category": "Temple",
+      "description": "Dravidian temple overlooking Mysore city.",
+      "entryFee": "Free",
+      "openingHours": "7:30 AM - 9:00 PM",
+      "rating": 4.7,
+      "visitDuration": "2 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Chamundi%20Hill%20Temple%20Mysore"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Grand Mercure Mysore",
+      "rating": 4.7,
+      "price": "₹6,000/night",
+      "type": "Luxury Hotel",
+      "location": "Sayyaji Rao Road"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Mylari Hotel",
+      "cuisine": "Original Mysore Dosa",
+      "rating": 4.8,
+      "price": "₹200 for two",
+      "specialty": "Mysore Butter Masala Dosa"
+    }
+  ],
+  "shopping": [
+    "Mysore Central Bazaar",
+    "Mysore Handicrafts Emporium"
+  ],
+  "activities": [
+    "Mysore Guided Heritage Walk",
+    "Mysore Sunset Point Experience"
+  ]
+}

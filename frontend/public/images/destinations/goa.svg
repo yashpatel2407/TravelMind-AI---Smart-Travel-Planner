@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="goaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5F6D" />
+      <stop offset="100%" stop-color="#FFC371" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#goaGrad)" />
+  <g opacity="0.15">
+    <circle cx="400" cy="250" r="200" fill="none" stroke="#FFF" stroke-width="4" />
+    <circle cx="400" cy="250" r="300" fill="none" stroke="#FFF" stroke-width="2" />
+  </g>
+  <!-- Sun -->
+  <circle cx="400" cy="280" r="70" fill="#FFF" opacity="0.9" />
+  <!-- Waves -->
+  <path d="M 0,380 Q 200,340 400,380 T 800,380 L 800,500 L 0,500 Z" fill="#FFE0B2" opacity="0.7"/>
+  <path d="M 0,420 Q 200,390 400,420 T 800,420 L 800,500 L 0,500 Z" fill="#FFF3E0" />
+  <!-- Palm Trees -->
+  <path d="M 120,450 Q 150,300 220,250" stroke="#5D4037" stroke-width="8" fill="none" />
+  <path d="M 220,250 Q 250,220 280,240 Q 250,260 220,250" fill="#2E7D32" />
+  <path d="M 220,250 Q 200,210 180,230 Q 200,250 220,250" fill="#2E7D32" />
+  <path d="M 220,250 Q 230,280 250,290 Q 230,270 220,250" fill="#2E7D32" />
+  <!-- Text -->
+  <text x="400" y="140" font-family="'Inter', sans-serif" font-weight="900" font-size="52" fill="#FFF" text-anchor="middle" letter-spacing="4" filter="drop-shadow(0px 4px 6px rgba(0,0,0,0.1))">GOA</text>
+  <text x="400" y="180" font-family="'Inter', sans-serif" font-weight="600" font-size="18" fill="#FFF" text-anchor="middle" opacity="0.9">BEACH PARADISE OF INDIA</text>
+</svg>

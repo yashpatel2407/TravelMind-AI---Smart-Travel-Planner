@@ -1,0 +1,40 @@
+{
+  "destinationName": "Hampi",
+  "state": "Karnataka",
+  "country": "India",
+  "category": "historical",
+  "description": "A UNESCO World Heritage Site, Hampi is the ruins of the Vijayanagara Empire — a surreal boulder-strewn landscape of towering temples, royal enclosures, and ancient bazaars on the Tungabhadra River.",
+  "history": "Capital of the Vijayanagara Empire (14th-16th century), once one of the world's largest and richest medieval cities.",
+  "culture": "Dravidian temple architecture, coracle boat rides, hipster traveller community, sunset boulder climbing.",
+  "famousFood": "Bisi Bele Bath, Jolada Rotti, Udupi Meals, Banana Pancakes (traveller cafes), Masala Dosa",
+  "bestSeason": "October to February",
+  "estimatedBudget": 8500,
+  "rating": 4.8,
+  "image": "/images/destinations/jaipur.jpg",
+  "imageUrl": "/images/destinations/jaipur.jpg",
+  "latitude": 15.3350,
+  "longitude": 76.4600,
+  "languages": "Kannada, Hindi, English",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Summers are extremely hot (40°C+). Visit only October-February. Carry water and hats.",
+  "packingAdvice": "Cotton clothes, trekking sandals for boulders, sunscreen, hat, light backpack, camera.",
+  "airports": [{ "name": "Hubli Airport", "code": "HBX", "distance": "143 km" }, { "name": "Vidyanagar Airport (Bellary)", "code": "BEP", "distance": "60 km" }],
+  "railwayStations": [{ "name": "Hospet Junction", "code": "HPT", "distance": "13 km" }],
+  "busStations": [{ "name": "Hampi Bus Stop (near Virupaksha)", "type": "Local & District Bus Stand" }],
+  "localTransport": "Cycling, walking, coracle boat across Tungabhadra, auto-rickshaws, mopeds.",
+  "gallery": ["/images/destinations/jaipur.jpg", "/images/destinations/fallback-destination.jpg"],
+  "nearbyPlaces": [
+    { "name": "Anegundi Village", "distance": "5 km", "type": "Ancient Village & Pampa Lake" },
+    { "name": "Daroji Sloth Bear Sanctuary", "distance": "15 km", "type": "Wildlife Sanctuary" },
+    { "name": "Tungabhadra Dam", "distance": "15 km", "type": "Reservoir & Garden" },
+    { "name": "Badami Cave Temples", "distance": "137 km", "type": "Chalukya Rock-Cut Temples" },
+    { "name": "Pattadakal", "distance": "136 km", "type": "UNESCO World Heritage Temples" }
+  ],
+  "attractions": [
+    { "name": "Virupaksha Temple", "category": "Sacred Living Temple", "description": "Magnificent 7th-century Shiva temple — still an active place of worship for over 1300 years.", "entryFee": "Free", "openingHours": "06:00 AM - 08:30 PM", "rating": 4.9, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Virupaksha+Temple+Hampi" },
+    { "name": "Vittala Temple Complex", "category": "UNESCO Heritage Monument", "description": "Home of the iconic Stone Chariot and musical pillars that produce musical notes when tapped.", "entryFee": "₹600 (Foreigners ₹1500)", "openingHours": "08:30 AM - 05:30 PM", "rating": 4.9, "visitDuration": "3 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Vittala+Temple+Hampi" },
+    { "name": "Matanga Hill Sunrise Point", "category": "Trekking & Panoramic View", "description": "15-minute trek to the highest point in Hampi for breathtaking 360° sunrise views over boulder fields.", "entryFee": "Free", "openingHours": "05:00 AM - 06:30 PM", "rating": 4.8, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Matanga+Hill+Hampi" },
+    { "name": "Royal Enclosure & Lotus Mahal", "category": "Royal Heritage Ruins", "description": "Ruins of the Vijayanagara royal palace complex including Lotus Mahal with Indo-Islamic architecture.", "entryFee": "₹30", "openingHours": "08:30 AM - 05:30 PM", "rating": 4.7, "visitDuration": "2.5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Lotus+Mahal+Hampi" },
+    { "name": "Coracle Ride on Tungabhadra", "category": "River Experience", "description": "Circular wicker-and-tar boat ride across the Tungabhadra River to the hippie island village.", "entryFee": "₹50 per person", "openingHours": "07:00 AM - 06:00 PM", "rating": 4.7, "visitDuration": "1 hour", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Coracle+Ride+Hampi" }
+  ]
+}

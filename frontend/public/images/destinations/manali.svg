@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="manaliGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A2980" />
+      <stop offset="100%" stop-color="#26D0CE" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#manaliGrad)" />
+  <!-- Mountains -->
+  <polygon points="100,500 250,220 400,500" fill="#ECEFF1" opacity="0.6" />
+  <polygon points="250,220 300,320 200,320" fill="#FFFFFF" />
+  
+  <polygon points="300,500 500,150 700,500" fill="#CFD8DC" opacity="0.5" />
+  <polygon points="500,150 560,280 440,280" fill="#FFFFFF" />
+
+  <polygon points="200,500 400,180 600,500" fill="#B0BEC5" opacity="0.7" />
+  <polygon points="400,180 450,280 350,280" fill="#FFFFFF" />
+  
+  <!-- Pine Trees -->
+  <polygon points="120,500 135,460 150,500" fill="#0D47A1" />
+  <polygon points="135,470 145,440 155,470" fill="#0D47A1" />
+  
+  <polygon points="650,500 665,450 680,500" fill="#006064" />
+  <polygon points="665,460 675,430 685,460" fill="#006064" />
+
+  <!-- Text -->
+  <text x="400" y="120" font-family="'Inter', sans-serif" font-weight="900" font-size="52" fill="#FFF" text-anchor="middle" letter-spacing="4" filter="drop-shadow(0px 4px 6px rgba(0,0,0,0.15))">MANALI</text>
+  <text x="400" y="160" font-family="'Inter', sans-serif" font-weight="600" font-size="18" fill="#FFF" text-anchor="middle" opacity="0.9">SNOW PEAKS & ADVENTURE</text>
+</svg>

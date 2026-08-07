@@ -1,0 +1,156 @@
+{
+  "destinationName": "Manali",
+  "state": "Himachal Pradesh",
+  "country": "India",
+  "category": "adventure",
+  "description": "Manali is a high-altitude Himalayan resort town nestled in the Beas River Valley, famed for snow sports, pine forests, Solang Valley, and Rohtang Pass.",
+  "history": "Named after Hindu sage Manu ('Manu-alaya' abode of Manu), legendary as the cradle of human re-creation.",
+  "culture": "Himachali pahadi culture, Hadimba temple fairs, Kullu Nati folk dance, and woolen handlooms.",
+  "famousFood": "Siddu, Dham, Kullu Trout Fish, Tudkiya Bhath, Mittha",
+  "bestSeason": "October to June",
+  "estimatedBudget": 15000,
+  "rating": 4.8,
+  "image": "/images/destinations/manali.jpg",
+  "imageUrl": "/images/destinations/manali.jpg",
+  "latitude": 32.2432,
+  "longitude": 77.1892,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Best season to visit is October to June. Carry seasonal wear.",
+  "packingAdvice": "Sunscreen, sunglasses, comfortable footwear, power bank, camera.",
+  "airports": [
+    {
+      "name": "Bhuntar Airport (Kullu)",
+      "code": "KUU",
+      "distance": "50 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Chandigarh Junction",
+      "code": "CDG",
+      "distance": "310 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Manali Private & Volvo Bus Terminal",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, rental scooters, app cabs, city buses.",
+  "gallery": [
+    "/images/destinations/manali.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "Solang Valley",
+      "category": "Adventure Sports",
+      "description": "Hub for paragliding, zorbing, quad biking, and winter skiing.",
+      "entryFee": "Free (Activities ₹500-3000)",
+      "openingHours": "9:00 AM - 6:00 PM",
+      "rating": 4.9,
+      "visitDuration": "4 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Solang%20Valley%20Manali"
+    },
+    {
+      "name": "Hadimba Temple",
+      "category": "Wooden Pagoda Temple",
+      "description": "16th-century wooden temple surrounded by dense cedar forests in Old Manali.",
+      "entryFee": "Free",
+      "openingHours": "8:00 AM - 6:00 PM",
+      "rating": 4.8,
+      "visitDuration": "1.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Hadimba%20Temple%20Manali"
+    },
+    {
+      "name": "Atal Tunnel & Sissu",
+      "category": "Engineering Marvel",
+      "description": "World's longest highway tunnel above 10,000 ft connecting Manali to Lahaul valley.",
+      "entryFee": "Free",
+      "openingHours": "24 Hours",
+      "rating": 4.9,
+      "visitDuration": "5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Atal%20Tunnel%20%26%20Sissu%20Manali"
+    },
+    {
+      "name": "Jogini Waterfalls",
+      "category": "Trekking",
+      "description": "Picturesque waterfall trek from Vashisht village through pine woods.",
+      "entryFee": "Free",
+      "openingHours": "6:00 AM - 6:00 PM",
+      "rating": 4.8,
+      "visitDuration": "3 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Jogini%20Waterfalls%20Manali"
+    },
+    {
+      "name": "Old Manali Streets",
+      "category": "Culture & Cafes",
+      "description": "Charming village lanes filled with bohemian cafes, live music, and shops.",
+      "entryFee": "Free",
+      "openingHours": "24 Hours",
+      "rating": 4.7,
+      "visitDuration": "3 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Old%20Manali%20Streets%20Manali"
+    },
+    {
+      "name": "Rohtang Pass",
+      "category": "High Mountain Pass",
+      "description": "Snow-capped mountain pass at 13,058 ft offering snow scooter rides.",
+      "entryFee": "₹550 (Permit)",
+      "openingHours": "6:00 AM - 4:00 PM",
+      "rating": 4.9,
+      "visitDuration": "6 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Rohtang%20Pass%20Manali"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "The Span Resort & Spa",
+      "rating": 4.9,
+      "price": "₹16,000/night",
+      "type": "Luxury Riverfront",
+      "location": "Baragran"
+    },
+    {
+      "name": "The Himalayan Resort",
+      "rating": 4.8,
+      "price": "₹12,000/night",
+      "type": "Castle Luxury",
+      "location": "Hadimba Road"
+    },
+    {
+      "name": "Zostel Manali",
+      "rating": 4.7,
+      "price": "₹850/night",
+      "type": "Hostel",
+      "location": "Old Manali"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "The Johnson's Cafe",
+      "cuisine": "Fresh Trout & European",
+      "rating": 4.8,
+      "price": "₹1,400 for two",
+      "specialty": "Grilled Trout"
+    },
+    {
+      "name": "Cafe 1947",
+      "cuisine": "Italian & Live Music",
+      "rating": 4.7,
+      "price": "₹1,200 for two",
+      "specialty": "Woodfired Pizza"
+    }
+  ],
+  "shopping": [
+    "Mall Road Manali",
+    "Old Manali Market"
+  ],
+  "activities": [
+    "Paragliding in Solang",
+    "River Rafting in Kullu",
+    "Skiing at Rohtang"
+  ]
+}

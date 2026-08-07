@@ -1,0 +1,40 @@
+{
+  "destinationName": "Nainital",
+  "state": "Uttarakhand",
+  "country": "India",
+  "category": "hillstation",
+  "description": "A charming lakeside hill station nestled in the Kumaon Himalayas, Nainital is famed for its emerald Naini Lake, cable car rides to Naina Peak, and colonial British-era bazaars.",
+  "history": "Discovered by P. Barron in 1841, Nainital served as the summer capital of the United Provinces under British rule.",
+  "culture": "Kumaoni folk culture, Nanda Devi festivals, boating traditions, and apple-based cuisine.",
+  "famousFood": "Bal Mithai, Singhori, Bhatt Ki Churkani, Aloo Ke Gutke, Kafuli, Chainsu",
+  "bestSeason": "March to June (Summer), October to November (Post Monsoon)",
+  "estimatedBudget": 10000,
+  "rating": 4.6,
+  "image": "/images/destinations/manali.jpg",
+  "imageUrl": "/images/destinations/manali.jpg",
+  "latitude": 29.3919,
+  "longitude": 79.4542,
+  "languages": "Hindi, Kumaoni, English",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101, Tourist Helpline: 1363",
+  "weatherTips": "Monsoon landslides common July-September. Winters are snowy (Dec-Feb). Carry woolens.",
+  "packingAdvice": "Layered woolens, waterproof jacket, trekking shoes, raincoat for monsoon.",
+  "airports": [{ "name": "Pantnagar Airport", "code": "PGH", "distance": "70 km" }],
+  "railwayStations": [{ "name": "Kathgodam Railway Station", "code": "KGM", "distance": "34 km" }],
+  "busStations": [{ "name": "Nainital Bus Stand", "type": "Local & District Terminal" }],
+  "localTransport": "Taxis, rental cycles, walking on Mall Road, cable car (Ropeway).",
+  "gallery": ["/images/destinations/manali.jpg", "/images/destinations/fallback-destination.jpg"],
+  "nearbyPlaces": [
+    { "name": "Bhimtal", "distance": "22 km", "type": "Serene Lake Town with Island Aquarium" },
+    { "name": "Sattal", "distance": "23 km", "type": "Seven Interconnected Lakes" },
+    { "name": "Corbett National Park", "distance": "65 km", "type": "Tiger Reserve & Jungle Safari" },
+    { "name": "Mukteshwar", "distance": "52 km", "type": "Shiva Temple & Himalayan Views" },
+    { "name": "Ranikhet", "distance": "60 km", "type": "Army Cantonment & Apple Orchards" }
+  ],
+  "attractions": [
+    { "name": "Naini Lake Boating", "category": "Lake & Boating", "description": "Iconic pear-shaped lake surrounded by hills — rowing and pedal boats available at Tallital & Mallital.", "entryFee": "₹100-₹250 per boat", "openingHours": "07:00 AM - 06:00 PM", "rating": 4.8, "visitDuration": "2 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Naini+Lake+Nainital" },
+    { "name": "Snow View Point (Ropeway)", "category": "Cable Car & Panorama", "description": "Cable car ride to Snow View Point at 2270m with spectacular Himalayan peak views including Nanda Devi.", "entryFee": "₹250 (Cable Car)", "openingHours": "10:00 AM - 04:30 PM", "rating": 4.7, "visitDuration": "1.5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Snow+View+Point+Nainital" },
+    { "name": "Naina Devi Temple", "category": "Sacred Temple", "description": "Revered lakeside Shakti temple dedicated to Goddess Naina Devi on the northern shore of Naini Lake.", "entryFee": "Free", "openingHours": "05:00 AM - 10:00 PM", "rating": 4.7, "visitDuration": "1 hour", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Naina+Devi+Temple+Nainital" },
+    { "name": "Tiffin Top (Dorothy's Seat)", "category": "Trekking & Viewpoint", "description": "4 km trek through oak and rhododendron forests to a panoramic 360° hilltop viewpoint.", "entryFee": "Free", "openingHours": "08:00 AM - 05:30 PM", "rating": 4.6, "visitDuration": "3 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Tiffin+Top+Nainital" },
+    { "name": "Eco Cave Gardens", "category": "Natural Caves & Family", "description": "Six interconnected natural caves with musical fountain shows and children's adventure zones.", "entryFee": "₹50", "openingHours": "09:30 AM - 05:30 PM", "rating": 4.4, "visitDuration": "1.5 hours", "mapsLink": "https://www.google.com/maps/search/?api=1&query=Eco+Cave+Gardens+Nainital" }
+  ]
+}

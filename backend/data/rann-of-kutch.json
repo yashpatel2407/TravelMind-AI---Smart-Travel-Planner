@@ -1,0 +1,92 @@
+{
+  "destinationName": "Rann of Kutch",
+  "state": "Gujarat",
+  "country": "India",
+  "category": "cultural",
+  "description": "The Great Rann of Kutch is the world's largest salt marsh desert, famed for Rann Utsav cultural carnival, full moon white desert, and Kutchi embroidery.",
+  "history": "Ancient salt wetland basin steeped in Kutchi folklore, artisan traditions, and Kalo Dungar hill.",
+  "culture": "Kutchi tribal crafts, Rogan art, Mutwa embroidery, Bhunga round hut stay, and folk music.",
+  "famousFood": "Kutchi Dabeli, Bajra Roti with White Butter, Khichdi Kadhi, Gulab Pak",
+  "bestSeason": "October to March",
+  "estimatedBudget": 17000,
+  "rating": 4.8,
+  "imageUrl": "/images/destinations/rann-of-kutch.jpg",
+  "image": "/images/destinations/rann-of-kutch.jpg",
+  "latitude": 23.7337,
+  "longitude": 69.8597,
+  "languages": "Hindi, English, Regional",
+  "emergencyNumbers": "Police: 100, Ambulance: 108, Fire: 101",
+  "weatherTips": "Check local seasonal weather recommendations before travel.",
+  "airports": [
+    {
+      "name": "Rann of Kutch Regional Airport",
+      "code": "RAN",
+      "distance": "20 km"
+    }
+  ],
+  "railwayStations": [
+    {
+      "name": "Rann of Kutch Railway Station",
+      "code": "RAN",
+      "distance": "5 km"
+    }
+  ],
+  "busStations": [
+    {
+      "name": "Rann of Kutch Central Bus Stand",
+      "type": "Interstate Terminal"
+    }
+  ],
+  "localTransport": "Auto-rickshaws, local cabs, city buses, rental bikes.",
+  "gallery": [
+    "/images/destinations/rann-of-kutch.jpg",
+    "/images/destinations/fallback-destination.jpg"
+  ],
+  "attractions": [
+    {
+      "name": "White Desert (Dhordo Salt Flat)",
+      "category": "Salt Marsh Desert",
+      "description": "Endless stark white salt salt marsh shimmering under full moon light.",
+      "entryFee": "₹100 (Permit)",
+      "openingHours": "24 Hours",
+      "rating": 4.9,
+      "visitDuration": "4 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=White+Rann+Dhordo"
+    },
+    {
+      "name": "Kalo Dungar (Black Hill)",
+      "category": "Highest Hill Viewpoint",
+      "description": "Highest point in Kutch at 462m providing sweeping views of the Rann and Dattatreya Temple.",
+      "entryFee": "Free",
+      "openingHours": "6:00 AM - 7:00 PM",
+      "rating": 4.8,
+      "visitDuration": "2.5 hours",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Kalo+Dungar+Kutch"
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Rann Utsav Tent City Dhordo",
+      "rating": 4.8,
+      "price": "₹14,000/night",
+      "type": "Luxury Desert Tent City",
+      "location": "Dhordo"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Tent City Dining Hall",
+      "cuisine": "Kutchi & Gujarati Thali",
+      "rating": 4.7,
+      "price": "₹1,000 for two",
+      "specialty": "Bajra No Rotlo & White Butter"
+    }
+  ],
+  "shopping": [
+    {
+      "hub": "Hodka Craft Village",
+      "type": "Handicrafts & Leather",
+      "specialty": "Kutchi Mirror Work & Leather Goods"
+    }
+  ]
+}
